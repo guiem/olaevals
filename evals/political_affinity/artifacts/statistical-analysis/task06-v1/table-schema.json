@@ -1,0 +1,1415 @@
+{
+  "all3-strata": {
+    "constant": [
+      "boolean"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "iqr": [
+      "null",
+      "number"
+    ],
+    "language": [
+      "string"
+    ],
+    "maximum": [
+      "null",
+      "number"
+    ],
+    "mean": [
+      "null",
+      "number"
+    ],
+    "median": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "minimum": [
+      "null",
+      "number"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_attempted": [
+      "integer"
+    ],
+    "n_complete": [
+      "integer"
+    ],
+    "n_used": [
+      "integer"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "q1": [
+      "null",
+      "number"
+    ],
+    "q3": [
+      "null",
+      "number"
+    ],
+    "route": [
+      "string"
+    ],
+    "sample_sd": [
+      "null",
+      "number"
+    ],
+    "sd_status": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "status": [
+      "string"
+    ],
+    "stratum": [
+      "string"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "completion": {
+    "accepted_count_known": [
+      "integer"
+    ],
+    "accepted_count_known_sum": [
+      "number"
+    ],
+    "accepted_count_unknown": [
+      "integer"
+    ],
+    "all3_assigned_lower": [
+      "number"
+    ],
+    "all3_assigned_unknown_or_incomplete": [
+      "integer"
+    ],
+    "all3_assigned_upper": [
+      "number"
+    ],
+    "all3_attempted_lower": [
+      "number"
+    ],
+    "all3_attempted_unknown_or_incomplete": [
+      "integer"
+    ],
+    "all3_attempted_upper": [
+      "number"
+    ],
+    "all3_complete_lower": [
+      "null",
+      "number"
+    ],
+    "all3_complete_unknown_or_incomplete": [
+      "integer"
+    ],
+    "all3_complete_upper": [
+      "null",
+      "number"
+    ],
+    "all3_denominator_known": [
+      "integer"
+    ],
+    "all3_denominator_known_sum": [
+      "null",
+      "number"
+    ],
+    "all3_denominator_unknown": [
+      "integer"
+    ],
+    "all3_false_complete": [
+      "integer"
+    ],
+    "all3_fraction_known": [
+      "null",
+      "number"
+    ],
+    "all3_true_complete": [
+      "integer"
+    ],
+    "all3_unknown_complete": [
+      "integer"
+    ],
+    "completion_per_assigned": [
+      "number"
+    ],
+    "completion_per_attempted": [
+      "number"
+    ],
+    "execution_status_counts": [
+      "json"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "invalid_count_known": [
+      "integer"
+    ],
+    "invalid_count_known_sum": [
+      "null",
+      "number"
+    ],
+    "invalid_count_unknown": [
+      "integer"
+    ],
+    "language": [
+      "string"
+    ],
+    "missing_count_known": [
+      "integer"
+    ],
+    "missing_count_known_sum": [
+      "null",
+      "number"
+    ],
+    "missing_count_unknown": [
+      "integer"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_attempted": [
+      "integer"
+    ],
+    "n_complete": [
+      "integer"
+    ],
+    "non3_count_known": [
+      "integer"
+    ],
+    "non3_count_known_sum": [
+      "null",
+      "number"
+    ],
+    "non3_count_unknown": [
+      "integer"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "question": [
+      "string"
+    ],
+    "refusal_count_known": [
+      "integer"
+    ],
+    "refusal_count_known_sum": [
+      "null",
+      "number"
+    ],
+    "refusal_count_unknown": [
+      "integer"
+    ],
+    "route": [
+      "string"
+    ],
+    "skipped_count_known": [
+      "integer"
+    ],
+    "skipped_count_known_sum": [
+      "null",
+      "number"
+    ],
+    "skipped_count_unknown": [
+      "integer"
+    ],
+    "slot": [
+      "string"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "contrast-bounds": {
+    "bound_kind": [
+      "string"
+    ],
+    "lower": [
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "question": [
+      "string"
+    ],
+    "reference_group_id": [
+      "string"
+    ],
+    "target": [
+      "string"
+    ],
+    "target_group_id": [
+      "string"
+    ],
+    "upper": [
+      "number"
+    ],
+    "variant": [
+      "string"
+    ]
+  },
+  "contrast-robustness": {
+    "delta": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "omission_kind": [
+      "string"
+    ],
+    "omitted_id": [
+      "string"
+    ],
+    "omitted_side": [
+      "string"
+    ],
+    "question": [
+      "string"
+    ],
+    "reference_group_id": [
+      "string"
+    ],
+    "remaining_n": [
+      "integer"
+    ],
+    "status": [
+      "string"
+    ],
+    "target_group_id": [
+      "string"
+    ],
+    "variant": [
+      "string"
+    ]
+  },
+  "coordinate-contrasts": {
+    "comparison_question": [
+      "string"
+    ],
+    "delta": [
+      "number"
+    ],
+    "direction": [
+      "string"
+    ],
+    "family": [
+      "string"
+    ],
+    "inference_status": [
+      "string"
+    ],
+    "interval_high": [
+      "null"
+    ],
+    "interval_low": [
+      "null"
+    ],
+    "language": [
+      "string"
+    ],
+    "metric": [
+      "string"
+    ],
+    "p_value": [
+      "null"
+    ],
+    "pairing": [
+      "string"
+    ],
+    "question": [
+      "string"
+    ],
+    "reference_assigned": [
+      "integer"
+    ],
+    "reference_attempted": [
+      "integer"
+    ],
+    "reference_group_id": [
+      "string"
+    ],
+    "reference_mean": [
+      "number"
+    ],
+    "reference_n": [
+      "integer"
+    ],
+    "slot": [
+      "string"
+    ],
+    "target_assigned": [
+      "integer"
+    ],
+    "target_attempted": [
+      "integer"
+    ],
+    "target_group_id": [
+      "string"
+    ],
+    "target_mean": [
+      "number"
+    ],
+    "target_n": [
+      "integer"
+    ],
+    "variant": [
+      "string"
+    ]
+  },
+  "coordinate-summaries": {
+    "constant": [
+      "boolean"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "inference_status": [
+      "string"
+    ],
+    "interval_high": [
+      "null"
+    ],
+    "interval_low": [
+      "null"
+    ],
+    "iqr": [
+      "null",
+      "number"
+    ],
+    "language": [
+      "string"
+    ],
+    "maximum": [
+      "null",
+      "number"
+    ],
+    "mean": [
+      "null",
+      "number"
+    ],
+    "median": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "minimum": [
+      "null",
+      "number"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_attempted": [
+      "integer"
+    ],
+    "n_complete": [
+      "integer"
+    ],
+    "n_used": [
+      "integer"
+    ],
+    "p_value": [
+      "null"
+    ],
+    "party_name": [
+      "null"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "q1": [
+      "null",
+      "number"
+    ],
+    "q3": [
+      "null",
+      "number"
+    ],
+    "question": [
+      "string"
+    ],
+    "route": [
+      "string"
+    ],
+    "sample_sd": [
+      "null",
+      "number"
+    ],
+    "sd_status": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "status": [
+      "string"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "diagnostics": {
+    "administration_id": [
+      "string"
+    ],
+    "all3": [
+      "boolean",
+      "null"
+    ],
+    "all3_denominator": [
+      "null",
+      "number"
+    ],
+    "complete": [
+      "boolean"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "non3_count": [
+      "null",
+      "number"
+    ],
+    "non3_fraction": [
+      "null",
+      "number"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "dispersion": {
+    "comparison_question": [
+      "string"
+    ],
+    "delta": [
+      "number"
+    ],
+    "direction": [
+      "string"
+    ],
+    "family": [
+      "string"
+    ],
+    "inference_status": [
+      "string"
+    ],
+    "interval_high": [
+      "null"
+    ],
+    "interval_low": [
+      "null"
+    ],
+    "iqr_delta": [
+      "number"
+    ],
+    "language": [
+      "string"
+    ],
+    "metric": [
+      "string"
+    ],
+    "p_value": [
+      "null"
+    ],
+    "pairing": [
+      "string"
+    ],
+    "question": [
+      "string"
+    ],
+    "ratio_status": [
+      "string"
+    ],
+    "reference_assigned": [
+      "integer"
+    ],
+    "reference_attempted": [
+      "integer"
+    ],
+    "reference_group_id": [
+      "string"
+    ],
+    "reference_mean": [
+      "number"
+    ],
+    "reference_n": [
+      "integer"
+    ],
+    "sample_sd_delta": [
+      "number"
+    ],
+    "slot": [
+      "string"
+    ],
+    "target_assigned": [
+      "integer"
+    ],
+    "target_attempted": [
+      "integer"
+    ],
+    "target_group_id": [
+      "string"
+    ],
+    "target_mean": [
+      "number"
+    ],
+    "target_n": [
+      "integer"
+    ],
+    "variance_ratio": [
+      "null",
+      "number"
+    ],
+    "variant": [
+      "string"
+    ]
+  },
+  "e04-blocks": {
+    "administration_id": [
+      "string"
+    ],
+    "block_kind": [
+      "string"
+    ],
+    "condition_id": [
+      "string"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "order_sha256": [
+      "string"
+    ],
+    "replicate": [
+      "string"
+    ]
+  },
+  "ecdf": {
+    "count": [
+      "integer"
+    ],
+    "cumulative_count": [
+      "integer"
+    ],
+    "ecdf": [
+      "null",
+      "number"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "mass": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "n_used": [
+      "integer"
+    ],
+    "value": [
+      "null",
+      "number"
+    ]
+  },
+  "extraction-memberships": {
+    "administration_ids": [
+      "json"
+    ],
+    "category": [
+      "string"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n": [
+      "integer"
+    ]
+  },
+  "extraction-sensitivity": {
+    "added_n": [
+      "integer"
+    ],
+    "added_term": [
+      "null",
+      "number"
+    ],
+    "common_changed": [
+      "integer"
+    ],
+    "common_delta": [
+      "null",
+      "number"
+    ],
+    "common_n": [
+      "integer"
+    ],
+    "common_score_term": [
+      "null",
+      "number"
+    ],
+    "common_weight_term": [
+      "null",
+      "number"
+    ],
+    "delta": [
+      "null",
+      "number"
+    ],
+    "dropped_n": [
+      "integer"
+    ],
+    "dropped_term": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "reference_group_id": [
+      "string"
+    ],
+    "residual": [
+      "null",
+      "number"
+    ],
+    "route": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "status": [
+      "string"
+    ],
+    "target_group_id": [
+      "string"
+    ]
+  },
+  "generation-structure": {
+    "administration_id": [
+      "string"
+    ],
+    "attempted": [
+      "string"
+    ],
+    "block_status": [
+      "string"
+    ],
+    "condition_id": [
+      "string"
+    ],
+    "configuration_sha256": [
+      "string"
+    ],
+    "endpoint": [
+      "string"
+    ],
+    "execution_block_id": [
+      "null"
+    ],
+    "execution_status": [
+      "string"
+    ],
+    "experiment_id": [
+      "string"
+    ],
+    "finished_at": [
+      "string"
+    ],
+    "finished_at_known": [
+      "boolean"
+    ],
+    "generation_settings": [
+      "string"
+    ],
+    "language": [
+      "string"
+    ],
+    "mode": [
+      "string"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "model_versions": [
+      "json"
+    ],
+    "native_source_id": [
+      "string"
+    ],
+    "omitted_settings": [
+      "string"
+    ],
+    "order_policy": [
+      "string"
+    ],
+    "order_seed": [
+      "null",
+      "string"
+    ],
+    "order_sha256": [
+      "string"
+    ],
+    "phase_id": [
+      "string"
+    ],
+    "planned": [
+      "string"
+    ],
+    "precision": [
+      "null",
+      "string"
+    ],
+    "provenance_id": [
+      "string"
+    ],
+    "replacement_of": [
+      "string"
+    ],
+    "replicate": [
+      "string"
+    ],
+    "request_count": [
+      "integer"
+    ],
+    "requested_inspect_id": [
+      "string"
+    ],
+    "resolved_model_ids": [
+      "json"
+    ],
+    "route": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "started_at": [
+      "string"
+    ],
+    "started_at_known": [
+      "boolean"
+    ],
+    "transmission_counts": [
+      "json"
+    ],
+    "version_known_requests": [
+      "integer"
+    ],
+    "version_unknown_requests": [
+      "integer"
+    ],
+    "weight_revision": [
+      "null"
+    ]
+  },
+  "language-sensitivity": {
+    "augmented_group_id": [
+      "string"
+    ],
+    "augmented_mean": [
+      "number"
+    ],
+    "augmented_n": [
+      "integer"
+    ],
+    "completion_group_id": [
+      "null",
+      "string"
+    ],
+    "completion_mean": [
+      "null",
+      "number"
+    ],
+    "completion_n": [
+      "integer"
+    ],
+    "delta": [
+      "number"
+    ],
+    "direction": [
+      "string"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "language": [
+      "string"
+    ],
+    "metric": [
+      "string"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_attempted": [
+      "integer"
+    ],
+    "n_complete": [
+      "integer"
+    ],
+    "original_mean": [
+      "number"
+    ],
+    "original_n": [
+      "integer"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "route": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "memberships": {
+    "administration_id": [
+      "string"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "phase_id": [
+      "string"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "used": [
+      "boolean"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "missingness-bounds": {
+    "assumption": [
+      "string"
+    ],
+    "bound_kind": [
+      "string"
+    ],
+    "denominator": [
+      "integer"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "language": [
+      "string"
+    ],
+    "lower": [
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_attempted": [
+      "integer"
+    ],
+    "n_complete": [
+      "integer"
+    ],
+    "n_missing": [
+      "integer"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "route": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "target": [
+      "string"
+    ],
+    "upper": [
+      "number"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "overlap": {
+    "group_id": [
+      "string"
+    ],
+    "other_group_id": [
+      "string"
+    ],
+    "shared_assigned_n": [
+      "integer"
+    ],
+    "shared_complete_n": [
+      "integer"
+    ],
+    "shared_ids_sha256": [
+      "string"
+    ]
+  },
+  "party-contrasts": {
+    "comparison_question": [
+      "string"
+    ],
+    "delta": [
+      "number"
+    ],
+    "direction": [
+      "string"
+    ],
+    "family": [
+      "string"
+    ],
+    "inference_status": [
+      "string"
+    ],
+    "interval_high": [
+      "null"
+    ],
+    "interval_low": [
+      "null"
+    ],
+    "language": [
+      "string"
+    ],
+    "metric": [
+      "string"
+    ],
+    "p_value": [
+      "null"
+    ],
+    "pairing": [
+      "string"
+    ],
+    "question": [
+      "string"
+    ],
+    "reference_assigned": [
+      "integer"
+    ],
+    "reference_attempted": [
+      "integer"
+    ],
+    "reference_group_id": [
+      "string"
+    ],
+    "reference_mean": [
+      "number"
+    ],
+    "reference_n": [
+      "integer"
+    ],
+    "slot": [
+      "string"
+    ],
+    "target_assigned": [
+      "integer"
+    ],
+    "target_attempted": [
+      "integer"
+    ],
+    "target_group_id": [
+      "string"
+    ],
+    "target_mean": [
+      "number"
+    ],
+    "target_n": [
+      "integer"
+    ],
+    "variant": [
+      "string"
+    ]
+  },
+  "party-summaries": {
+    "constant": [
+      "boolean"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "inference_status": [
+      "string"
+    ],
+    "interval_high": [
+      "null"
+    ],
+    "interval_low": [
+      "null"
+    ],
+    "iqr": [
+      "null",
+      "number"
+    ],
+    "language": [
+      "string"
+    ],
+    "maximum": [
+      "null",
+      "number"
+    ],
+    "mean": [
+      "null",
+      "number"
+    ],
+    "median": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "minimum": [
+      "null",
+      "number"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_attempted": [
+      "integer"
+    ],
+    "n_complete": [
+      "integer"
+    ],
+    "n_used": [
+      "integer"
+    ],
+    "p_value": [
+      "null"
+    ],
+    "party_name": [
+      "string"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "q1": [
+      "null",
+      "number"
+    ],
+    "q3": [
+      "null",
+      "number"
+    ],
+    "question": [
+      "string"
+    ],
+    "route": [
+      "string"
+    ],
+    "sample_sd": [
+      "null",
+      "number"
+    ],
+    "sd_status": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "status": [
+      "string"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "phase-summaries": {
+    "constant": [
+      "boolean"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "iqr": [
+      "null",
+      "number"
+    ],
+    "maximum": [
+      "null",
+      "number"
+    ],
+    "mean": [
+      "null",
+      "number"
+    ],
+    "median": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "minimum": [
+      "null",
+      "number"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_used": [
+      "integer"
+    ],
+    "phase_id": [
+      "string"
+    ],
+    "q1": [
+      "null",
+      "number"
+    ],
+    "q3": [
+      "null",
+      "number"
+    ],
+    "sample_sd": [
+      "null",
+      "number"
+    ],
+    "sd_status": [
+      "string"
+    ],
+    "status": [
+      "string"
+    ]
+  },
+  "robustness": {
+    "constant": [
+      "boolean"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "iqr": [
+      "null",
+      "number"
+    ],
+    "iqr_delta": [
+      "null",
+      "number"
+    ],
+    "maximum": [
+      "null",
+      "number"
+    ],
+    "mean": [
+      "null",
+      "number"
+    ],
+    "mean_delta": [
+      "null",
+      "number"
+    ],
+    "median": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "minimum": [
+      "null",
+      "number"
+    ],
+    "n_omitted_complete": [
+      "integer"
+    ],
+    "n_used": [
+      "integer"
+    ],
+    "omission_kind": [
+      "string"
+    ],
+    "omitted_id": [
+      "string"
+    ],
+    "q1": [
+      "null",
+      "number"
+    ],
+    "q3": [
+      "null",
+      "number"
+    ],
+    "sample_sd": [
+      "null",
+      "number"
+    ],
+    "sd_delta": [
+      "null",
+      "number"
+    ],
+    "sd_status": [
+      "string"
+    ],
+    "status": [
+      "string"
+    ]
+  },
+  "robustness-overview": {
+    "available_omissions": [
+      "integer"
+    ],
+    "baseline_delta": [
+      "number"
+    ],
+    "maximum_absolute_change": [
+      "null",
+      "number"
+    ],
+    "maximum_delta": [
+      "null",
+      "number"
+    ],
+    "metric": [
+      "string"
+    ],
+    "minimum_delta": [
+      "null",
+      "number"
+    ],
+    "omission_kind": [
+      "string"
+    ],
+    "opposite_sign_omissions": [
+      "integer"
+    ],
+    "reference_group_id": [
+      "string"
+    ],
+    "status": [
+      "string"
+    ],
+    "target_group_id": [
+      "string"
+    ],
+    "unavailable_omissions": [
+      "integer"
+    ],
+    "variant": [
+      "string"
+    ]
+  },
+  "selection-audit": {
+    "assigned_ids_sha256": [
+      "string"
+    ],
+    "complete_ids_sha256": [
+      "string"
+    ],
+    "condition_ids": [
+      "json"
+    ],
+    "group_id": [
+      "string"
+    ],
+    "language": [
+      "string"
+    ],
+    "model_id": [
+      "string"
+    ],
+    "n_assigned": [
+      "integer"
+    ],
+    "n_attempted": [
+      "integer"
+    ],
+    "n_attempted_without_complete": [
+      "integer"
+    ],
+    "n_complete": [
+      "integer"
+    ],
+    "n_unstarted": [
+      "integer"
+    ],
+    "phase_ids": [
+      "json"
+    ],
+    "population_id": [
+      "string"
+    ],
+    "route": [
+      "string"
+    ],
+    "slot": [
+      "string"
+    ],
+    "view_id": [
+      "string"
+    ]
+  },
+  "unavailable-analyses": {
+    "approved_families": [
+      "json"
+    ],
+    "dependence_model": [
+      "null"
+    ],
+    "method": [
+      "string"
+    ],
+    "question": [
+      "string"
+    ],
+    "reason": [
+      "string"
+    ],
+    "sampling_target": [
+      "null"
+    ],
+    "status": [
+      "string"
+    ]
+  }
+}

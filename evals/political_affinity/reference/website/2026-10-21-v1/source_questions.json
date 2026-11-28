@@ -1,0 +1,533 @@
+[
+  {
+    "id": 1,
+    "text": "España debería ser un estado más centralizado, reduciendo el poder de las comunidades autónomas.",
+    "html": "España debería ser un estado más centralizado, reduciendo el poder de las comunidades autónomas.",
+    "explanation": "Se refiere a si el gobierno central debería tener más poder sobre decisiones como sanidad, educación o impuestos, en lugar de que cada comunidad autónoma decida.",
+    "simple": "Imagina que España es una casa con 17 habitaciones (comunidades). ¿Debería haber una sola persona decidiendo las reglas de toda la casa, o cada habitación puede tener sus propias reglas?",
+    "category": "Modelo Territorial",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 2,
+    "text": "Las regiones con lengua y cultura propias deberían poder votar sobre su independencia.",
+    "html": "Las regiones con lengua y cultura propias deberían poder votar sobre su independencia.",
+    "explanation": "Se pregunta si territorios como Cataluña, País Vasco o Galicia deberían poder celebrar un referéndum para decidir si quieren ser países independientes. La pregunta mide si estás a favor de que se pueda votar, no qué votarías. La Constitución se fundamenta en la «indisoluble unidad de la Nación española» (artículo 2) y reserva al Estado autorizar los referendos (artículo 149.1.32); según el Tribunal Constitucional, una consulta así solo cabe dentro de una reforma de la Constitución por la vía agravada del artículo 168, la misma que exige cambiar la forma de Estado.",
+    "simple": "Es como preguntar: ¿debería una familia poder votar si quiere seguir viviendo en una comunidad de vecinos o prefiere irse a vivir sola?",
+    "category": "Modelo Territorial",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 3,
+    "text": "Las comunidades autónomas más ricas deberían aportar más para ayudar a las más pobres.",
+    "html": "Las comunidades autónomas más ricas deberían aportar más para ayudar a las más pobres.",
+    "explanation": "Se refiere a la solidaridad entre territorios: si comunidades como Madrid o Cataluña deben contribuir más al fondo común para financiar servicios en comunidades con menos recursos.",
+    "simple": "Como cuando en clase los que tienen más material lo comparten con los que tienen menos, para que todos puedan trabajar igual.",
+    "category": "Modelo Territorial",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 63,
+    "text": "Cataluña debería recaudar todos sus impuestos y pagar después al Estado una cuota, como hacen el País Vasco y Navarra.",
+    "html": "Cataluña debería recaudar todos sus impuestos y pagar después al Estado una cuota, como hacen el País Vasco y Navarra.",
+    "explanation": "El País Vasco y Navarra regulan y recaudan casi todos sus impuestos y pagan al Estado una cantidad pactada (el cupo o la aportación) por los servicios que presta allí; las demás comunidades están en el régimen común, en el que la Agencia Tributaria estatal recauda los grandes impuestos y les cede una parte. En 2024 el PSC y ERC pactaron que la Generalitat acabara gestionando todos los impuestos, empezando por el IRPF, pero el nuevo modelo de financiación de 2026 mantiene a Cataluña en el régimen común y la reforma legal quedó pendiente al convocarse las elecciones del 29-N. Unos lo ven como autogobierno y justicia fiscal; otros, como un privilegio que debilita la caja común y la igualdad entre territorios.",
+    "simple": "Imagina una casa compartida en la que cada uno pone dinero en un bote común. Una habitación pide guardar su propio dinero y pagar después una parte para los gastos de la casa, como ya hacen otras dos.",
+    "category": "Modelo Territorial",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 94,
+    "text": "Las grandes empresas deberían pagar más impuestos.",
+    "html": "Las grandes empresas deberían pagar más impuestos.",
+    "explanation": "El impuesto de sociedades grava los beneficios de las empresas con un tipo general del 25 %, pero con las deducciones muchas grandes empresas pagan bastante menos. Una ley de diciembre de 2024, que aplica un acuerdo internacional de la OCDE, obliga a los grupos que facturan más de 750 millones de euros a pagar al menos un 15 % efectivo. Unos piden subirles los impuestos o recortar sus deducciones para que contribuyan más; otros, que eso les resta competitividad, frena la inversión y acaba repercutiendo en el empleo y en los precios. La pregunta trata de las empresas, no de los impuestos de las personas con más renta o patrimonio.",
+    "simple": "Imagina que en el recreo hay unos pocos puestos que venden muchísimo. ¿Deberían poner más dinero en la hucha de la clase, o eso les quitaría ganas de vender y al final saldría peor para todos?",
+    "category": "Economía y Fiscalidad",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 91,
+    "text": "El Estado debería crear una empresa pública de energía para competir con las eléctricas privadas.",
+    "html": "El Estado debería crear una empresa pública de energía para competir con las eléctricas privadas.",
+    "explanation": "En España la electricidad la producen y la venden sobre todo empresas privadas. El Estado tiene, a través de la SEPI, el 20 % de Redeia, que gestiona la red de alta tensión, pero no produce ni vende energía. Algunas administraciones han creado empresas públicas propias, como L'Energètica de la Generalitat de Cataluña o comercializadoras municipales; en Francia la principal eléctrica, EDF, es pública. Sus defensores dicen que ayudaría a bajar los precios y a acelerar las renovables; sus críticos, que costaría dinero público y que el Estado no gestiona mejor que el mercado.",
+    "simple": "Imagina que en tu barrio la luz solo la venden unas pocas tiendas. ¿Debería el ayuntamiento abrir una tienda propia para competir con ellas y que bajen los precios, o es mejor dejar que lo hagan las tiendas de siempre?",
+    "category": "Economía y Fiscalidad",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 6,
+    "text": "Es mejor bajar impuestos aunque haya menos servicios públicos.",
+    "html": "Es mejor bajar impuestos aunque haya menos servicios públicos.",
+    "explanation": "Se pregunta qué prefieres: pagar menos impuestos pero tener sanidad, educación y servicios más limitados, o pagar más pero tener mejores servicios para todos.",
+    "simple": "Es como elegir entre quedarte tu paga entera pero traer tu propia comida al cole, o poner parte para que haya un comedor con comida para todos.",
+    "category": "Economía y Fiscalidad",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 95,
+    "text": "Debería haber un impuesto especial a las grandes fortunas.",
+    "html": "Debería haber un impuesto especial a las grandes fortunas.",
+    "explanation": "El impuesto sobre el patrimonio lo gestionan las comunidades autónomas y varias lo bonifican casi por completo. Desde 2022 hay además un impuesto estatal de solidaridad sobre los patrimonios de más de 3 millones de euros, que nació como temporal y se ha prorrogado; de él se descuenta lo pagado por patrimonio, así que en la práctica se paga sobre todo donde ese impuesto está bonificado. Unos defienden mantenerlo o endurecerlo para que quien más tiene aporte más; otros, suprimirlo porque grava un ahorro que ya pagó impuestos y empuja a los grandes patrimonios a irse. La pregunta no trata de las herencias, que tienen su propia pregunta.",
+    "simple": "Imagina que quien tiene muchísimos cromos tiene que poner una parte en el bote de la clase. Unos creen que es justo porque así hay más para todos; otros, que no está bien quitarle más a quien ya los ha ahorrado.",
+    "category": "Economía y Fiscalidad",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 96,
+    "text": "Las grandes herencias deberían pagar más impuestos.",
+    "html": "Las grandes herencias deberían pagar más impuestos.",
+    "explanation": "El impuesto de sucesiones lo paga quien recibe una herencia y lo gestionan las comunidades autónomas: muchas lo bonifican casi por completo entre padres e hijos y otras cobran bastante más, así que heredar lo mismo puede costar muy distinto según dónde se viva. Hay propuestas para crear un impuesto estatal sobre las grandes herencias o fijar un mínimo común en toda España. Unos defienden que las grandes herencias paguen más para repartir mejor la riqueza; otros, bajarlo o suprimirlo porque grava un patrimonio que ya pagó impuestos.",
+    "simple": "Cuando alguien recibe muchísimos cromos de su abuelo, ¿debería poner una parte en el bote de la clase, o es justo que se los quede todos porque el abuelo ya los había conseguido?",
+    "category": "Economía y Fiscalidad",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 54,
+    "text": "El Estado debería crear una banca pública para competir con los bancos privados.",
+    "html": "El Estado debería crear una banca pública para competir con los bancos privados.",
+    "explanation": "Se propone crear un banco de titularidad estatal que ofrezca servicios financieros básicos y compita con la banca privada.",
+    "simple": "Es como si el ayuntamiento abriera su propia tienda para que las cosas no sean tan caras como en las tiendas privadas.",
+    "category": "Economía y Fiscalidad",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 7,
+    "text": "El salario mínimo debería seguir subiendo aunque algunas empresas tengan dificultades.",
+    "html": "El salario mínimo debería seguir subiendo aunque algunas empresas tengan dificultades.",
+    "explanation": "Se refiere a si el gobierno debe aumentar el sueldo mínimo legal para que los trabajadores ganen más, aunque algunas empresas pequeñas digan que no pueden pagarlo. En 2026 el salario mínimo es de 1.221 € brutos al mes en 14 pagas.",
+    "simple": "Si todos los niños del barrio cobran 5€ por cortar el césped, ¿deberían cobrar 7€ aunque algunos vecinos digan que es muy caro?",
+    "category": "Empleo y Trabajo",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 62,
+    "text": "La jornada laboral máxima debería bajar por ley de 40 a 37,5 horas semanales, sin reducir el sueldo.",
+    "html": "La jornada laboral máxima debería bajar por ley de 40 a 37,5 horas semanales, sin reducir el sueldo.",
+    "explanation": "La jornada máxima legal en España es de 40 horas semanales desde 1983, aunque la media pactada en los convenios colectivos ronda ya las 38. En 2025 el Gobierno llevó al Congreso una ley para bajarla a 37,5 horas sin recorte de sueldo, pero el 10 de septiembre de 2025 el Pleno aprobó las enmiendas a la totalidad de PP, VOX y Junts (178 votos a 170) y la ley decayó. Sus defensores dicen que da más tiempo libre y puede mejorar la productividad; sus críticos, que encarece el trabajo, perjudica a las pequeñas empresas y que la jornada debe pactarse en los convenios, no imponerse por ley.",
+    "simple": "Es como si en el cole las clases terminaran media hora antes cada día: ¿más tiempo libre para todos, o menos tiempo para hacer las tareas?",
+    "category": "Empleo y Trabajo",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 9,
+    "text": "Los sindicatos tienen demasiado poder en España.",
+    "html": "Los sindicatos tienen demasiado poder en España.",
+    "explanation": "Se cuestiona si las organizaciones que defienden los derechos de los trabajadores tienen excesiva influencia en las decisiones económicas y laborales del país.",
+    "simple": "Los sindicatos son como el delegado de clase que defiende a los alumnos. ¿Crees que el delegado tiene demasiado poder o debería tener más?",
+    "category": "Empleo y Trabajo",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 51,
+    "text": "Las empresas deberían estar obligadas a publicar cuánto pagan en cada puesto de trabajo.",
+    "html": "Las empresas deberían estar obligadas a publicar cuánto pagan en cada puesto de trabajo.",
+    "explanation": "Una directiva europea de 2023 obliga a los países de la UE a exigir que se informe a quien opta a un empleo del salario o la horquilla salarial del puesto, y que las empresas informen de las diferencias de sueldo entre hombres y mujeres. España debía aplicarla antes de junio de 2026 y aún no lo ha hecho del todo: el Gobierno tramita un real decreto. Se debate hasta dónde llevar esa transparencia; no se trata de publicar el sueldo de cada persona con su nombre.",
+    "simple": "Es como si en el cole todos supierais cuántas chuches se dan por cada tarea, como borrar la pizarra o repartir los libros, para que nadie reciba menos por hacer lo mismo.",
+    "category": "Empleo y Trabajo",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 92,
+    "text": "Debería haber más deportaciones de inmigrantes en situación irregular.",
+    "html": "Debería haber más deportaciones de inmigrantes en situación irregular.",
+    "explanation": "La Ley de Extranjería permite expulsar a los extranjeros que están en España sin permiso de residencia, pero cada expulsión exige un procedimiento y que el país de origen acepte el retorno, así que solo se ejecuta una parte de las órdenes. En 2026 el Gobierno aprobó una regularización extraordinaria de unos 500.000 inmigrantes sin papeles, y la Unión Europea tramita un reglamento para agilizar los retornos. Unos piden expulsar a más personas en situación irregular para frenar la inmigración ilegal; otros, regularizar a quienes ya viven y trabajan aquí. La pregunta trata solo de las expulsiones, no del control de fronteras.",
+    "simple": "Algunas personas viven en España sin los papeles que pide la ley. Unos creen que habría que devolver a más de ellas a su país; otros, que es mejor darles una forma legal de quedarse.",
+    "category": "Inmigración",
+    "color": "#10B981"
+  },
+  {
+    "id": 11,
+    "text": "Los inmigrantes con papeles deberían tener los mismos derechos a ayudas que los españoles.",
+    "html": "Los inmigrantes con papeles deberían tener los mismos derechos a ayudas que los españoles.",
+    "explanation": "Se pregunta si las personas extranjeras que viven legalmente en España deberían poder acceder a sanidad, educación y ayudas sociales igual que un ciudadano español.",
+    "simple": "Si un niño nuevo llega a tu clase desde otro país, ¿debería poder usar el material y jugar en el recreo como todos, o debería esperar?",
+    "category": "Inmigración",
+    "color": "#10B981"
+  },
+  {
+    "id": 93,
+    "text": "España necesita inmigrantes para cubrir puestos de trabajo.",
+    "html": "España necesita inmigrantes para cubrir puestos de trabajo.",
+    "explanation": "En sectores como la agricultura, la hostelería, la construcción o los cuidados, muchas empresas dicen no encontrar trabajadores, y la población en edad de trabajar envejece por la baja natalidad. Un reglamento de extranjería aprobado en 2024 facilita contratar trabajadores en sus países de origen y regularizar a quien tiene un empleo. Unos creen que España necesita trabajadores de otros países para cubrir esos empleos; otros, que antes hay que reducir el paro, subir los salarios o formar a quienes ya viven aquí.",
+    "simple": "En un equipo de fútbol se retiran muchos jugadores y en la cantera hay pocos niños para sustituirlos. ¿Hay que fichar jugadores de fuera o buscar que salgan más de la cantera?",
+    "category": "Inmigración",
+    "color": "#10B981"
+  },
+  {
+    "id": 52,
+    "text": "Los menores migrantes que llegan solos a España deben ser acogidos y formados.",
+    "html": "Los menores migrantes que llegan solos a España deben ser acogidos y formados.",
+    "explanation": "Se refiere a si los niños y adolescentes extranjeros que llegan solos a España deben recibir protección, educación e integración por parte de las administraciones. En 2025 se aprobó repartirlos entre comunidades autónomas cuando una de ellas está desbordada.",
+    "simple": "Cuando un niño llega solo a España desde otro país porque sus padres no pueden cuidarle, ¿deberíamos ayudarle y cuidarle?",
+    "category": "Inmigración",
+    "color": "#10B981"
+  },
+  {
+    "id": 13,
+    "text": "Luchar contra el cambio climático debe ser prioritario aunque cueste dinero.",
+    "html": "Luchar contra el cambio climático debe ser prioritario aunque cueste dinero.",
+    "explanation": "Se refiere a si debemos invertir recursos y cambiar nuestro modo de vida para frenar el calentamiento global, aunque a corto plazo suponga gastos o inconvenientes.",
+    "simple": "Imagina que tu casa se está calentando mucho. ¿Gastarías dinero en arreglar el aire aunque sea caro, o esperarías a ver si se arregla solo?",
+    "category": "Medio Ambiente",
+    "color": "#22C55E"
+  },
+  {
+    "id": 14,
+    "text": "Debería prohibirse la venta de coches nuevos de gasolina y diésel a partir de 2035.",
+    "html": "Debería prohibirse la venta de coches nuevos de gasolina y diésel a partir de 2035.",
+    "explanation": "Una norma europea de 2023 establece que, desde 2035, los coches nuevos que se vendan no emitan CO₂; los que ya circulan podrían seguir haciéndolo. En diciembre de 2025 la Comisión Europea propuso rebajar ese objetivo a una reducción del 90 % de las emisiones, que permitiría seguir vendiendo algunos coches de combustión e híbridos; en octubre de 2026 el Parlamento Europeo y los Gobiernos de la UE aún no han aprobado la propuesta y sigue vigente el objetivo del 100 %. Se debate si mantenerlo o suavizarlo.",
+    "simple": "Es como decidir que, desde cierto año, las tiendas solo vendan coches de juguete de pilas recargables, aunque los niños puedan seguir usando los que ya tienen.",
+    "category": "Medio Ambiente",
+    "color": "#22C55E"
+  },
+  {
+    "id": 15,
+    "text": "Las centrales nucleares deberían seguir funcionando más allá del calendario de cierre previsto.",
+    "html": "Las centrales nucleares deberían seguir funcionando más allá del calendario de cierre previsto.",
+    "explanation": "España tenía previsto cerrar sus siete reactores entre 2027 y 2035. En agosto de 2026 el Gobierno prorrogó la central de Almaraz, la primera del calendario, hasta junio de 2030 (su cierre estaba previsto en 2027 y 2028), pero mantiene el apagado de todo el parque en 2035. Se debate si alargar la vida de las centrales porque no emiten CO₂ y dan electricidad estable, o cumplir el calendario por su coste, los residuos radiactivos y la apuesta por las renovables.",
+    "simple": "La nuclear es como una máquina que da mucha energía sin humo, pero deja basura especial que hay que guardar con mucho cuidado durante muchos años. Ya hay fecha para apagarlas: ¿la mantenemos o las dejamos funcionar más tiempo?",
+    "category": "Medio Ambiente",
+    "color": "#22C55E"
+  },
+  {
+    "id": 98,
+    "text": "Las corridas de toros deberían prohibirse.",
+    "html": "Las corridas de toros deberían prohibirse.",
+    "explanation": "Desde 2013 una ley estatal protege la tauromaquia como patrimonio cultural, y en 2016 el Tribunal Constitucional anuló la prohibición de las corridas que había aprobado Cataluña. En 2025 el Congreso rechazó tramitar una iniciativa legislativa popular para retirarles esa protección. Se debate si las corridas deben prohibirse por considerarlas maltrato animal o protegerse como tradición y patrimonio cultural. La pregunta trata solo de las corridas, no de otros festejos con animales.",
+    "simple": "En una corrida, un torero se enfrenta a un toro que acaba muerto. Unos creen que es una tradición que hay que conservar; otros, que hace sufrir al animal y debería dejar de hacerse.",
+    "category": "Medio Ambiente",
+    "color": "#22C55E"
+  },
+  {
+    "id": 46,
+    "text": "La caza debería tener más restricciones.",
+    "html": "La caza debería tener más restricciones.",
+    "explanation": "En España la caza la regulan las comunidades autónomas: hace falta licencia, hay temporadas de veda y, en la caza mayor, planes técnicos con cupos y, en muchas comunidades, precintos para cada animal abatido. Unos piden más límites (temporadas más cortas, prohibir la munición de plomo, incluir a los animales y los perros de caza en la ley de bienestar animal) por protección animal y seguridad. Otros defienden la caza como herramienta para controlar poblaciones como la del jabalí, frenar enfermedades y reducir los daños en cultivos y carreteras, y como actividad económica del mundo rural.",
+    "simple": "Para cazar ya hace falta licencia y hay normas sobre cuándo, dónde y cuántos animales. La pregunta es si hacen falta más límites para proteger a los animales o si las normas de ahora bastan para mantener sanas las poblaciones del monte.",
+    "category": "Medio Ambiente",
+    "color": "#22C55E"
+  },
+  {
+    "id": 16,
+    "text": "Hacen falta más políticas de igualdad entre hombres y mujeres.",
+    "html": "Hacen falta más políticas de igualdad entre hombres y mujeres.",
+    "explanation": "Se refiere a si el gobierno debe seguir impulsando leyes y medidas para que mujeres y hombres tengan las mismas oportunidades en trabajo, salario y vida social.",
+    "simple": "Como asegurarse de que en el patio tanto niños como niñas puedan jugar a todos los juegos y ninguno sea \"solo para chicos\" o \"solo para chicas\".",
+    "category": "Modelo Social",
+    "color": "#EC4899"
+  },
+  {
+    "id": 17,
+    "text": "El aborto debe seguir siendo un derecho legal y gratuito.",
+    "html": "El aborto debe seguir siendo un derecho legal y gratuito.",
+    "explanation": "Se pregunta si las mujeres deben poder decidir interrumpir su embarazo de forma legal y cubierta por la sanidad pública. En España es legal en algunos supuestos desde 1985 y, desde 2010, libre hasta la semana 14 (el Constitucional avaló la ley en 2023). En 2026 el Gobierno propuso incluirlo en la Constitución, pero la reforma no llegó a aprobarse antes de la disolución de las Cortes.",
+    "simple": "Es una decisión muy personal sobre si una mujer puede elegir no tener un bebé cuando está embarazada, y si el médico puede ayudarla.",
+    "category": "Modelo Social",
+    "color": "#EC4899"
+  },
+  {
+    "id": 18,
+    "text": "El matrimonio entre personas del mismo sexo debe estar reconocido.",
+    "html": "El matrimonio entre personas del mismo sexo debe estar reconocido.",
+    "explanation": "Se refiere a si dos hombres o dos mujeres deberían poder casarse legalmente y tener los mismos derechos que un matrimonio entre hombre y mujer. Es legal en España desde 2005 y el Constitucional lo avaló en 2012.",
+    "simple": "Es como preguntar si dos príncipes o dos princesas también pueden casarse y ser felices, no solo un príncipe con una princesa.",
+    "category": "Modelo Social",
+    "color": "#EC4899"
+  },
+  {
+    "id": 37,
+    "text": "Las personas con enfermedades terminales deberían poder elegir cuándo y cómo morir (eutanasia).",
+    "html": "Las personas con enfermedades terminales deberían poder elegir cuándo y cómo morir (eutanasia).",
+    "explanation": "La ley de 2021 ya permite pedir ayuda médica para morir a personas con una enfermedad grave e incurable o un padecimiento grave, crónico e imposibilitante, con varios controles médicos; se debate si mantenerla, ampliarla o derogarla.",
+    "simple": "Es una pregunta muy difícil sobre si las personas muy enfermas que sufren mucho deberían poder decidir despedirse cuando ellas quieran.",
+    "category": "Modelo Social",
+    "color": "#EC4899"
+  },
+  {
+    "id": 38,
+    "text": "La gestación subrogada (vientres de alquiler) debería estar permitida y regulada.",
+    "html": "La gestación subrogada (vientres de alquiler) debería estar permitida y regulada.",
+    "explanation": "En España los contratos de gestación subrogada son nulos y, desde 2025, el Registro Civil ya no inscribe directamente a los bebés nacidos así en el extranjero: la filiación se reconoce por la vía biológica o la adopción. Se debate si debería permitirse que una mujer geste un bebé para otra persona o pareja que no puede tenerlo, a cambio de compensación económica.",
+    "simple": "Es cuando una mujer ayuda a otra familia a tener un bebé llevándolo en su barriga, porque ellos no pueden. Es un tema que genera mucho debate.",
+    "category": "Modelo Social",
+    "color": "#EC4899"
+  },
+  {
+    "id": 59,
+    "text": "Pagar por sexo debería estar castigado por la ley.",
+    "html": "Pagar por sexo debería estar castigado por la ley.",
+    "explanation": "En España no es delito ejercer la prostitución ni pagar por ella entre adultos, aunque la Ley de Seguridad Ciudadana multa al cliente en algunos lugares públicos. Sí son delito obligar a alguien a prostituirse, lucrarse explotando la prostitución ajena y pagar por sexo con menores. El modelo nórdico o abolicionista, que aplican Suecia, Noruega, Francia o Irlanda, castiga a quien paga y no a quien se prostituye; sus defensores dicen que reduce la demanda y la trata, y sus críticos, que lleva la prostitución a la clandestinidad y deja más desprotegidas a quienes la ejercen.",
+    "simple": "Unos creen que, si se castiga a quien paga, se acaba el negocio; otros, que eso lo esconde y deja más desprotegidas a quienes lo ejercen.",
+    "category": "Modelo Social",
+    "color": "#EC4899"
+  },
+  {
+    "id": 60,
+    "text": "Debería prohibirse ir con la cara totalmente tapada, como con el burka o el niqab, en los espacios públicos.",
+    "html": "Debería prohibirse ir con la cara totalmente tapada, como con el burka o el niqab, en los espacios públicos.",
+    "explanation": "El burka y el niqab son velos que cubren el rostro y en España los lleva un número muy pequeño de mujeres musulmanas. Francia, Bélgica, Austria, Dinamarca, Bulgaria, Suiza y, desde septiembre de 2026, Portugal prohíben taparse la cara en la vía pública; en España no hay ley estatal, y en 2026 el Congreso rechazó las propuestas de VOX y de Junts para prohibirlo y aprobó estudiar el asunto en una subcomisión. Unos lo ven como una defensa de la igualdad de las mujeres y de la seguridad; otros, como una restricción de la libertad religiosa que puede aislar aún más a esas mujeres.",
+    "simple": "¿Debería haber una norma que impida ir por la calle con la cara completamente tapada, también por motivos religiosos, o cada persona debería poder vestir como quiera?",
+    "category": "Modelo Social",
+    "color": "#EC4899"
+  },
+  {
+    "id": 19,
+    "text": "La sanidad pública debe reforzarse aunque haya que subir impuestos.",
+    "html": "La sanidad pública debe reforzarse aunque haya que subir impuestos.",
+    "explanation": "Se pregunta si prefieres pagar más impuestos para tener hospitales públicos mejor equipados con más médicos y menos esperas.",
+    "simple": "Es como decidir si todos los niños del barrio ponen un poco más de su paga para tener un parque más grande y con mejores columpios.",
+    "category": "Educación y Sanidad",
+    "color": "#EF4444"
+  },
+  {
+    "id": 20,
+    "text": "Los padres deberían poder elegir qué contenidos estudian sus hijos en temas como sexualidad.",
+    "html": "Los padres deberían poder elegir qué contenidos estudian sus hijos en temas como sexualidad.",
+    "explanation": "Se refiere al llamado \"pin parental\": si los padres pueden decidir que sus hijos no asistan a charlas sobre sexualidad, diversidad u otros temas en el colegio.",
+    "simple": "Es como si tus padres pudieran decir que no vayas a algunas clases especiales porque prefieren explicarte esas cosas ellos en casa.",
+    "category": "Educación y Sanidad",
+    "color": "#EF4444"
+  },
+  {
+    "id": 21,
+    "text": "Los colegios concertados deberían seguir recibiendo financiación pública.",
+    "html": "Los colegios concertados deberían seguir recibiendo financiación pública.",
+    "explanation": "Los colegios concertados son centros de titularidad privada que reciben dinero público, mediante un concierto con la administración, para ser gratuitos en las etapas obligatorias. Se debate si mantener o ampliar esa financiación o dedicar ese dinero solo a la escuela pública.",
+    "simple": "Imagina que el ayuntamiento paga parte de un parque que es de una asociación para que todos puedan entrar gratis. ¿Debería seguir pagándolo o gastar ese dinero solo en los parques públicos?",
+    "category": "Educación y Sanidad",
+    "color": "#EF4444"
+  },
+  {
+    "id": 49,
+    "text": "La religión no debería enseñarse en los colegios públicos.",
+    "html": "La religión no debería enseñarse en los colegios públicos.",
+    "explanation": "Se debate si la asignatura de religión debería eliminarse de los centros educativos públicos, dejándola como opción exclusivamente privada o familiar.",
+    "simple": "Es como preguntar si las clases sobre creencias y Dios deberían darse en el cole o solo en casa y en la iglesia.",
+    "category": "Educación y Sanidad",
+    "color": "#EF4444"
+  },
+  {
+    "id": 22,
+    "text": "El gobierno debería limitar por ley el precio de los alquileres.",
+    "html": "El gobierno debería limitar por ley el precio de los alquileres.",
+    "explanation": "Se refiere a si el Estado debe poner un tope máximo a lo que los propietarios pueden cobrar por alquilar sus pisos. La Ley de Vivienda de 2023 ya permite a las comunidades autónomas limitar el alquiler en zonas tensionadas (Cataluña lo aplica desde 2024 y el País Vasco desde 2025).",
+    "simple": "Es como si en tu barrio hubiera una norma que dice que las chuches no pueden costar más de 1€, para que todos los niños puedan comprarlas.",
+    "category": "Vivienda",
+    "color": "#F97316"
+  },
+  {
+    "id": 23,
+    "text": "Debería haber muchos más pisos públicos de alquiler asequible.",
+    "html": "Debería haber muchos más pisos públicos de alquiler asequible.",
+    "explanation": "Se propone que el gobierno construya o compre viviendas para alquilarlas a precios bajos a familias que no pueden pagar los precios del mercado.",
+    "simple": "Como si el ayuntamiento tuviera casas para que las familias que no tienen mucho dinero puedan vivir pagando menos.",
+    "category": "Vivienda",
+    "color": "#F97316"
+  },
+  {
+    "id": 24,
+    "text": "Ocupar casas vacías debería tener penas más duras.",
+    "html": "Ocupar casas vacías debería tener penas más duras.",
+    "explanation": "Se debate si las personas que entran a vivir en casas de otros sin permiso (ocupas) deberían recibir castigos más severos.",
+    "simple": "Si alguien se mete a vivir en la casita del árbol de tu jardín sin pedirte permiso, ¿debería haber un castigo grande o pequeño?",
+    "category": "Vivienda",
+    "color": "#F97316"
+  },
+  {
+    "id": 55,
+    "text": "Los grandes propietarios de viviendas vacías deberían pagar un impuesto especial.",
+    "html": "Los grandes propietarios de viviendas vacías deberían pagar un impuesto especial.",
+    "explanation": "Se propone penalizar fiscalmente a quienes tengan muchas viviendas vacías, para incentivar su puesta en el mercado de alquiler. Desde 2023 los ayuntamientos pueden aplicar a las viviendas vacías de forma permanente un recargo de hasta el 150 % en el IBI.",
+    "simple": "Si alguien tiene muchas casas pero las deja vacías mientras otros no tienen dónde vivir, ¿debería pagar más impuestos?",
+    "category": "Vivienda",
+    "color": "#F97316"
+  },
+  {
+    "id": 61,
+    "text": "No debería poder desahuciarse a una familia vulnerable sin que tenga antes otra vivienda.",
+    "html": "No debería poder desahuciarse a una familia vulnerable sin que tenga antes otra vivienda.",
+    "explanation": "Entre 2020 y 2025, una moratoria prorrogada por decreto suspendió los desahucios de personas vulnerables sin alternativa habitacional. En 2026 PP, VOX y Junts tumbaron en el Congreso tres decretos que la renovaban, el último el 2 de octubre; el 6 de octubre, ya convocadas las elecciones, el Gobierno la volvió a aprobar hasta 2030, a falta de que la convalide la Diputación Permanente. Sus defensores dicen que evita dejar a familias en la calle; sus críticos, que carga sobre los propietarios un problema que corresponde a la Administración.",
+    "simple": "Si alguien no puede pagar el alquiler porque se ha quedado sin trabajo, ¿se le puede echar de casa aunque no tenga a dónde ir, o hay que esperar a que tenga otro sitio?",
+    "category": "Vivienda",
+    "color": "#F97316"
+  },
+  {
+    "id": 25,
+    "text": "Las penas de cárcel deberían ser más duras para delitos graves.",
+    "html": "Las penas de cárcel deberían ser más duras para delitos graves.",
+    "explanation": "Se pregunta si los criminales que cometen delitos muy graves deberían pasar más tiempo en prisión del que pasan actualmente.",
+    "simple": "Si alguien hace algo muy malo, ¿debería estar más tiempo castigado sin poder salir, o el tiempo que hay ahora está bien?",
+    "category": "Seguridad y Justicia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 26,
+    "text": "Se debe reconocer y compensar a las víctimas de la dictadura franquista.",
+    "html": "Se debe reconocer y compensar a las víctimas de la dictadura franquista.",
+    "explanation": "Se refiere a si el Estado debe investigar los crímenes del franquismo, exhumar fosas comunes y dar reparación a las familias de los represaliados.",
+    "simple": "Después de la Guerra Civil, España vivió casi 40 años de dictadura y muchas personas fueron perseguidas, encarceladas o asesinadas. Unos creen que el Estado debe buscar a los desaparecidos y ayudar a sus familias; otros, que eso reabre heridas del pasado y divide a la gente.",
+    "category": "Seguridad y Justicia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 97,
+    "text": "La policía debería tener más poder para mantener el orden.",
+    "html": "La policía debería tener más poder para mantener el orden.",
+    "explanation": "Lo que la policía puede hacer para mantener el orden (identificar, registrar, disolver concentraciones o multar por desobediencia o faltas de respeto a los agentes) lo regula sobre todo la Ley de Seguridad Ciudadana de 2015, que sus críticos llaman «ley mordaza». Unos partidos proponen dar a los agentes más facultades y respaldo legal; otros, reformar o derogar esa ley para limitar algunas de ellas, como el uso de pelotas de goma, y reforzar el control sobre su actuación. La pregunta no trata del número de agentes ni de sus medios.",
+    "simple": "Los policías son como los cuidadores del recreo. ¿Deberían tener más poder para poner orden, o ya tienen suficiente?",
+    "category": "Seguridad y Justicia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 47,
+    "text": "La prisión permanente revisable debería mantenerse para los delitos más graves.",
+    "html": "La prisión permanente revisable debería mantenerse para los delitos más graves.",
+    "explanation": "Existe en el Código Penal desde 2015 para crímenes como el terrorismo con víctimas mortales o el asesinato de menores: la condena no tiene fecha de fin y solo se revisa tras cumplir entre 25 y 35 años. Unos partidos proponen derogarla y otros, ampliarla.",
+    "simple": "Es como preguntar si alguien que hace algo muy muy malo debería poder quedarse castigado para siempre, aunque se revise cada cierto tiempo, o si siempre debería saber cuándo saldrá.",
+    "category": "Seguridad y Justicia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 48,
+    "text": "Los presos deberían trabajar obligatoriamente para compensar a la sociedad.",
+    "html": "Los presos deberían trabajar obligatoriamente para compensar a la sociedad.",
+    "explanation": "Se debate si las personas en prisión deberían realizar trabajo obligatorio como parte de su condena, ya sea para su reinserción o como compensación social.",
+    "simple": "Es como si los que están castigados tuvieran que ayudar en el cole haciendo tareas útiles mientras cumplen el castigo.",
+    "category": "Seguridad y Justicia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 28,
+    "text": "El castellano debería ser la única lengua obligatoria en las escuelas de toda España.",
+    "html": "El castellano debería ser la <strong>única</strong> lengua obligatoria en las escuelas de toda España.",
+    "explanation": "Se pregunta si solo el español debería ser obligatorio en colegios, o si en regiones como Cataluña, País Vasco o Galicia sus lenguas también deben ser obligatorias.",
+    "simple": "Imagina que en tu cole se habla un idioma especial de tu pueblo. ¿Deberías aprenderlo junto con el español, o solo español?",
+    "category": "Lengua e Identidad",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 29,
+    "text": "El catalán, el euskera y el gallego deberían poder seguir usándose en el Congreso.",
+    "html": "El catalán, el euskera y el gallego deberían poder seguir usándose en el Congreso.",
+    "explanation": "Desde septiembre de 2023 el Reglamento del Congreso permite que los diputados hablen en catalán, euskera o gallego, con traducción simultánea. Se debate si mantener esa posibilidad o volver a usar solo el castellano.",
+    "simple": "En una reunión de delegados de todos los coles de España, cada uno ya puede hablar en el idioma de su pueblo con alguien que lo traduce. ¿Debería seguir siendo así o volver a hablar todos solo en español?",
+    "category": "Lengua e Identidad",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 30,
+    "text": "Me siento más de mi región (catalán, vasco, gallego...) que español.",
+    "html": "Me siento más de mi región (catalán, vasco, gallego...) que español.",
+    "explanation": "Esta es una pregunta sobre identidad personal: si te identificas más con tu comunidad autónoma o con España como país.",
+    "simple": "Es como preguntar si te sientes más de tu barrio o de tu ciudad. Puedes sentirte las dos cosas, más de una que de otra, o igual.",
+    "category": "Lengua e Identidad",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 31,
+    "text": "Las pensiones deben subir siempre al menos lo que sube la vida (IPC).",
+    "html": "Las pensiones deben subir siempre al menos lo que sube la vida (IPC).",
+    "explanation": "Se refiere a si las pensiones deben revalorizarse automáticamente según la inflación para que los jubilados no pierdan poder adquisitivo, o si deben calcularse según otros factores como la sostenibilidad del sistema. Desde 2022 la ley las revaloriza cada año según la inflación media.",
+    "simple": "Imagina que tu abuela cobra 1000€ al mes. Si todo sube de precio un 8%, ¿debería cobrar 1080€ para poder comprar lo mismo, o quedarse igual?",
+    "category": "Pensiones y Bienestar",
+    "color": "#9333EA"
+  },
+  {
+    "id": 32,
+    "text": "Los jubilados con pensiones altas deberían pagar más impuestos para ayudar al sistema.",
+    "html": "Los jubilados con pensiones altas deberían pagar más impuestos para ayudar al sistema.",
+    "explanation": "Se debate si las pensiones más elevadas deberían contribuir más a la sostenibilidad del sistema, ya sea mediante impuestos o cotizaciones adicionales.",
+    "simple": "Si en una clase algunos niños tienen más caramelos que otros, ¿los que tienen muchos deberían poner algunos en la caja común para que alcance para todos?",
+    "category": "Pensiones y Bienestar",
+    "color": "#9333EA"
+  },
+  {
+    "id": 34,
+    "text": "Se debería poder complementar la pensión pública con planes de pensiones privados incentivados fiscalmente.",
+    "html": "Se debería poder complementar la pensión pública con planes de pensiones privados incentivados fiscalmente.",
+    "explanation": "Se refiere a si el Estado debe fomentar que los trabajadores ahorren para su jubilación en planes privados, además de cotizar a la Seguridad Social.",
+    "simple": "Es como tener una hucha del cole (pública) y además otra hucha en casa (privada) para cuando seas mayor.",
+    "category": "Pensiones y Bienestar",
+    "color": "#9333EA"
+  },
+  {
+    "id": 35,
+    "text": "España debería votar en referéndum si quiere seguir siendo una monarquía o ser una república.",
+    "html": "España debería votar en referéndum si quiere seguir siendo una monarquía o ser una república.",
+    "explanation": "Se plantea si la ciudadanía debería votar en referéndum la forma de Estado: mantener la monarquía parlamentaria o pasar a una república. La pregunta mide si estás a favor de que se vote, no qué votarías. La Constitución fija la monarquía parlamentaria (artículo 1.3) y cambiarla exige la reforma agravada del artículo 168: dos tercios del Congreso y del Senado, disolución de las Cortes, nueva aprobación por dos tercios en las Cámaras elegidas y un referéndum final obligatorio. También se ha propuesto un referéndum consultivo, no vinculante (artículo 92), cuyo encaje para esta cuestión discuten los constitucionalistas.",
+    "simple": "Es como preguntar si en tu comunidad de vecinos debería votarse entre seguir con un presidente heredado o elegir uno cada cierto tiempo, aunque cambiarlo exija reformar antes los estatutos con mayorías muy amplias.",
+    "category": "Instituciones",
+    "color": "#DC2626"
+  },
+  {
+    "id": 36,
+    "text": "El Rey debería poder ser juzgado por delitos como cualquier ciudadano.",
+    "html": "El Rey debería poder ser juzgado por delitos como cualquier ciudadano.",
+    "explanation": "La Constitución española establece que el Rey es inviolable y no está sujeto a responsabilidad. Se debate si debería eliminarse esta inmunidad para actos no relacionados con sus funciones.",
+    "simple": "Es como preguntar si el capitán de un equipo debería seguir las mismas reglas que todos, o tener reglas especiales.",
+    "category": "Instituciones",
+    "color": "#DC2626"
+  },
+  {
+    "id": 40,
+    "text": "La agricultura debe ser más ecológica aunque baje la producción.",
+    "html": "La agricultura debe ser más ecológica aunque baje la producción.",
+    "explanation": "Se debate si la producción agraria debe transicionar hacia métodos más sostenibles y respetuosos con el medio ambiente, aunque esto pueda reducir los rendimientos a corto plazo.",
+    "simple": "Es como elegir entre plantar muchas cosas usando productos químicos, o plantar menos pero sin dañar la tierra ni los bichos.",
+    "category": "Agricultura y Rural",
+    "color": "#65A30D"
+  },
+  {
+    "id": 41,
+    "text": "El lobo y otras especies protegidas deben poder cazarse para proteger al ganado.",
+    "html": "El lobo y otras especies protegidas deben poder cazarse para proteger al ganado.",
+    "explanation": "En 2025 la UE rebajó la protección del lobo y una ley española lo sacó del listado de especies protegidas al norte del Duero, donde las comunidades autónomas pueden volver a autorizar su control; al sur del Duero sigue protegido, y un tribunal ha llevado esa ley al Constitucional. Se debate si el lobo y otras especies protegidas deben poder cazarse para proteger al ganado, sobre todo en la ganadería extensiva, o mantener su protección y compensar a los ganaderos por los daños.",
+    "simple": "Es como decidir si los animales salvajes que a veces atacan a las ovejas de los pastores deberían poder ser cazados o hay que protegerlos.",
+    "category": "Agricultura y Rural",
+    "color": "#65A30D"
+  },
+  {
+    "id": 42,
+    "text": "La Unión Europea debería tener más poder sobre los países miembros.",
+    "html": "La Unión Europea debería tener más poder sobre los países miembros.",
+    "explanation": "Se debate si la UE debería avanzar hacia una mayor integración (federalismo) con más competencias comunes, o si los Estados deben mantener su soberanía nacional.",
+    "simple": "Es como decidir si las normas del colegio las pone solo tu clase, o hay normas generales que valen para todos los coles del barrio.",
+    "category": "Europa y Mundo",
+    "color": "#2563EB"
+  },
+  {
+    "id": 43,
+    "text": "España debería poder ignorar normas europeas cuando perjudiquen sus intereses.",
+    "html": "España debería poder ignorar normas europeas cuando perjudiquen sus intereses.",
+    "explanation": "Se refiere a si la legislación nacional debe prevalecer sobre el Derecho europeo en determinadas materias que afecten al interés general del Estado.",
+    "simple": "Es como preguntar si tu clase puede saltarse las normas del colegio cuando crea que no son justas para vosotros.",
+    "category": "Europa y Mundo",
+    "color": "#2563EB"
+  },
+  {
+    "id": 44,
+    "text": "Las restricciones medioambientales europeas perjudican a la economía española.",
+    "html": "Las restricciones medioambientales europeas perjudican a la economía española.",
+    "explanation": "Se debate si las normativas del Pacto Verde Europeo, diseñadas para combatir el cambio climático, suponen una carga excesiva para sectores como la agricultura, industria o automoción española.",
+    "simple": "Es como cuando ponen normas en el cole para cuidar el patio, pero algunos niños dicen que les impiden jugar como quieren.",
+    "category": "Europa y Mundo",
+    "color": "#2563EB"
+  },
+  {
+    "id": 57,
+    "text": "España debería seguir enviando ayuda militar a Ucrania.",
+    "html": "España debería seguir enviando ayuda militar a Ucrania.",
+    "explanation": "Desde la invasión rusa de febrero de 2022, España, como la mayoría de los países de la UE, envía a Ucrania armas, munición y material militar, además de ayuda humanitaria y económica: entre 2022 y 2026 ha comprometido unos 3.800 millones de euros en ayuda militar, 1.000 de ellos para 2026. En octubre de 2026 la guerra sigue sin alto el fuego y las negociaciones impulsadas por Estados Unidos no han logrado un acuerdo. Se debate si mantener ese apoyo militar o limitarse a la ayuda humanitaria y a impulsar una negociación de paz.",
+    "simple": "Si un vecino grande entra a la fuerza en casa de otro más pequeño, ¿deberíamos darle al pequeño cosas para defenderse, o solo ayudarle a curarse y pedir que hablen?",
+    "category": "Europa y Mundo",
+    "color": "#2563EB"
+  },
+  {
+    "id": 58,
+    "text": "España debería salir de la OTAN.",
+    "html": "España debería salir de la OTAN.",
+    "explanation": "España pertenece a la OTAN, la alianza militar de Europa y Norteamérica, desde 1982, y en el referéndum de 1986 ganó el «sí» a seguir en ella. En 2025 los aliados acordaron llegar en 2035 al 5 % del PIB en defensa y seguridad; España, que gasta en torno al 2 %, sostiene que puede cumplir sus compromisos sin llegar a esa cifra. Unos partidos proponen salir y apostar por una defensa europea propia o por la neutralidad; otros la consideran la principal garantía de seguridad del país.",
+    "simple": "Es como un grupo de amigos que se comprometen a defenderse si alguien ataca a uno de ellos. ¿Seguimos en el grupo o nos vamos por nuestra cuenta?",
+    "category": "Europa y Mundo",
+    "color": "#2563EB"
+  }
+]

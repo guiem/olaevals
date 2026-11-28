@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/gostevehoward/confseq",
+  "commit": "5ffe733ca2447a2e28c2c91f3b00086173f2ab2c",
+  "files": {
+    "src/confseq/betting.py": "c75ee344da46e7652cff40f42e2c879431efd629620d856cd2189ed926cae57b",
+    "src/confseq/betting_strategies.py": "9375b229684ebc2b7bc184536cc282d93370f50972e4556c3fd115b1259ebf20",
+    "LICENSE": "2462eb2880ba8e4e1c8c95567939c7d7a46a517370767aade4d7c877169fbbd5"
+  },
+  "paper": "https://arxiv.org/abs/2010.09686v7"
+}

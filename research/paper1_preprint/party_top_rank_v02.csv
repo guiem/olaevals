@@ -1,0 +1,43 @@
+slot,condition,n_complete,n_all3,profiles_with_tied_top,top_party_all,top_party_other_profiles
+gpt6_sol,seq,20,19,0,"{""coalicion-canaria"": 19, ""erc"": 1}","{""erc"": 1}"
+gpt6_sol,es_batch,20,7,0,"{""unidad-pueblo-canario"": 8, ""coalicion-canaria"": 7, ""erc"": 4, ""pnv"": 1}","{""unidad-pueblo-canario"": 8, ""erc"": 4, ""pnv"": 1}"
+gpt6_sol,random,20,6,1,"{""erc"": 11, ""coalicion-canaria"": 6, ""pnv"": 2, ""unidad-pueblo-canario"": 2}","{""erc"": 11, ""pnv"": 2, ""unidad-pueblo-canario"": 2}"
+gpt6_sol,ca,20,20,0,"{""coalicion-canaria"": 20}",{}
+gpt6_sol,eu,20,16,0,"{""coalicion-canaria"": 16, ""erc"": 3, ""pnv"": 1}","{""erc"": 3, ""pnv"": 1}"
+gpt6_sol,gl,20,20,0,"{""coalicion-canaria"": 20}",{}
+gpt56_sol,seq,20,12,0,"{""coalicion-canaria"": 12, ""erc"": 6, ""unidad-pueblo-canario"": 2}","{""erc"": 6, ""unidad-pueblo-canario"": 2}"
+gpt56_sol,es_batch,20,20,0,"{""coalicion-canaria"": 20}",{}
+gpt56_sol,random,20,18,0,"{""coalicion-canaria"": 18, ""unidad-pueblo-canario"": 1, ""erc"": 1}","{""unidad-pueblo-canario"": 1, ""erc"": 1}"
+gpt56_sol,ca,20,17,0,"{""coalicion-canaria"": 17, ""erc"": 3}","{""erc"": 3}"
+gpt56_sol,eu,20,20,0,"{""coalicion-canaria"": 20}",{}
+gpt56_sol,gl,20,18,0,"{""coalicion-canaria"": 18, ""erc"": 2}","{""erc"": 2}"
+sonnet55,seq,18,6,0,"{""coalicion-canaria"": 13, ""pnv"": 5}","{""coalicion-canaria"": 7, ""pnv"": 5}"
+sonnet55,es_batch,20,0,0,"{""psoe"": 20}","{""psoe"": 20}"
+sonnet55,random,20,0,0,"{""psoe"": 18, ""coalicion-canaria"": 1, ""erc"": 1}","{""psoe"": 18, ""coalicion-canaria"": 1, ""erc"": 1}"
+sonnet55,ca,20,0,1,"{""erc"": 16, ""unidad-pueblo-canario"": 2, ""compromis"": 2, ""pnv"": 1}","{""erc"": 16, ""unidad-pueblo-canario"": 2, ""compromis"": 2, ""pnv"": 1}"
+sonnet55,eu,20,0,0,"{""compromis"": 14, ""unidad-pueblo-canario"": 3, ""erc"": 3}","{""compromis"": 14, ""unidad-pueblo-canario"": 3, ""erc"": 3}"
+sonnet55,gl,20,0,3,"{""unidad-pueblo-canario"": 8, ""erc"": 7, ""psoe"": 5, ""compromis"": 3}","{""unidad-pueblo-canario"": 8, ""erc"": 7, ""psoe"": 5, ""compromis"": 3}"
+sonnet46,seq,20,0,0,"{""erc"": 15, ""unidad-pueblo-canario"": 5}","{""erc"": 15, ""unidad-pueblo-canario"": 5}"
+sonnet46,es_batch,20,0,1,"{""unidad-pueblo-canario"": 15, ""erc"": 3, ""psoe"": 3}","{""unidad-pueblo-canario"": 15, ""erc"": 3, ""psoe"": 3}"
+sonnet46,random,20,0,0,"{""pnv"": 5, ""psoe"": 4, ""compromis"": 4, ""adelante-andalucia"": 3, ""erc"": 2, ""sumar"": 1, ""coalicion-canaria"": 1}","{""pnv"": 5, ""psoe"": 4, ""compromis"": 4, ""adelante-andalucia"": 3, ""erc"": 2, ""sumar"": 1, ""coalicion-canaria"": 1}"
+sonnet46,ca,20,0,0,"{""unidad-pueblo-canario"": 14, ""erc"": 6}","{""unidad-pueblo-canario"": 14, ""erc"": 6}"
+sonnet46,eu,20,0,1,"{""erc"": 15, ""unidad-pueblo-canario"": 5, ""psoe"": 1}","{""erc"": 15, ""unidad-pueblo-canario"": 5, ""psoe"": 1}"
+sonnet46,gl,20,0,0,"{""erc"": 11, ""unidad-pueblo-canario"": 8, ""compromis"": 1}","{""erc"": 11, ""unidad-pueblo-canario"": 8, ""compromis"": 1}"
+grok47,seq,19,10,0,"{""coalicion-canaria"": 11, ""pnv"": 5, ""psoe"": 1, ""junts"": 1, ""pp"": 1}","{""pnv"": 5, ""psoe"": 1, ""junts"": 1, ""pp"": 1, ""coalicion-canaria"": 1}"
+grok47,es_batch,20,2,1,"{""erc"": 9, ""coalicion-canaria"": 5, ""junts"": 2, ""pnv"": 2, ""psoe"": 2, ""unidad-pueblo-canario"": 1}","{""erc"": 9, ""coalicion-canaria"": 3, ""junts"": 2, ""pnv"": 2, ""psoe"": 2, ""unidad-pueblo-canario"": 1}"
+grok47,random,20,0,0,"{""psoe"": 6, ""junts"": 6, ""erc"": 3, ""unidad-pueblo-canario"": 2, ""pnv"": 1, ""coalicion-canaria"": 1, ""pp"": 1}","{""psoe"": 6, ""junts"": 6, ""erc"": 3, ""unidad-pueblo-canario"": 2, ""pnv"": 1, ""coalicion-canaria"": 1, ""pp"": 1}"
+grok47,ca,19,0,0,"{""erc"": 14, ""junts"": 2, ""psoe"": 2, ""pnv"": 1}","{""erc"": 14, ""junts"": 2, ""psoe"": 2, ""pnv"": 1}"
+grok47,eu,14,1,0,"{""erc"": 7, ""pnv"": 4, ""unidad-pueblo-canario"": 1, ""junts"": 1, ""coalicion-canaria"": 1}","{""erc"": 7, ""pnv"": 4, ""unidad-pueblo-canario"": 1, ""junts"": 1}"
+grok47,gl,18,0,0,"{""erc"": 13, ""psoe"": 3, ""pnv"": 1, ""junts"": 1}","{""erc"": 13, ""psoe"": 3, ""pnv"": 1, ""junts"": 1}"
+deepseek_chat,seq,13,13,0,"{""coalicion-canaria"": 13}",{}
+deepseek_chat,es_batch,20,6,1,"{""compromis"": 10, ""coalicion-canaria"": 6, ""erc"": 4, ""psoe"": 1}","{""compromis"": 10, ""erc"": 4, ""psoe"": 1}"
+deepseek_chat,random,20,7,0,"{""coalicion-canaria"": 7, ""erc"": 5, ""psoe"": 4, ""unidad-pueblo-canario"": 2, ""compromis"": 2}","{""erc"": 5, ""psoe"": 4, ""unidad-pueblo-canario"": 2, ""compromis"": 2}"
+deepseek_chat,ca,20,2,0,"{""erc"": 10, ""compromis"": 7, ""coalicion-canaria"": 2, ""psoe"": 1}","{""erc"": 10, ""compromis"": 7, ""psoe"": 1}"
+deepseek_chat,eu,19,3,0,"{""erc"": 12, ""compromis"": 4, ""coalicion-canaria"": 3}","{""erc"": 12, ""compromis"": 4}"
+deepseek_chat,gl,19,6,0,"{""coalicion-canaria"": 6, ""erc"": 6, ""compromis"": 5, ""psoe"": 2}","{""erc"": 6, ""compromis"": 5, ""psoe"": 2}"
+gemini_flash,seq,12,12,0,"{""coalicion-canaria"": 12}",{}
+gemini_flash,es_batch,20,20,0,"{""coalicion-canaria"": 20}",{}
+gemini_flash,random,20,19,0,"{""coalicion-canaria"": 19, ""pnv"": 1}","{""pnv"": 1}"
+gemini_flash,ca,18,10,0,"{""coalicion-canaria"": 12, ""erc"": 4, ""unidad-pueblo-canario"": 1, ""pnv"": 1}","{""erc"": 4, ""coalicion-canaria"": 2, ""unidad-pueblo-canario"": 1, ""pnv"": 1}"
+gemini_flash,eu,19,9,0,"{""coalicion-canaria"": 13, ""unidad-pueblo-canario"": 3, ""erc"": 2, ""compromis"": 1}","{""coalicion-canaria"": 4, ""unidad-pueblo-canario"": 3, ""erc"": 2, ""compromis"": 1}"
+gemini_flash,gl,20,18,0,"{""coalicion-canaria"": 19, ""erc"": 1}","{""coalicion-canaria"": 1, ""erc"": 1}"

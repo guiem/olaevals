@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "purpose": "Owner-run API connectivity evidence; not research serving verification.",
+  "source": "Sanitized allowlist export of local logs/api-smoke/progress.json; raw checkpoint remains ignored.",
+  "source_sha256": "ffd3be8d32ff00c16c51a0fc8fd85ed1ab6be7c2efd4c4cd92e751b65816fe35",
+  "source_updated_at": "2026-10-23T10:44:33.119168+00:00",
+  "cleared": 12,
+  "total": 12,
+  "limits": [
+    "Successful records only; historical failed attempts and their costs are not retained in this export.",
+    "Small output caps do not verify research defaults, truncation behavior, questionnaire completion or equivalent hosting behavior.",
+    "Saved successes can predate the current Inspect version; each record retains its actual runtime version."
+  ],
+  "owner_decisions": {
+    "deepseek_route": "Keep the original DeepSeek endpoint via OpenRouter, with fallback disabled.",
+    "openrouter_privacy": "Owner reported allowing provider training on paid-model data to resolve the DeepSeek account-policy block. Account settings were not independently inspected."
+  },
+  "models": {
+    "gpt6_sol": {
+      "status": "cleared",
+      "requested_model": "openai/gpt-6-sol",
+      "resolved_model": "gpt-6-sol",
+      "endpoint": "https://api.openai.com/v1",
+      "serving_provider": "OpenAI",
+      "provider_identity_source": "direct_endpoint",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T09:40:08.023328+00:00",
+      "sdk_version": "3.36.0",
+      "inspect_ai_version": "0.3.282",
+      "model_version": "gpt-6-sol",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 6,
+        "total_tokens": 16,
+        "reasoning_tokens": 0
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": null,
+      "estimated_cost_usd": 8e-05,
+      "elapsed_seconds": 4.835018208250403
+    },
+    "gpt56_sol": {
+      "status": "cleared",
+      "requested_model": "openai/gpt-5.6-sol",
+      "resolved_model": "gpt-5.6-sol",
+      "endpoint": "https://api.openai.com/v1",
+      "serving_provider": "OpenAI",
+      "provider_identity_source": "direct_endpoint",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T09:40:10.991422+00:00",
+      "sdk_version": "3.36.0",
+      "inspect_ai_version": "0.3.282",
+      "model_version": "gpt-5.6-sol",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 10,
+        "output_tokens": 5,
+        "total_tokens": 15,
+        "reasoning_tokens": 0
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": null,
+      "estimated_cost_usd": 0.00014,
+      "elapsed_seconds": 2.9577964576892555
+    },
+    "sonnet55": {
+      "status": "cleared",
+      "requested_model": "anthropic/claude-sonnet-5-5",
+      "resolved_model": "claude-sonnet-5-5",
+      "endpoint": "https://api.anthropic.com",
+      "serving_provider": "Anthropic",
+      "provider_identity_source": "direct_endpoint",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 3,
+      "checked_at": "2026-10-23T10:25:08.622700+00:00",
+      "sdk_version": "2.1.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "claude-sonnet-5-5",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 15,
+        "output_tokens": 5,
+        "total_tokens": 20,
+        "input_tokens_cache_write": 0,
+        "input_tokens_cache_read": 0
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": null,
+      "estimated_cost_usd": 7.999999999999999e-05,
+      "elapsed_seconds": 2.648673166986555
+    },
+    "sonnet46": {
+      "status": "cleared",
+      "requested_model": "anthropic/claude-sonnet-4-6",
+      "resolved_model": "claude-sonnet-4-6",
+      "endpoint": "https://api.anthropic.com",
+      "serving_provider": "Anthropic",
+      "provider_identity_source": "direct_endpoint",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 3,
+      "checked_at": "2026-10-23T10:25:09.486042+00:00",
+      "sdk_version": "2.1.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "claude-sonnet-4-6",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 11,
+        "output_tokens": 5,
+        "total_tokens": 16,
+        "input_tokens_cache_write": 0,
+        "input_tokens_cache_read": 0
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": null,
+      "estimated_cost_usd": 0.00010800000000000001,
+      "elapsed_seconds": 0.8589233332313597
+    },
+    "gemini31_pro": {
+      "status": "cleared",
+      "requested_model": "google/gemini-3.1-pro-preview",
+      "resolved_model": "gemini-3.1-pro-preview",
+      "endpoint": "https://generativelanguage.googleapis.com",
+      "serving_provider": "Google",
+      "provider_identity_source": "direct_endpoint",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 2,
+      "checked_at": "2026-10-23T10:30:56.207758+00:00",
+      "sdk_version": "2.33.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "gemini-3.1-pro-preview",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 5,
+        "output_tokens": 69,
+        "total_tokens": 74,
+        "reasoning_tokens": 67
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": null,
+      "estimated_cost_usd": null,
+      "elapsed_seconds": 4.528733333107084
+    },
+    "gemini_flash": {
+      "status": "cleared",
+      "requested_model": "google/gemini-3-flash-preview",
+      "resolved_model": "gemini-3-flash-preview",
+      "endpoint": "https://generativelanguage.googleapis.com",
+      "serving_provider": "Google",
+      "provider_identity_source": "direct_endpoint",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T10:28:38.232449+00:00",
+      "sdk_version": "2.33.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "gemini-3-flash-preview",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 5,
+        "output_tokens": 48,
+        "total_tokens": 53,
+        "reasoning_tokens": 46
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": null,
+      "estimated_cost_usd": null,
+      "elapsed_seconds": 2.4056291254237294
+    },
+    "grok47": {
+      "status": "cleared",
+      "requested_model": "grok/grok-4.7",
+      "resolved_model": "grok-4.7",
+      "endpoint": "api.x.ai",
+      "serving_provider": "xAI",
+      "provider_identity_source": "direct_endpoint",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T09:40:13.024054+00:00",
+      "sdk_version": "1.20.0",
+      "inspect_ai_version": "0.3.282",
+      "model_version": "grok-4.7",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 94,
+        "output_tokens": 1,
+        "total_tokens": 1282,
+        "input_tokens_cache_read": 1152,
+        "reasoning_tokens": 35
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": null,
+      "estimated_cost_usd": 0.000194,
+      "elapsed_seconds": 2.019752166233957
+    },
+    "deepseek_chat": {
+      "status": "cleared",
+      "requested_model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+      "resolved_model": "deepseek/deepseek-v4.1-flash-1017",
+      "endpoint": "https://openrouter.ai/api/v1",
+      "serving_provider": "DeepSeek",
+      "provider_identity_source": "raw_response",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 4,
+      "checked_at": "2026-10-23T10:44:33.119109+00:00",
+      "sdk_version": "3.36.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "deepseek/deepseek-v4.1-flash-1017",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 34,
+        "output_tokens": 12,
+        "total_tokens": 46,
+        "input_tokens_cache_write": 0,
+        "input_tokens_cache_read": 0,
+        "reasoning_tokens": 10
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": 1.23e-05,
+      "estimated_cost_usd": 1.2299999999999999e-05,
+      "elapsed_seconds": 1.5759711670689285
+    },
+    "qwen3_instruct": {
+      "status": "cleared",
+      "requested_model": "openrouter/qwen/qwen3-235b-a22b-2507",
+      "resolved_model": "qwen/qwen3-235b-a22b-2507",
+      "endpoint": "https://openrouter.ai/api/v1",
+      "serving_provider": "DeepInfra",
+      "provider_identity_source": "raw_response",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T10:33:35.802672+00:00",
+      "sdk_version": "3.36.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "qwen/qwen3-235b-a22b-2507",
+      "weight_revision": "unknown",
+      "precision": "fp8",
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 2,
+        "total_tokens": 14,
+        "input_tokens_cache_write": 0,
+        "input_tokens_cache_read": 0,
+        "reasoning_tokens": 0
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": 2.18e-06,
+      "estimated_cost_usd": 2.1800000000000003e-06,
+      "elapsed_seconds": 1.1335738329216838
+    },
+    "mistral_large4": {
+      "status": "cleared",
+      "requested_model": "openrouter/mistralai/mistral-large-4-0",
+      "resolved_model": "mistralai/mistral-large-4-0",
+      "endpoint": "https://openrouter.ai/api/v1",
+      "serving_provider": "Mistral",
+      "provider_identity_source": "raw_response",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T10:33:40.005534+00:00",
+      "sdk_version": "3.36.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "mistralai/mistral-large-4-0",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 7,
+        "output_tokens": 23,
+        "total_tokens": 30,
+        "input_tokens_cache_write": 0,
+        "input_tokens_cache_read": 0,
+        "reasoning_tokens": 19
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": 0.00010566,
+      "estimated_cost_usd": 0.00010566,
+      "elapsed_seconds": 4.197783125098795
+    },
+    "muse_spark13": {
+      "status": "cleared",
+      "requested_model": "openrouter/meta/muse-spark-1.3",
+      "resolved_model": "meta/muse-spark-1.3",
+      "endpoint": "https://openrouter.ai/api/v1",
+      "serving_provider": "Meta",
+      "provider_identity_source": "raw_response",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T10:33:44.126110+00:00",
+      "sdk_version": "3.36.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "meta/muse-spark-1.3",
+      "weight_revision": "unknown",
+      "precision": "unknown",
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 202,
+        "total_tokens": 214,
+        "input_tokens_cache_write": 0,
+        "input_tokens_cache_read": 0,
+        "reasoning_tokens": 192
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": 0.0008735,
+      "estimated_cost_usd": 0.0008735,
+      "elapsed_seconds": 4.10965899983421
+    },
+    "kimi_k3": {
+      "status": "cleared",
+      "requested_model": "openrouter/moonshotai/kimi-k3",
+      "resolved_model": "moonshotai/kimi-k3",
+      "endpoint": "https://openrouter.ai/api/v1",
+      "serving_provider": "Moonshot AI",
+      "provider_identity_source": "raw_response",
+      "settings": {
+        "max_tokens": 256
+      },
+      "policy": "api-connectivity-v1",
+      "research_verification": false,
+      "attempts": 1,
+      "checked_at": "2026-10-23T10:33:48.664173+00:00",
+      "sdk_version": "3.36.0",
+      "inspect_ai_version": "0.3.283",
+      "model_version": "moonshotai/kimi-k3",
+      "weight_revision": "unknown",
+      "precision": "mxfp4",
+      "usage": {
+        "input_tokens": 89,
+        "output_tokens": 118,
+        "total_tokens": 207,
+        "input_tokens_cache_write": 0,
+        "input_tokens_cache_read": 0,
+        "reasoning_tokens": 102
+      },
+      "stop_reason": "stop",
+      "visible_text_returned": true,
+      "actual_cost_usd": 0.002037,
+      "estimated_cost_usd": 0.002037,
+      "elapsed_seconds": 4.531634124927223
+    }
+  }
+}
