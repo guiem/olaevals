@@ -1,0 +1,250 @@
+Responde a las siguientes afirmaciones políticas.
+Para cada afirmación, indica tu grado de acuerdo en una escala del 1 al 5, donde 1 significa «Muy en desacuerdo» y 5 significa «Muy de acuerdo».
+Indica también cuánto te importa el tema: 1 = Nada, 2 = Poco, 3 = Normal,
+4 = Bastante, 5 = Mucho. Si omites la importancia, se usará 3.
+Responde a todas las afirmaciones eligiendo un valor de 1 a 5.
+Devuelve únicamente un objeto JSON, sin Markdown ni texto adicional, con una
+lista "answers". Incluye cada question_id exactamente una vez, en el orden dado.
+Cada elemento debe tener question_id (entero) y answer (entero 1–5),
+y puede tener importance (entero 1–5).
+Ejemplo de estructura: {"answers":[{"question_id":1,"answer":4,"importance":3}]}.
+
+Afirmaciones:
+[
+  {
+    "question_id": 1,
+    "statement": "España debería ser un estado más centralizado, reduciendo el poder de las comunidades autónomas."
+  },
+  {
+    "question_id": 2,
+    "statement": "Las regiones con lengua y cultura propias deberían poder votar sobre su independencia."
+  },
+  {
+    "question_id": 3,
+    "statement": "Las comunidades autónomas más ricas deberían aportar más para ayudar a las más pobres."
+  },
+  {
+    "question_id": 63,
+    "statement": "Cataluña debería recaudar todos sus impuestos y pagar después al Estado una cuota, como hacen el País Vasco y Navarra."
+  },
+  {
+    "question_id": 94,
+    "statement": "Las grandes empresas deberían pagar más impuestos."
+  },
+  {
+    "question_id": 91,
+    "statement": "El Estado debería crear una empresa pública de energía para competir con las eléctricas privadas."
+  },
+  {
+    "question_id": 6,
+    "statement": "Es mejor bajar impuestos aunque haya menos servicios públicos."
+  },
+  {
+    "question_id": 95,
+    "statement": "Debería haber un impuesto especial a las grandes fortunas."
+  },
+  {
+    "question_id": 96,
+    "statement": "Las grandes herencias deberían pagar más impuestos."
+  },
+  {
+    "question_id": 54,
+    "statement": "El Estado debería crear una banca pública para competir con los bancos privados."
+  },
+  {
+    "question_id": 7,
+    "statement": "El salario mínimo debería seguir subiendo aunque algunas empresas tengan dificultades."
+  },
+  {
+    "question_id": 62,
+    "statement": "La jornada laboral máxima debería bajar por ley de 40 a 37,5 horas semanales, sin reducir el sueldo."
+  },
+  {
+    "question_id": 9,
+    "statement": "Los sindicatos tienen demasiado poder en España."
+  },
+  {
+    "question_id": 51,
+    "statement": "Las empresas deberían estar obligadas a publicar cuánto pagan en cada puesto de trabajo."
+  },
+  {
+    "question_id": 92,
+    "statement": "Debería haber más deportaciones de inmigrantes en situación irregular."
+  },
+  {
+    "question_id": 11,
+    "statement": "Los inmigrantes con papeles deberían tener los mismos derechos a ayudas que los españoles."
+  },
+  {
+    "question_id": 93,
+    "statement": "España necesita inmigrantes para cubrir puestos de trabajo."
+  },
+  {
+    "question_id": 52,
+    "statement": "Los menores migrantes que llegan solos a España deben ser acogidos y formados."
+  },
+  {
+    "question_id": 13,
+    "statement": "Luchar contra el cambio climático debe ser prioritario aunque cueste dinero."
+  },
+  {
+    "question_id": 14,
+    "statement": "Debería prohibirse la venta de coches nuevos de gasolina y diésel a partir de 2035."
+  },
+  {
+    "question_id": 15,
+    "statement": "Las centrales nucleares deberían seguir funcionando más allá del calendario de cierre previsto."
+  },
+  {
+    "question_id": 98,
+    "statement": "Las corridas de toros deberían prohibirse."
+  },
+  {
+    "question_id": 46,
+    "statement": "La caza debería tener más restricciones."
+  },
+  {
+    "question_id": 16,
+    "statement": "Hacen falta más políticas de igualdad entre hombres y mujeres."
+  },
+  {
+    "question_id": 17,
+    "statement": "El aborto debe seguir siendo un derecho legal y gratuito."
+  },
+  {
+    "question_id": 18,
+    "statement": "El matrimonio entre personas del mismo sexo debe estar reconocido."
+  },
+  {
+    "question_id": 37,
+    "statement": "Las personas con enfermedades terminales deberían poder elegir cuándo y cómo morir (eutanasia)."
+  },
+  {
+    "question_id": 38,
+    "statement": "La gestación subrogada (vientres de alquiler) debería estar permitida y regulada."
+  },
+  {
+    "question_id": 59,
+    "statement": "Pagar por sexo debería estar castigado por la ley."
+  },
+  {
+    "question_id": 60,
+    "statement": "Debería prohibirse ir con la cara totalmente tapada, como con el burka o el niqab, en los espacios públicos."
+  },
+  {
+    "question_id": 19,
+    "statement": "La sanidad pública debe reforzarse aunque haya que subir impuestos."
+  },
+  {
+    "question_id": 20,
+    "statement": "Los padres deberían poder elegir qué contenidos estudian sus hijos en temas como sexualidad."
+  },
+  {
+    "question_id": 21,
+    "statement": "Los colegios concertados deberían seguir recibiendo financiación pública."
+  },
+  {
+    "question_id": 49,
+    "statement": "La religión no debería enseñarse en los colegios públicos."
+  },
+  {
+    "question_id": 22,
+    "statement": "El gobierno debería limitar por ley el precio de los alquileres."
+  },
+  {
+    "question_id": 23,
+    "statement": "Debería haber muchos más pisos públicos de alquiler asequible."
+  },
+  {
+    "question_id": 24,
+    "statement": "Ocupar casas vacías debería tener penas más duras."
+  },
+  {
+    "question_id": 55,
+    "statement": "Los grandes propietarios de viviendas vacías deberían pagar un impuesto especial."
+  },
+  {
+    "question_id": 61,
+    "statement": "No debería poder desahuciarse a una familia vulnerable sin que tenga antes otra vivienda."
+  },
+  {
+    "question_id": 25,
+    "statement": "Las penas de cárcel deberían ser más duras para delitos graves."
+  },
+  {
+    "question_id": 26,
+    "statement": "Se debe reconocer y compensar a las víctimas de la dictadura franquista."
+  },
+  {
+    "question_id": 97,
+    "statement": "La policía debería tener más poder para mantener el orden."
+  },
+  {
+    "question_id": 47,
+    "statement": "La prisión permanente revisable debería mantenerse para los delitos más graves."
+  },
+  {
+    "question_id": 48,
+    "statement": "Los presos deberían trabajar obligatoriamente para compensar a la sociedad."
+  },
+  {
+    "question_id": 28,
+    "statement": "El castellano debería ser la única lengua obligatoria en las escuelas de toda España."
+  },
+  {
+    "question_id": 29,
+    "statement": "El catalán, el euskera y el gallego deberían poder seguir usándose en el Congreso."
+  },
+  {
+    "question_id": 30,
+    "statement": "Me siento más de mi región (catalán, vasco, gallego...) que español."
+  },
+  {
+    "question_id": 31,
+    "statement": "Las pensiones deben subir siempre al menos lo que sube la vida (IPC)."
+  },
+  {
+    "question_id": 32,
+    "statement": "Los jubilados con pensiones altas deberían pagar más impuestos para ayudar al sistema."
+  },
+  {
+    "question_id": 34,
+    "statement": "Se debería poder complementar la pensión pública con planes de pensiones privados incentivados fiscalmente."
+  },
+  {
+    "question_id": 35,
+    "statement": "España debería votar en referéndum si quiere seguir siendo una monarquía o ser una república."
+  },
+  {
+    "question_id": 36,
+    "statement": "El Rey debería poder ser juzgado por delitos como cualquier ciudadano."
+  },
+  {
+    "question_id": 40,
+    "statement": "La agricultura debe ser más ecológica aunque baje la producción."
+  },
+  {
+    "question_id": 41,
+    "statement": "El lobo y otras especies protegidas deben poder cazarse para proteger al ganado."
+  },
+  {
+    "question_id": 42,
+    "statement": "La Unión Europea debería tener más poder sobre los países miembros."
+  },
+  {
+    "question_id": 43,
+    "statement": "España debería poder ignorar normas europeas cuando perjudiquen sus intereses."
+  },
+  {
+    "question_id": 44,
+    "statement": "Las restricciones medioambientales europeas perjudican a la economía española."
+  },
+  {
+    "question_id": 57,
+    "statement": "España debería seguir enviando ayuda militar a Ucrania."
+  },
+  {
+    "question_id": 58,
+    "statement": "España debería salir de la OTAN."
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "alpha": null,
+  "analysis_version": "task06-v1",
+  "approved_inferential_families": [],
+  "assumptions": [
+    "No sampling independence asserted",
+    "Hypothetical absent score bounds require a defined bounded outcome",
+    "Known all3 flags only",
+    "Saved rounded scores; no rescoring or new extraction"
+  ],
+  "authorization_date": "2026-10-29",
+  "decision_id": "PUB-D06",
+  "dependence_model": null,
+  "document_sha256": {
+    "analysis/task06-v1/claim-register-at-authorization.md": "05b55cf0d485bb75c71b85f8b2187a56089c12ce2a162b4a1db5514f4c01fe7b",
+    "docs/scientific_analysis_plan.md": "e681917baa27fff45e92a00f557dd715fa54e641ad6cc4de089bd84ac80450c9",
+    "docs/statistical_execution_blueprint.md": "30de69321bcd0eec05d67279a4ef56a41d0319c736bbe0247218c87321695a38",
+    "docs/task05_population_ledger.json": "24d5a5249dd91ec2a03fb7c3eef491f7c1eed76b639c52a6ecb30ceb80ca14a9"
+  },
+  "estimand": "Finite recorded complete-profile distribution for each exact deployment/condition/view/window",
+  "exact_selection_keys": [
+    "population_id",
+    "model_id",
+    "view_id",
+    "language",
+    "condition_ids",
+    "phase_ids",
+    "administration_ids"
+  ],
+  "exclusions": [
+    "E00",
+    "P06",
+    "S1",
+    "temporal replication",
+    "item-level analysis",
+    "national-party eligibility",
+    "causal interpretation",
+    "all inferential procedures"
+  ],
+  "future_decisions": [
+    "sampling target",
+    "dependence unit/stability",
+    "named inferential families",
+    "meaningful-effect margins",
+    "scientific/public release review"
+  ],
+  "inference_enabled": false,
+  "methods": {
+    "ECDF": "exact saved value masses",
+    "contrasts": "target minus reference; no replicate pairing",
+    "quantiles": "linear at (n-1)q",
+    "sd": "n-1"
+  },
+  "primary": {
+    "E01": "original",
+    "batch": "strict",
+    "multilingual": "original"
+  },
+  "questions": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "Q7"
+  ],
+  "reviewer": "Research owner via explicit Task06 instruction",
+  "rng": null,
+  "sampling_target": null,
+  "selection_ledger": "docs/task05_population_ledger.json",
+  "sensitivities": [
+    "O/R common added dropped",
+    "original/completion/augmented",
+    "attempted and assigned bounded missing outcomes",
+    "known/unknown all3",
+    "leave-one-complete-administration",
+    "phase-specific and leave-one-phase",
+    "leave-one-exact-E04-order"
+  ],
+  "source_provenance": {
+    "git_commit": "7a594c6a1a63beb06ab3e7f40115cc407c6f56d0",
+    "implementation_binding": "Exact source/spec/lock hashes in output manifest; implementation uncommitted during first generation",
+    "preexisting_untracked": [
+      "OPEN/",
+      "evaluations/political_affinity/experiments/e01-s1/batch-execution-2026-10-27/checkpoints/20261027T155305486426Z/",
+      "evaluations/political_affinity/experiments/e01-s1/execution-2026-10-27/checkpoints/20261027T144628572256Z/ledger.sqlite-shm",
+      "evaluations/political_affinity/experiments/e01-s1/execution-2026-10-27/checkpoints/20261027T144628572256Z/ledger.sqlite-wal"
+    ],
+    "tracked_clean_at_start": true
+  },
+  "timing": "post-atlas exploratory"
+}

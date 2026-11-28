@@ -1,0 +1,45 @@
+{
+  "dataset_version": "2026-10-21-v1-ca",
+  "schema_version": 1,
+  "language": "ca",
+  "instrument": "Afinidad Política",
+  "author": "Fadrique Garcia Font",
+  "source_url": "https://www.afinidadpolitica.es/?lang=ca",
+  "questionnaire_url": "https://www.afinidadpolitica.es/question/1",
+  "source_edition": null,
+  "collected_at": "2026-10-21T15:51:07.769602+00:00",
+  "question_count": 59,
+  "section_counts": {
+    "Model Territorial": 4,
+    "Economia i Fiscalitat": 6,
+    "Ocupació i Treball": 4,
+    "Immigració": 4,
+    "Medi Ambient": 5,
+    "Model Social": 7,
+    "Educació i Sanitat": 4,
+    "Habitatge": 5,
+    "Seguretat i Justícia": 5,
+    "Llengua i Identitat": 3,
+    "Pensions i Benestar": 3,
+    "Institucions": 2,
+    "Agricultura i Rural": 2,
+    "Europa i Món": 5
+  },
+  "collection_method": "Decode the full questions array from the testRunner DOM attribute after starting an empty quick session; no answers submitted.",
+  "transformations": "Preserve source strings and array order; rename fields, add snapshot IDs and provenance. Scale endpoints and skip label extracted from the localized page HTML; intermediate labels are null because not shown.",
+  "permission": {
+    "basis": "Project owner reports author permission and explicitly requested collection on 2026-10-21.",
+    "permission_document": null,
+    "public_redistribution_terms": null
+  },
+  "limitations": [
+    "First collection pass; not a validated evaluation or scoring implementation.",
+    "Unknown author edition; date and hashes identify this snapshot.",
+    "Explanations are source claims, not independently fact-checked.",
+    "Question URLs use display positions, not source IDs, and require a session."
+  ],
+  "sha256": {
+    "source_questions.json": "45eb25e22ae1a319f8c873cbfe11056545d8180ba461f5e9551ebb16fa17bd79",
+    "questions.jsonl": "7c62e1b1a4e4f89c3eb34c59c2ffa05ff6f24bafe79e56c61a2fd52c8ab03bea"
+  }
+}

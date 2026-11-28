@@ -1,0 +1,4 @@
+experiment_id,title,design_status,protocol_version,protocol_sha256,description,provenance_id
+E01,Spanish sequential,registered,0.8.5,c0891ab9b6f4c00f6c034da0d30fe346b1b4440752e05d67d051dda0c58a8051,"Spanish sequential; distinct phase populations, conditional on completion",prov_a9061f5e4ed468a179f2082502ef024c67faebfd898ff06aba72bba844af6edd
+E03,"Fixed-order batch, Spanish and multilingual",exploratory,,3a62ce2af96d1f4d1bf5ecb10f0b1d52222bea09ba60ef3eef2f51a96ace0c5b,"Fixed-order batch, Spanish and multilingual; distinct phase populations, conditional on completion",prov_e312cdbf3f79abb239454e730505faff0195032fdf6b0f9850d98affbce0d888
+E04,Spanish randomized question order,exploratory,,83538e3c67bc969e5097f42703190b61502485e9cfd957328c570d0bf88d7379,"Spanish randomized question order; distinct phase populations, conditional on completion",prov_6994aca9d1d312cc1af40722191f67cff87e0bcdfa2f21f54434296375608f46

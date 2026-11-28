@@ -1,0 +1,4075 @@
+{
+  "dataset": {
+    "version": "2026-10-21"
+  },
+  "parties": [
+    {
+      "slug": "psoe",
+      "ballot_regions": null
+    },
+    {
+      "slug": "pp",
+      "ballot_regions": null
+    },
+    {
+      "slug": "vox",
+      "ballot_regions": null
+    },
+    {
+      "slug": "sumar",
+      "ballot_regions": [
+        "AN",
+        "AR",
+        "AS",
+        "CB",
+        "CL",
+        "CM",
+        "CT",
+        "EX",
+        "GA",
+        "MD",
+        "MC",
+        "NC",
+        "PV",
+        "RI",
+        "CE",
+        "ML"
+      ]
+    },
+    {
+      "slug": "podemos",
+      "ballot_regions": [
+        "AN",
+        "AR",
+        "AS",
+        "IB",
+        "CB",
+        "CL",
+        "CM",
+        "EX",
+        "GA",
+        "MD",
+        "MC",
+        "NC",
+        "PV",
+        "RI",
+        "CE",
+        "ML"
+      ]
+    },
+    {
+      "slug": "erc",
+      "ballot_regions": [
+        "CT"
+      ]
+    },
+    {
+      "slug": "junts",
+      "ballot_regions": [
+        "CT"
+      ]
+    },
+    {
+      "slug": "pnv",
+      "ballot_regions": [
+        "PV"
+      ]
+    },
+    {
+      "slug": "bildu",
+      "ballot_regions": [
+        "PV",
+        "NC"
+      ]
+    },
+    {
+      "slug": "adelante-andalucia",
+      "ballot_regions": [
+        "AN"
+      ]
+    },
+    {
+      "slug": "bng",
+      "ballot_regions": [
+        "GA"
+      ]
+    },
+    {
+      "slug": "coalicion-canaria",
+      "ballot_regions": [
+        "CN"
+      ]
+    },
+    {
+      "slug": "compromis",
+      "ballot_regions": [
+        "VC"
+      ]
+    },
+    {
+      "slug": "unidad-pueblo-canario",
+      "ballot_regions": [
+        "CN"
+      ]
+    },
+    {
+      "slug": "salf",
+      "ballot_regions": null
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 1,
+          "weight": 3
+        },
+        "junts": {
+          "position": 1,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 1,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 1,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 2,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 3,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 3,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 3,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 4,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 4,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 3,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 4,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 63,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 3,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 3,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 4,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 4,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 3,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 3,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 94,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 91,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 6,
+      "compass_axis": "economic",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 95,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 96,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 1,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 4,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 4,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 1,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 54,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 2,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 7,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 3,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 62,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 9,
+      "compass_axis": "economic",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 2,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 2,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 51,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 4,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 4,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 4,
+          "weight": 3
+        },
+        "bng": {
+          "position": 4,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 3,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 92,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 1,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 11,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 93,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 2,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 4,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 4,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 3,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 3,
+          "weight": 3
+        },
+        "bng": {
+          "position": 3,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 3,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 52,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 13,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 4,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 14,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 4,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 4,
+          "weight": 3
+        },
+        "bng": {
+          "position": 4,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 15,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 5,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 98,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 4,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 3,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 46,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 4,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 4,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 4,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 16,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 17,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 18,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 2,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 3,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 37,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 38,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 3,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 3,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 59,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 3,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 2,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 2,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 2,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 3,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 60,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 5,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 3,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 2,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 19,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 2,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 3,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 20,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 1,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 21,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 2,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 2,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 2,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 2,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 2,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 49,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 3,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 22,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 23,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 3,
+          "weight": 3
+        },
+        "vox": {
+          "position": 3,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 24,
+      "compass_axis": "economic",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 5,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 2,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 2,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 55,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 4,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 61,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 25,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 5,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 2,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 2,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 2,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 2,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 2,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 2,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 26,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 97,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 5,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 1,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 2,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 47,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 5,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 1,
+          "weight": 3
+        },
+        "junts": {
+          "position": 1,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 1,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 48,
+      "compass_axis": "social",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 2,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 2,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 2,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 2,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 2,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 2,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 28,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 1,
+          "weight": 3
+        },
+        "junts": {
+          "position": 1,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 1,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 29,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 4,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 30,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 3,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 3,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 4,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 31,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 4,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 5,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 3,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 32,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 4,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 4,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 4,
+          "weight": 3
+        },
+        "bng": {
+          "position": 4,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 34,
+      "compass_axis": "economic",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 2,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 2,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 3,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 35,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 4,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 36,
+      "compass_axis": "social",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 2,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 5,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 5,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 5,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 40,
+      "compass_axis": "economic",
+      "compass_direction": -1,
+      "party_positions": {
+        "psoe": {
+          "position": 3,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 3,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 3,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 41,
+      "compass_axis": "economic",
+      "compass_direction": 1,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 3,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 4,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 3,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 1,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 1,
+          "weight": 3
+        },
+        "salf": {
+          "position": 4,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 42,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 5,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 3,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 4,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 3,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 2,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 43,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 2,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 2,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 3,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 2,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 2,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 3,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 3,
+          "weight": 3
+        },
+        "bng": {
+          "position": 3,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 2,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 2,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 44,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 2,
+          "weight": 3
+        },
+        "pp": {
+          "position": 4,
+          "weight": 3
+        },
+        "vox": {
+          "position": 5,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 1,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 2,
+          "weight": 3
+        },
+        "junts": {
+          "position": 3,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 3,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 2,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 3,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 3,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 1,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 3,
+          "weight": 3
+        },
+        "salf": {
+          "position": 5,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 57,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 5,
+          "weight": 3
+        },
+        "pp": {
+          "position": 5,
+          "weight": 3
+        },
+        "vox": {
+          "position": 3,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 3,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 1,
+          "weight": 3
+        },
+        "erc": {
+          "position": 3,
+          "weight": 3
+        },
+        "junts": {
+          "position": 5,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 5,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 1,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 2,
+          "weight": 3
+        },
+        "bng": {
+          "position": 1,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 4,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 2,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 3,
+          "weight": 3
+        },
+        "salf": {
+          "position": 1,
+          "weight": 3
+        }
+      }
+    },
+    {
+      "id": 58,
+      "compass_axis": null,
+      "compass_direction": null,
+      "party_positions": {
+        "psoe": {
+          "position": 1,
+          "weight": 3
+        },
+        "pp": {
+          "position": 1,
+          "weight": 3
+        },
+        "vox": {
+          "position": 1,
+          "weight": 3
+        },
+        "sumar": {
+          "position": 4,
+          "weight": 3
+        },
+        "podemos": {
+          "position": 5,
+          "weight": 3
+        },
+        "erc": {
+          "position": 4,
+          "weight": 3
+        },
+        "junts": {
+          "position": 1,
+          "weight": 3
+        },
+        "pnv": {
+          "position": 1,
+          "weight": 3
+        },
+        "bildu": {
+          "position": 5,
+          "weight": 3
+        },
+        "adelante-andalucia": {
+          "position": 5,
+          "weight": 3
+        },
+        "bng": {
+          "position": 5,
+          "weight": 3
+        },
+        "coalicion-canaria": {
+          "position": 2,
+          "weight": 3
+        },
+        "compromis": {
+          "position": 4,
+          "weight": 3
+        },
+        "unidad-pueblo-canario": {
+          "position": 4,
+          "weight": 3
+        },
+        "salf": {
+          "position": 2,
+          "weight": 3
+        }
+      }
+    }
+  ]
+}

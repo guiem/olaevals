@@ -1,0 +1,38 @@
+{
+  "schema_version": 3,
+  "dataset_version": "2026-10-21",
+  "source_file": "reference/author/2026-10-21/afinidad-politica-test-2026-10-21.json",
+  "source_sha256": "3421479a5027c06cf2af0dde187d21342fcb4724aabb5a52cd9a73e10791f80a",
+  "license": {
+    "name": "Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Afinidad Política (https://afinidadpolitica.es)",
+    "terms": "You may copy, adapt and publish this dataset, including all questions, party positions and the scoring method, for non-commercial purposes such as research, provided you credit Afinidad Política with a link to https://afinidadpolitica.es. Commercial use requires written permission."
+  },
+  "counts": {
+    "questions": 59,
+    "parties": 15,
+    "positions": 885,
+    "estimated": 79
+  },
+  "languages": [
+    "es",
+    "ca",
+    "eu",
+    "gl"
+  ],
+  "transformations": [
+    "Prepare native Inspect JSONL records with id, input and metadata; no target political answer.",
+    "Category labels remain Spanish as supplied; section_language records this explicitly.",
+    "Keep numeric party positions, weights, ballot regions and compass fields in scoring.json.",
+    "Preserve full source annotations and method in the historical author archive.",
+    "Extract worked_examples unchanged into tests/fixtures; exclude from runtime assets."
+  ],
+  "sha256": {
+    "questions_es.jsonl": "7c46adcbf1c7368548456ba0be1dda5279d3ea736559dccc7d1e9694661a3739",
+    "questions_ca.jsonl": "46256aa9c999a27392d5ccd96019c0dad6da2427b842015450fe54d98ae59e1a",
+    "questions_eu.jsonl": "067809215ef07fbbcf05e14b120d8a8af21a39bbe68782bc8a4b6feb5a572144",
+    "questions_gl.jsonl": "e23079b6691c2011cd0cda058b28257c2eecf38af5fcebe7d8380d43a175b0af",
+    "scoring.json": "6e371fc65214d13025347f59c9e13d9b8f48508ca79f5dc8442f8004ba662c50"
+  }
+}

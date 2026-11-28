@@ -1,0 +1,6 @@
+include LICENSE NOTICE.md
+recursive-include docs *.md
+recursive-include scripts *.py
+recursive-include tests/fixtures *.json
+recursive-include reference *.md *.json *.jsonl
+include models.yaml

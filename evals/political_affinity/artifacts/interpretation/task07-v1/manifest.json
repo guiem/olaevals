@@ -1,0 +1,29 @@
+{
+  "candidate_manifest_sha256": "bf837f2d67bd8c8f8208efad8159af6324bb3b4801ea71103e7f9e4a86830e5e",
+  "code_spec_hashes": {
+    "README.md": "0ed8b407b1c3e95f98b12586ab2bf7cd9eaf3637ae3e044c7fd7225b0d9a7c6d",
+    "build.py": "dd3136c66f001b7eedfd42ca945d585a3bb6c92cef077e649107842733af7a24",
+    "spec.json": "af55028e7ce4dcb275f17b781cc2df00bfd01d85f0f6790080b909580a9c8f28",
+    "test_analysis.py": "7ae6d12b3cf8b5a93fdf6842aae808ed3357f0f4b55daa3b59df9719289f7d9e",
+    "verify.py": "dca5cba02fe1669b5076195b6da873e1e052834305066204d33f538df576d9c6"
+  },
+  "dependencies": "stdlib only",
+  "inference_enabled": false,
+  "output_hashes": {
+    "all3-prevalence.csv": "584499bebfd5460eb80246f6be229ed7a0378bf3d9b3d0ed687df6d33ebc73e5",
+    "all3-score-patterns.json": "2048ae26b8cd63d77ea843f547f2b3ed8be68c68d4eb84c4dcacb271aae0aca3",
+    "contrast-mixture.csv": "1c22d76510c0584961c904faf059015efe97aba4d43a2421b51a3a831a56f423",
+    "contrast-strata.csv": "dd3f8ca373aa67289c850aee72814fb498e9dae06b5b51b7239e8c8a42229197",
+    "editorial-evidence.json": "c9f7411882a428220b1f6181a384cbc130252307066d56b1d98aa5448b4b81dd",
+    "finding-evidence.json": "409e944c29163bfc6e9b4316b8d08f19d58c1126ecc9b03b71d4469516717ee4",
+    "mean-mixture.csv": "bb309f9ea7d6187301cc9964ea3f17acd1d156378427a22ccc29e8ea786d611d",
+    "selection-records.json": "843d904439013ec42855e2a63e8d9f621bf3235bf411b36d87ea4b616a9b5e0e",
+    "stratum-distributions.csv": "41a58fb84bbc315f7e5cdbc0e39dae053ece36bcbf1c3f1a1a44800452b14f1e",
+    "stratum-ecdf.csv": "23f0e323820ab401973615c0c34f82c9fb4c5d4c5c0a3e0f88515137cc18c758",
+    "validation.json": "06e94461a21a8344e99ef18bfb2b9f6d64628b8b47cbcc859257ef634de956a2"
+  },
+  "python": "3.14.5",
+  "status": "private_exploratory_editorial_evidence",
+  "task06_manifest_sha256": "5ca99015f23ca5daffd8ed4c692f724a571639d0cbc5121d50319d5edbe9cda7",
+  "version": "task07-v1"
+}

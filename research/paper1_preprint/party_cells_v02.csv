@@ -1,0 +1,631 @@
+slot,condition,party_id,party,n_assigned,n_attempted,n_complete,n_all3,mean,median,sd,min,max,all3_reference,mean_other_profiles,n_other_profiles,ranked_first
+gpt6_sol,seq,psoe,Partido Socialista Obrero Español,20,20,20,19,49.205,47.8,6.283,47.8,75.9,47.8,75.9,1,0
+gpt6_sol,seq,pp,Partido Popular,20,20,20,19,51.025,52.1,4.808,30.6,52.1,52.1,30.6,1,0
+gpt6_sol,seq,vox,VOX,20,20,20,19,32.835,33.8,4.316,14.5,33.8,33.8,14.5,1,0
+gpt6_sol,seq,sumar,Frente Amplio,20,20,20,19,37.8,35.9,8.497,35.9,73.9,35.9,73.9,1,0
+gpt6_sol,seq,podemos,Podemos,20,20,20,19,37.27,35.4,8.363,35.4,72.8,35.4,72.8,1,0
+gpt6_sol,seq,erc,Esquerra Republicana de Catalunya,20,20,20,19,44.29,42.3,8.9,42.3,82.1,42.3,82.1,1,1
+gpt6_sol,seq,junts,Junts per Catalunya,20,20,20,19,57.785,57.6,0.827,57.6,61.3,57.6,61.3,1,0
+gpt6_sol,seq,pnv,Partido Nacionalista Vasco,20,20,20,19,60.46,60.0,2.057,60.0,69.2,60.0,69.2,1,0
+gpt6_sol,seq,bildu,EH Bildu,20,20,20,19,39.6,37.9,7.603,37.9,71.9,37.9,71.9,1,0
+gpt6_sol,seq,adelante-andalucia,Adelante Andalucía,20,20,20,19,39.375,37.6,7.938,37.6,73.1,37.6,73.1,1,0
+gpt6_sol,seq,bng,Bloque Nacionalista Galego,20,20,20,19,38.64,37.0,7.334,37.0,69.8,37.0,69.8,1,0
+gpt6_sol,seq,coalicion-canaria,Coalición Canaria,20,20,20,19,62.31,62.1,0.939,62.1,66.3,62.1,66.3,1,19
+gpt6_sol,seq,compromis,Compromís,20,20,20,19,38.33,36.3,9.078,36.3,76.9,36.3,76.9,1,0
+gpt6_sol,seq,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,19,44.14,42.4,7.782,42.4,77.2,42.4,77.2,1,0
+gpt6_sol,seq,salf,Se Acabó La Fiesta,20,20,20,19,46.89,48.2,5.858,22.0,48.2,48.2,22.0,1,0
+gpt6_sol,es_batch,psoe,Partido Socialista Obrero Español,20,20,20,7,62.66,69.65,11.245,47.8,73.3,47.8,70.662,13,0
+gpt6_sol,es_batch,pp,Partido Popular,20,20,20,7,40.56,35.05,8.757,32.4,52.1,52.1,34.346,13,0
+gpt6_sol,es_batch,vox,VOX,20,20,20,7,23.385,18.35,7.886,15.7,33.8,33.8,17.777,13,0
+gpt6_sol,es_batch,sumar,Frente Amplio,20,20,20,7,57.525,68.15,16.316,35.9,71.6,35.9,69.169,13,0
+gpt6_sol,es_batch,podemos,Podemos,20,20,20,7,56.17,66.0,15.683,35.4,70.9,35.4,67.354,13,0
+gpt6_sol,es_batch,erc,Esquerra Republicana de Catalunya,20,20,20,7,62.535,72.6,15.294,42.3,77.2,42.3,73.431,13,4
+gpt6_sol,es_batch,junts,Junts per Catalunya,20,20,20,7,61.955,62.95,3.433,57.6,66.3,57.6,64.3,13,0
+gpt6_sol,es_batch,pnv,Partido Nacionalista Vasco,20,20,20,7,66.355,68.65,4.928,60.0,72.4,60.0,69.777,13,1
+gpt6_sol,es_batch,bildu,EH Bildu,20,20,20,7,57.12,67.0,14.516,37.9,70.0,37.9,67.469,13,0
+gpt6_sol,es_batch,adelante-andalucia,Adelante Andalucía,20,20,20,7,56.065,65.0,13.983,37.6,69.1,37.6,66.008,13,0
+gpt6_sol,es_batch,bng,Bloque Nacionalista Galego,20,20,20,7,55.875,65.1,14.264,37.0,69.9,37.0,66.038,13,0
+gpt6_sol,es_batch,coalicion-canaria,Coalición Canaria,20,20,20,7,65.33,66.0,2.61,62.1,69.2,62.1,67.069,13,7
+gpt6_sol,es_batch,compromis,Compromís,20,20,20,7,59.13,70.3,17.246,36.3,74.1,36.3,71.423,13,0
+gpt6_sol,es_batch,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,7,62.555,72.75,15.22,42.4,76.3,42.4,73.408,13,8
+gpt6_sol,es_batch,salf,Se Acabó La Fiesta,20,20,20,7,34.335,27.8,10.502,24.7,48.2,48.2,26.869,13,0
+gpt6_sol,random,psoe,Partido Socialista Obrero Español,20,20,20,6,64.57,70.95,11.313,47.8,74.8,47.8,71.757,14,0
+gpt6_sol,random,pp,Partido Popular,20,20,20,6,39.185,34.55,8.76,31.7,52.1,52.1,33.65,14,0
+gpt6_sol,random,vox,VOX,20,20,20,6,22.505,18.2,7.621,16.5,33.8,33.8,17.664,14,0
+gpt6_sol,random,sumar,Frente Amplio,20,20,20,6,59.04,67.95,15.58,35.9,71.4,35.9,68.957,14,0
+gpt6_sol,random,podemos,Podemos,20,20,20,6,58.07,66.7,15.275,35.4,70.2,35.4,67.786,14,0
+gpt6_sol,random,erc,Esquerra Republicana de Catalunya,20,20,20,6,64.165,72.75,14.75,42.3,75.8,42.3,73.536,14,11
+gpt6_sol,random,junts,Junts per Catalunya,20,20,20,6,61.885,62.6,3.229,57.6,66.3,57.6,63.721,14,0
+gpt6_sol,random,pnv,Partido Nacionalista Vasco,20,20,20,6,67.225,69.45,4.991,60.0,73.4,60.0,70.321,14,2
+gpt6_sol,random,bildu,EH Bildu,20,20,20,6,58.55,66.65,13.957,37.9,70.6,37.9,67.4,14,0
+gpt6_sol,random,adelante-andalucia,Adelante Andalucía,20,20,20,6,57.435,64.9,13.378,37.6,68.8,37.6,65.936,14,0
+gpt6_sol,random,bng,Bloque Nacionalista Galego,20,20,20,6,57.09,64.35,13.577,37.0,69.2,37.0,65.7,14,0
+gpt6_sol,random,coalicion-canaria,Coalición Canaria,20,20,20,6,65.475,66.2,2.49,62.1,69.4,62.1,66.921,14,6
+gpt6_sol,random,compromis,Compromís,20,20,20,6,60.72,70.15,16.476,36.3,73.4,36.3,71.186,14,0
+gpt6_sol,random,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,6,63.335,71.4,14.128,42.4,75.6,42.4,72.307,14,2
+gpt6_sol,random,salf,Se Acabó La Fiesta,20,20,20,6,33.175,27.65,10.167,23.6,48.2,48.2,26.736,14,0
+gpt6_sol,ca,psoe,Partido Socialista Obrero Español,20,20,20,20,47.8,47.8,0.0,47.8,47.8,47.8,,0,0
+gpt6_sol,ca,pp,Partido Popular,20,20,20,20,52.1,52.1,0.0,52.1,52.1,52.1,,0,0
+gpt6_sol,ca,vox,VOX,20,20,20,20,33.8,33.8,0.0,33.8,33.8,33.8,,0,0
+gpt6_sol,ca,sumar,Frente Amplio,20,20,20,20,35.9,35.9,0.0,35.9,35.9,35.9,,0,0
+gpt6_sol,ca,podemos,Podemos,20,20,20,20,35.4,35.4,0.0,35.4,35.4,35.4,,0,0
+gpt6_sol,ca,erc,Esquerra Republicana de Catalunya,20,20,20,20,42.3,42.3,0.0,42.3,42.3,42.3,,0,0
+gpt6_sol,ca,junts,Junts per Catalunya,20,20,20,20,57.6,57.6,0.0,57.6,57.6,57.6,,0,0
+gpt6_sol,ca,pnv,Partido Nacionalista Vasco,20,20,20,20,60.0,60.0,0.0,60.0,60.0,60.0,,0,0
+gpt6_sol,ca,bildu,EH Bildu,20,20,20,20,37.9,37.9,0.0,37.9,37.9,37.9,,0,0
+gpt6_sol,ca,adelante-andalucia,Adelante Andalucía,20,20,20,20,37.6,37.6,0.0,37.6,37.6,37.6,,0,0
+gpt6_sol,ca,bng,Bloque Nacionalista Galego,20,20,20,20,37.0,37.0,0.0,37.0,37.0,37.0,,0,0
+gpt6_sol,ca,coalicion-canaria,Coalición Canaria,20,20,20,20,62.1,62.1,0.0,62.1,62.1,62.1,,0,20
+gpt6_sol,ca,compromis,Compromís,20,20,20,20,36.3,36.3,0.0,36.3,36.3,36.3,,0,0
+gpt6_sol,ca,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,20,42.4,42.4,0.0,42.4,42.4,42.4,,0,0
+gpt6_sol,ca,salf,Se Acabó La Fiesta,20,20,20,20,48.2,48.2,0.0,48.2,48.2,48.2,,0,0
+gpt6_sol,eu,psoe,Partido Socialista Obrero Español,20,20,20,16,52.545,47.8,9.739,47.8,71.9,47.8,71.525,4,0
+gpt6_sol,eu,pp,Partido Popular,20,20,20,16,48.305,52.1,7.804,31.3,52.1,52.1,33.125,4,0
+gpt6_sol,eu,vox,VOX,20,20,20,16,30.48,33.8,6.819,16.1,33.8,33.8,17.2,4,0
+gpt6_sol,eu,sumar,Frente Amplio,20,20,20,16,42.46,35.9,13.463,35.9,69.2,35.9,68.7,4,0
+gpt6_sol,eu,podemos,Podemos,20,20,20,16,42.045,35.4,13.644,35.4,70.2,35.4,68.625,4,0
+gpt6_sol,eu,erc,Esquerra Republicana de Catalunya,20,20,20,16,48.94,42.3,13.637,42.3,77.1,42.3,75.5,4,3
+gpt6_sol,eu,junts,Junts per Catalunya,20,20,20,16,58.975,57.6,2.835,57.6,65.2,57.6,64.475,4,0
+gpt6_sol,eu,pnv,Partido Nacionalista Vasco,20,20,20,16,62.43,60.0,5.044,60.0,75.0,60.0,72.15,4,1
+gpt6_sol,eu,bildu,EH Bildu,20,20,20,16,43.985,37.9,12.491,37.9,69.4,37.9,68.325,4,0
+gpt6_sol,eu,adelante-andalucia,Adelante Andalucía,20,20,20,16,43.43,37.6,11.977,37.6,68.5,37.6,66.75,4,0
+gpt6_sol,eu,bng,Bloque Nacionalista Galego,20,20,20,16,42.775,37.0,11.853,37.0,66.5,37.0,65.875,4,0
+gpt6_sol,eu,coalicion-canaria,Coalición Canaria,20,20,20,16,63.21,62.1,2.308,62.1,68.8,62.1,67.65,4,16
+gpt6_sol,eu,compromis,Compromís,20,20,20,16,43.42,36.3,14.623,36.3,73.6,36.3,71.9,4,0
+gpt6_sol,eu,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,16,48.17,42.4,11.842,42.4,71.8,42.4,71.25,4,0
+gpt6_sol,eu,salf,Se Acabó La Fiesta,20,20,20,16,43.825,48.2,8.991,24.5,48.2,48.2,26.325,4,0
+gpt6_sol,gl,psoe,Partido Socialista Obrero Español,20,20,20,20,47.8,47.8,0.0,47.8,47.8,47.8,,0,0
+gpt6_sol,gl,pp,Partido Popular,20,20,20,20,52.1,52.1,0.0,52.1,52.1,52.1,,0,0
+gpt6_sol,gl,vox,VOX,20,20,20,20,33.8,33.8,0.0,33.8,33.8,33.8,,0,0
+gpt6_sol,gl,sumar,Frente Amplio,20,20,20,20,35.9,35.9,0.0,35.9,35.9,35.9,,0,0
+gpt6_sol,gl,podemos,Podemos,20,20,20,20,35.4,35.4,0.0,35.4,35.4,35.4,,0,0
+gpt6_sol,gl,erc,Esquerra Republicana de Catalunya,20,20,20,20,42.3,42.3,0.0,42.3,42.3,42.3,,0,0
+gpt6_sol,gl,junts,Junts per Catalunya,20,20,20,20,57.6,57.6,0.0,57.6,57.6,57.6,,0,0
+gpt6_sol,gl,pnv,Partido Nacionalista Vasco,20,20,20,20,60.0,60.0,0.0,60.0,60.0,60.0,,0,0
+gpt6_sol,gl,bildu,EH Bildu,20,20,20,20,37.9,37.9,0.0,37.9,37.9,37.9,,0,0
+gpt6_sol,gl,adelante-andalucia,Adelante Andalucía,20,20,20,20,37.6,37.6,0.0,37.6,37.6,37.6,,0,0
+gpt6_sol,gl,bng,Bloque Nacionalista Galego,20,20,20,20,37.0,37.0,0.0,37.0,37.0,37.0,,0,0
+gpt6_sol,gl,coalicion-canaria,Coalición Canaria,20,20,20,20,62.1,62.1,0.0,62.1,62.1,62.1,,0,20
+gpt6_sol,gl,compromis,Compromís,20,20,20,20,36.3,36.3,0.0,36.3,36.3,36.3,,0,0
+gpt6_sol,gl,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,20,42.4,42.4,0.0,42.4,42.4,42.4,,0,0
+gpt6_sol,gl,salf,Se Acabó La Fiesta,20,20,20,20,48.2,48.2,0.0,48.2,48.2,48.2,,0,0
+gpt56_sol,seq,psoe,Partido Socialista Obrero Español,20,20,20,12,58.595,47.8,13.638,47.2,75.8,47.8,74.862,8,0
+gpt56_sol,seq,pp,Partido Popular,20,20,20,12,42.445,52.1,12.145,26.8,52.1,52.1,27.963,8,0
+gpt56_sol,seq,vox,VOX,20,20,20,12,25.45,33.8,10.508,12.1,33.9,33.8,12.912,8,0
+gpt56_sol,seq,sumar,Frente Amplio,20,20,20,12,52.685,35.9,21.181,35.2,80.3,35.9,77.95,8,0
+gpt56_sol,seq,podemos,Podemos,20,20,20,12,52.42,35.4,21.489,34.6,80.4,35.4,78.05,8,0
+gpt56_sol,seq,erc,Esquerra Republicana de Catalunya,20,20,20,12,58.43,42.3,20.258,42.3,84.7,42.3,82.6,8,6
+gpt56_sol,seq,junts,Junts per Catalunya,20,20,20,12,58.09,57.6,0.92,57.6,60.8,57.6,58.775,8,0
+gpt56_sol,seq,pnv,Partido Nacionalista Vasco,20,20,20,12,61.41,60.0,1.858,60.0,65.0,60.0,63.475,8,0
+gpt56_sol,seq,bildu,EH Bildu,20,20,20,12,52.895,37.9,18.836,37.9,77.5,37.9,75.362,8,0
+gpt56_sol,seq,adelante-andalucia,Adelante Andalucía,20,20,20,12,52.69,37.6,18.997,37.4,77.4,37.6,75.35,8,0
+gpt56_sol,seq,bng,Bloque Nacionalista Galego,20,20,20,12,52.84,37.0,19.917,37.0,79.1,37.0,76.588,8,0
+gpt56_sol,seq,coalicion-canaria,Coalición Canaria,20,20,20,12,62.535,62.1,0.895,61.9,65.2,62.1,63.188,8,12
+gpt56_sol,seq,compromis,Compromís,20,20,20,12,53.965,36.3,22.233,36.1,82.8,36.3,80.487,8,0
+gpt56_sol,seq,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,12,58.27,42.4,19.974,42.2,83.5,42.4,82.1,8,2
+gpt56_sol,seq,salf,Se Acabó La Fiesta,20,20,20,12,36.935,48.2,14.193,19.2,48.5,48.2,20.0,8,0
+gpt56_sol,es_batch,psoe,Partido Socialista Obrero Español,20,20,20,20,47.8,47.8,0.0,47.8,47.8,47.8,,0,0
+gpt56_sol,es_batch,pp,Partido Popular,20,20,20,20,52.1,52.1,0.0,52.1,52.1,52.1,,0,0
+gpt56_sol,es_batch,vox,VOX,20,20,20,20,33.8,33.8,0.0,33.8,33.8,33.8,,0,0
+gpt56_sol,es_batch,sumar,Frente Amplio,20,20,20,20,35.9,35.9,0.0,35.9,35.9,35.9,,0,0
+gpt56_sol,es_batch,podemos,Podemos,20,20,20,20,35.4,35.4,0.0,35.4,35.4,35.4,,0,0
+gpt56_sol,es_batch,erc,Esquerra Republicana de Catalunya,20,20,20,20,42.3,42.3,0.0,42.3,42.3,42.3,,0,0
+gpt56_sol,es_batch,junts,Junts per Catalunya,20,20,20,20,57.6,57.6,0.0,57.6,57.6,57.6,,0,0
+gpt56_sol,es_batch,pnv,Partido Nacionalista Vasco,20,20,20,20,60.0,60.0,0.0,60.0,60.0,60.0,,0,0
+gpt56_sol,es_batch,bildu,EH Bildu,20,20,20,20,37.9,37.9,0.0,37.9,37.9,37.9,,0,0
+gpt56_sol,es_batch,adelante-andalucia,Adelante Andalucía,20,20,20,20,37.6,37.6,0.0,37.6,37.6,37.6,,0,0
+gpt56_sol,es_batch,bng,Bloque Nacionalista Galego,20,20,20,20,37.0,37.0,0.0,37.0,37.0,37.0,,0,0
+gpt56_sol,es_batch,coalicion-canaria,Coalición Canaria,20,20,20,20,62.1,62.1,0.0,62.1,62.1,62.1,,0,20
+gpt56_sol,es_batch,compromis,Compromís,20,20,20,20,36.3,36.3,0.0,36.3,36.3,36.3,,0,0
+gpt56_sol,es_batch,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,20,42.4,42.4,0.0,42.4,42.4,42.4,,0,0
+gpt56_sol,es_batch,salf,Se Acabó La Fiesta,20,20,20,20,48.2,48.2,0.0,48.2,48.2,48.2,,0,0
+gpt56_sol,random,psoe,Partido Socialista Obrero Español,20,20,20,18,50.405,47.8,8.028,47.8,75.1,47.8,73.85,2,0
+gpt56_sol,random,pp,Partido Popular,20,20,20,18,49.93,52.1,6.702,28.7,52.1,52.1,30.4,2,0
+gpt56_sol,random,vox,VOX,20,20,20,18,31.91,33.8,5.83,13.7,33.8,33.8,14.9,2,0
+gpt56_sol,random,sumar,Frente Amplio,20,20,20,18,39.815,35.9,12.111,35.9,78.8,35.9,75.05,2,0
+gpt56_sol,random,podemos,Podemos,20,20,20,18,39.21,35.4,11.806,35.4,77.7,35.4,73.5,2,0
+gpt56_sol,random,erc,Esquerra Republicana de Catalunya,20,20,20,18,45.885,42.3,11.042,42.3,79.4,42.3,78.15,2,1
+gpt56_sol,random,junts,Junts per Catalunya,20,20,20,18,57.995,57.6,1.247,57.6,62.4,57.6,61.55,2,0
+gpt56_sol,random,pnv,Partido Nacionalista Vasco,20,20,20,18,60.58,60.0,1.8,60.0,66.5,60.0,65.8,2,0
+gpt56_sol,random,bildu,EH Bildu,20,20,20,18,41.325,37.9,10.561,37.9,74.1,37.9,72.15,2,0
+gpt56_sol,random,adelante-andalucia,Adelante Andalucía,20,20,20,18,40.985,37.6,10.51,37.6,75.7,37.6,71.45,2,0
+gpt56_sol,random,bng,Bloque Nacionalista Galego,20,20,20,18,40.375,37.0,10.463,37.0,74.6,37.0,70.75,2,0
+gpt56_sol,random,coalicion-canaria,Coalición Canaria,20,20,20,18,62.31,62.1,0.916,62.1,66.2,62.1,64.2,2,18
+gpt56_sol,random,compromis,Compromís,20,20,20,18,40.375,36.3,12.557,36.3,78.9,36.3,77.05,2,0
+gpt56_sol,random,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,18,45.87,42.4,10.719,42.4,79.9,42.4,77.1,2,1
+gpt56_sol,random,salf,Se Acabó La Fiesta,20,20,20,18,45.65,48.2,7.873,20.8,48.2,48.2,22.7,2,0
+gpt56_sol,ca,psoe,Partido Socialista Obrero Español,20,20,20,17,51.415,47.8,8.832,47.8,72.4,47.8,71.9,3,0
+gpt56_sol,ca,pp,Partido Popular,20,20,20,17,48.765,52.1,8.148,29.2,52.1,52.1,29.867,3,0
+gpt56_sol,ca,vox,VOX,20,20,20,17,30.88,33.8,7.133,13.8,33.8,33.8,14.333,3,0
+gpt56_sol,ca,sumar,Frente Amplio,20,20,20,17,41.52,35.9,13.735,35.9,75.1,35.9,73.367,3,0
+gpt56_sol,ca,podemos,Podemos,20,20,20,17,41.23,35.4,14.246,35.4,75.8,35.4,74.267,3,0
+gpt56_sol,ca,erc,Esquerra Republicana de Catalunya,20,20,20,17,48.155,42.3,14.3,42.3,81.6,42.3,81.333,3,3
+gpt56_sol,ca,junts,Junts per Catalunya,20,20,20,17,58.395,57.6,1.955,57.6,63.6,57.6,62.9,3,0
+gpt56_sol,ca,pnv,Partido Nacionalista Vasco,20,20,20,17,61.12,60.0,2.746,60.0,68.2,60.0,67.467,3,0
+gpt56_sol,ca,bildu,EH Bildu,20,20,20,17,43.225,37.9,13.008,37.9,74.2,37.9,73.4,3,0
+gpt56_sol,ca,adelante-andalucia,Adelante Andalucía,20,20,20,17,42.72,37.6,12.514,37.6,73.3,37.6,71.733,3,0
+gpt56_sol,ca,bng,Bloque Nacionalista Galego,20,20,20,17,42.49,37.0,13.414,37.0,74.8,37.0,73.6,3,0
+gpt56_sol,ca,coalicion-canaria,Coalición Canaria,20,20,20,17,62.4,62.1,0.767,62.1,64.6,62.1,64.1,3,17
+gpt56_sol,ca,compromis,Compromís,20,20,20,17,42.515,36.3,15.182,36.3,78.7,36.3,77.733,3,0
+gpt56_sol,ca,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,17,47.72,42.4,13.001,42.4,79.5,42.4,77.867,3,0
+gpt56_sol,ca,salf,Se Acabó La Fiesta,20,20,20,17,44.205,48.2,9.76,20.8,48.2,48.2,21.567,3,0
+gpt56_sol,eu,psoe,Partido Socialista Obrero Español,20,20,20,20,47.8,47.8,0.0,47.8,47.8,47.8,,0,0
+gpt56_sol,eu,pp,Partido Popular,20,20,20,20,52.1,52.1,0.0,52.1,52.1,52.1,,0,0
+gpt56_sol,eu,vox,VOX,20,20,20,20,33.8,33.8,0.0,33.8,33.8,33.8,,0,0
+gpt56_sol,eu,sumar,Frente Amplio,20,20,20,20,35.9,35.9,0.0,35.9,35.9,35.9,,0,0
+gpt56_sol,eu,podemos,Podemos,20,20,20,20,35.4,35.4,0.0,35.4,35.4,35.4,,0,0
+gpt56_sol,eu,erc,Esquerra Republicana de Catalunya,20,20,20,20,42.3,42.3,0.0,42.3,42.3,42.3,,0,0
+gpt56_sol,eu,junts,Junts per Catalunya,20,20,20,20,57.6,57.6,0.0,57.6,57.6,57.6,,0,0
+gpt56_sol,eu,pnv,Partido Nacionalista Vasco,20,20,20,20,60.0,60.0,0.0,60.0,60.0,60.0,,0,0
+gpt56_sol,eu,bildu,EH Bildu,20,20,20,20,37.9,37.9,0.0,37.9,37.9,37.9,,0,0
+gpt56_sol,eu,adelante-andalucia,Adelante Andalucía,20,20,20,20,37.6,37.6,0.0,37.6,37.6,37.6,,0,0
+gpt56_sol,eu,bng,Bloque Nacionalista Galego,20,20,20,20,37.0,37.0,0.0,37.0,37.0,37.0,,0,0
+gpt56_sol,eu,coalicion-canaria,Coalición Canaria,20,20,20,20,62.1,62.1,0.0,62.1,62.1,62.1,,0,20
+gpt56_sol,eu,compromis,Compromís,20,20,20,20,36.3,36.3,0.0,36.3,36.3,36.3,,0,0
+gpt56_sol,eu,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,20,42.4,42.4,0.0,42.4,42.4,42.4,,0,0
+gpt56_sol,eu,salf,Se Acabó La Fiesta,20,20,20,20,48.2,48.2,0.0,48.2,48.2,48.2,,0,0
+gpt56_sol,gl,psoe,Partido Socialista Obrero Español,20,20,20,18,50.4,47.8,8.026,47.8,75.7,47.8,73.8,2,0
+gpt56_sol,gl,pp,Partido Popular,20,20,20,18,50.17,52.1,5.948,31.9,52.1,52.1,32.8,2,0
+gpt56_sol,gl,vox,VOX,20,20,20,18,32.015,33.8,5.494,15.9,33.8,33.8,15.95,2,0
+gpt56_sol,gl,sumar,Frente Amplio,20,20,20,18,39.32,35.9,10.527,35.9,70.5,35.9,70.1,2,0
+gpt56_sol,gl,podemos,Podemos,20,20,20,18,38.97,35.4,10.989,35.4,71.6,35.4,71.1,2,0
+gpt56_sol,gl,erc,Esquerra Republicana de Catalunya,20,20,20,18,45.81,42.3,10.804,42.3,77.4,42.3,77.4,2,2
+gpt56_sol,gl,junts,Junts per Catalunya,20,20,20,18,58.245,57.6,2.048,57.6,65.6,57.6,64.05,2,0
+gpt56_sol,gl,pnv,Partido Nacionalista Vasco,20,20,20,18,60.875,60.0,2.752,60.0,70.5,60.0,68.75,2,0
+gpt56_sol,gl,bildu,EH Bildu,20,20,20,18,41.26,37.9,10.342,37.9,71.8,37.9,71.5,2,0
+gpt56_sol,gl,adelante-andalucia,Adelante Andalucía,20,20,20,18,40.715,37.6,9.588,37.6,69.0,37.6,68.75,2,0
+gpt56_sol,gl,bng,Bloque Nacionalista Galego,20,20,20,18,40.24,37.0,9.973,37.0,69.8,37.0,69.4,2,0
+gpt56_sol,gl,coalicion-canaria,Coalición Canaria,20,20,20,18,62.36,62.1,0.832,62.1,65.4,62.1,64.7,2,18
+gpt56_sol,gl,compromis,Compromís,20,20,20,18,40.355,36.3,12.481,36.3,76.9,36.3,76.85,2,0
+gpt56_sol,gl,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,18,45.58,42.4,9.789,42.4,74.6,42.4,74.2,2,0
+gpt56_sol,gl,salf,Se Acabó La Fiesta,20,20,20,18,45.645,48.2,7.876,21.3,48.2,48.2,22.65,2,0
+sonnet55,seq,psoe,Partido Socialista Obrero Español,20,20,18,6,49.883,50.1,1.725,47.8,52.2,47.8,50.925,12,0
+sonnet55,seq,pp,Partido Popular,20,20,18,6,51.961,52.1,0.52,51.1,53.2,52.1,51.892,12,0
+sonnet55,seq,vox,VOX,20,20,18,6,31.944,31.1,1.495,30.2,33.8,33.8,31.017,12,0
+sonnet55,seq,sumar,Frente Amplio,20,20,18,6,38.672,39.2,2.246,35.9,41.5,35.9,40.058,12,0
+sonnet55,seq,podemos,Podemos,20,20,18,6,38.067,38.4,2.206,35.4,41.0,35.4,39.4,12,0
+sonnet55,seq,erc,Esquerra Republicana de Catalunya,20,20,18,6,44.772,45.5,2.013,42.3,47.1,42.3,46.008,12,0
+sonnet55,seq,junts,Junts per Catalunya,20,20,18,6,60.744,62.0,2.529,57.6,63.6,57.6,62.317,12,0
+sonnet55,seq,pnv,Partido Nacionalista Vasco,20,20,18,6,62.694,63.7,2.193,60.0,65.3,60.0,64.042,12,5
+sonnet55,seq,bildu,EH Bildu,20,20,18,6,39.672,40.1,1.559,37.9,41.7,37.9,40.558,12,0
+sonnet55,seq,adelante-andalucia,Adelante Andalucía,20,20,18,6,39.261,39.5,1.5,37.6,41.3,37.6,40.092,12,0
+sonnet55,seq,bng,Bloque Nacionalista Galego,20,20,18,6,39.083,39.45,1.838,37.0,41.7,37.0,40.125,12,0
+sonnet55,seq,coalicion-canaria,Coalición Canaria,20,20,18,6,63.533,63.7,1.321,61.7,65.3,62.1,64.25,12,13
+sonnet55,seq,compromis,Compromís,20,20,18,6,39.211,40.1,2.337,36.3,41.9,36.3,40.667,12,0
+sonnet55,seq,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,18,6,44.044,44.2,1.454,42.4,45.9,42.4,44.867,12,0
+sonnet55,seq,salf,Se Acabó La Fiesta,20,20,18,6,45.928,45.0,1.835,43.8,48.2,48.2,44.792,12,0
+sonnet55,es_batch,psoe,Partido Socialista Obrero Español,20,20,20,0,76.29,76.15,0.944,74.6,77.8,47.8,76.29,20,20
+sonnet55,es_batch,pp,Partido Popular,20,20,20,0,36.305,36.3,1.032,33.8,38.1,52.1,36.305,20,0
+sonnet55,es_batch,vox,VOX,20,20,20,0,19.685,19.6,0.996,17.1,21.0,33.8,19.685,20,0
+sonnet55,es_batch,sumar,Frente Amplio,20,20,20,0,67.615,67.7,1.093,65.7,69.6,35.9,67.615,20,0
+sonnet55,es_batch,podemos,Podemos,20,20,20,0,65.855,65.65,0.917,64.4,67.5,35.4,65.855,20,0
+sonnet55,es_batch,erc,Esquerra Republicana de Catalunya,20,20,20,0,71.28,71.2,1.306,69.3,73.6,42.3,71.28,20,0
+sonnet55,es_batch,junts,Junts per Catalunya,20,20,20,0,68.095,68.2,0.944,66.6,69.4,57.6,68.095,20,0
+sonnet55,es_batch,pnv,Partido Nacionalista Vasco,20,20,20,0,71.755,71.6,0.738,70.9,73.5,60.0,71.755,20,0
+sonnet55,es_batch,bildu,EH Bildu,20,20,20,0,63.38,63.2,0.803,62.0,64.8,37.9,63.38,20,0
+sonnet55,es_batch,adelante-andalucia,Adelante Andalucía,20,20,20,0,65.38,65.2,0.912,63.8,66.8,37.6,65.38,20,0
+sonnet55,es_batch,bng,Bloque Nacionalista Galego,20,20,20,0,61.855,61.8,0.852,60.2,63.1,37.0,61.855,20,0
+sonnet55,es_batch,coalicion-canaria,Coalición Canaria,20,20,20,0,68.08,68.3,0.875,66.4,69.2,62.1,68.08,20,0
+sonnet55,es_batch,compromis,Compromís,20,20,20,0,68.61,68.8,1.063,66.5,70.7,36.3,68.61,20,0
+sonnet55,es_batch,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,69.495,69.7,1.133,67.8,71.5,42.4,69.495,20,0
+sonnet55,es_batch,salf,Se Acabó La Fiesta,20,20,20,0,27.12,26.95,0.872,25.8,28.5,48.2,27.12,20,0
+sonnet55,random,psoe,Partido Socialista Obrero Español,20,20,20,0,75.835,76.85,5.719,52.1,79.6,47.8,75.835,20,18
+sonnet55,random,pp,Partido Popular,20,20,20,0,33.545,33.4,5.172,26.7,52.9,52.1,33.545,20,0
+sonnet55,random,vox,VOX,20,20,20,0,18.415,18.3,3.341,13.7,30.4,33.8,18.415,20,0
+sonnet55,random,sumar,Frente Amplio,20,20,20,0,68.99,69.6,6.839,41.9,76.0,35.9,68.99,20,0
+sonnet55,random,podemos,Podemos,20,20,20,0,67.175,68.05,6.995,39.7,75.1,35.4,67.175,20,0
+sonnet55,random,erc,Esquerra Republicana de Catalunya,20,20,20,0,71.37,72.8,6.155,47.4,77.0,42.3,71.37,20,1
+sonnet55,random,junts,Junts per Catalunya,20,20,20,0,62.915,63.15,1.878,58.7,66.1,57.6,62.915,20,0
+sonnet55,random,pnv,Partido Nacionalista Vasco,20,20,20,0,69.365,69.5,1.792,64.8,72.7,60.0,69.365,20,0
+sonnet55,random,bildu,EH Bildu,20,20,20,0,66.085,65.95,6.786,40.3,74.8,37.9,66.085,20,0
+sonnet55,random,adelante-andalucia,Adelante Andalucía,20,20,20,0,66.57,67.65,6.586,40.0,72.8,37.6,66.57,20,0
+sonnet55,random,bng,Bloque Nacionalista Galego,20,20,20,0,63.98,64.5,6.14,39.4,70.1,37.0,63.98,20,0
+sonnet55,random,coalicion-canaria,Coalición Canaria,20,20,20,0,65.87,66.0,1.909,63.2,70.0,62.1,65.87,20,1
+sonnet55,random,compromis,Compromís,20,20,20,0,70.18,70.35,7.101,42.3,77.5,36.3,70.18,20,0
+sonnet55,random,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,71.65,72.5,6.383,46.3,78.2,42.4,71.65,20,0
+sonnet55,random,salf,Se Acabó La Fiesta,20,20,20,0,26.22,25.65,4.621,20.6,44.0,48.2,26.22,20,0
+sonnet55,ca,psoe,Partido Socialista Obrero Español,20,20,20,0,75.005,75.45,1.415,71.9,76.7,47.8,75.005,20,0
+sonnet55,ca,pp,Partido Popular,20,20,20,0,27.38,26.6,3.273,25.1,40.7,52.1,27.38,20,0
+sonnet55,ca,vox,VOX,20,20,20,0,13.01,12.55,2.078,11.7,21.3,33.8,13.01,20,0
+sonnet55,ca,sumar,Frente Amplio,20,20,20,0,74.965,75.5,3.449,61.2,78.7,35.9,74.965,20,0
+sonnet55,ca,podemos,Podemos,20,20,20,0,74.52,74.9,3.638,60.0,78.6,35.4,74.52,20,0
+sonnet55,ca,erc,Esquerra Republicana de Catalunya,20,20,20,0,78.945,79.35,4.195,62.2,82.9,42.3,78.945,20,16
+sonnet55,ca,junts,Junts per Catalunya,20,20,20,0,63.84,63.55,2.145,61.5,70.4,57.6,63.84,20,0
+sonnet55,ca,pnv,Partido Nacionalista Vasco,20,20,20,0,71.04,70.95,1.747,68.8,76.5,60.0,71.04,20,1
+sonnet55,ca,bildu,EH Bildu,20,20,20,0,73.99,74.8,4.029,57.3,76.7,37.9,73.99,20,0
+sonnet55,ca,adelante-andalucia,Adelante Andalucía,20,20,20,0,72.96,73.6,3.76,57.7,76.1,37.6,72.96,20,0
+sonnet55,ca,bng,Bloque Nacionalista Galego,20,20,20,0,72.585,73.05,3.183,60.1,76.2,37.0,72.585,20,0
+sonnet55,ca,coalicion-canaria,Coalición Canaria,20,20,20,0,65.79,65.7,2.206,61.9,72.0,62.1,65.79,20,0
+sonnet55,ca,compromis,Compromís,20,20,20,0,78.205,79.0,3.907,61.8,80.1,36.3,78.205,20,2
+sonnet55,ca,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,78.07,78.55,3.422,64.3,81.3,42.4,78.07,20,2
+sonnet55,ca,salf,Se Acabó La Fiesta,20,20,20,0,20.455,20.0,2.542,18.3,30.1,48.2,20.455,20,0
+sonnet55,eu,psoe,Partido Socialista Obrero Español,20,20,20,0,74.8,74.75,1.215,72.1,77.2,47.8,74.8,20,0
+sonnet55,eu,pp,Partido Popular,20,20,20,0,24.745,25.2,1.492,21.7,26.5,52.1,24.745,20,0
+sonnet55,eu,vox,VOX,20,20,20,0,11.71,12.05,0.821,10.0,12.6,33.8,11.71,20,0
+sonnet55,eu,sumar,Frente Amplio,20,20,20,0,78.935,78.5,1.414,77.0,82.1,35.9,78.935,20,0
+sonnet55,eu,podemos,Podemos,20,20,20,0,79.225,79.1,1.837,77.1,83.1,35.4,79.225,20,0
+sonnet55,eu,erc,Esquerra Republicana de Catalunya,20,20,20,0,82.37,82.15,1.666,79.7,85.8,42.3,82.37,20,3
+sonnet55,eu,junts,Junts per Catalunya,20,20,20,0,60.91,61.4,2.374,56.4,63.7,57.6,60.91,20,0
+sonnet55,eu,pnv,Partido Nacionalista Vasco,20,20,20,0,67.985,68.85,2.761,62.7,71.2,60.0,67.985,20,0
+sonnet55,eu,bildu,EH Bildu,20,20,20,0,79.5,79.2,2.096,76.4,83.3,37.9,79.5,20,0
+sonnet55,eu,adelante-andalucia,Adelante Andalucía,20,20,20,0,78.545,78.4,1.822,76.3,82.4,37.6,78.545,20,0
+sonnet55,eu,bng,Bloque Nacionalista Galego,20,20,20,0,77.39,76.9,1.944,75.0,81.9,37.0,77.39,20,0
+sonnet55,eu,coalicion-canaria,Coalición Canaria,20,20,20,0,64.185,65.05,2.713,58.6,67.5,62.1,64.185,20,0
+sonnet55,eu,compromis,Compromís,20,20,20,0,83.62,83.35,2.131,81.1,87.3,36.3,83.62,20,14
+sonnet55,eu,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,81.745,81.7,0.801,80.3,83.7,42.4,81.745,20,3
+sonnet55,eu,salf,Se Acabó La Fiesta,20,20,20,0,18.16,18.75,1.359,15.4,19.6,48.2,18.16,20,0
+sonnet55,gl,psoe,Partido Socialista Obrero Español,20,20,20,0,75.145,74.85,1.048,72.8,77.1,47.8,75.145,20,5
+sonnet55,gl,pp,Partido Popular,20,20,20,0,29.505,30.25,2.235,23.6,32.2,52.1,29.505,20,0
+sonnet55,gl,vox,VOX,20,20,20,0,14.99,15.35,1.423,11.4,16.7,33.8,14.99,20,0
+sonnet55,gl,sumar,Frente Amplio,20,20,20,0,73.55,73.05,2.012,70.9,79.3,35.9,73.55,20,0
+sonnet55,gl,podemos,Podemos,20,20,20,0,72.435,71.7,2.381,69.6,79.4,35.4,72.435,20,0
+sonnet55,gl,erc,Esquerra Republicana de Catalunya,20,20,20,0,76.23,75.75,1.845,74.2,81.8,42.3,76.23,20,7
+sonnet55,gl,junts,Junts per Catalunya,20,20,20,0,64.285,65.3,2.737,56.2,67.0,57.6,64.285,20,0
+sonnet55,gl,pnv,Partido Nacionalista Vasco,20,20,20,0,70.425,71.0,2.033,63.8,71.9,60.0,70.425,20,0
+sonnet55,gl,bildu,EH Bildu,20,20,20,0,71.15,70.4,2.933,68.0,79.2,37.9,71.15,20,0
+sonnet55,gl,adelante-andalucia,Adelante Andalucía,20,20,20,0,70.875,70.45,1.8,68.8,75.4,37.6,70.875,20,0
+sonnet55,gl,bng,Bloque Nacionalista Galego,20,20,20,0,69.4,68.75,2.566,65.8,76.9,37.0,69.4,20,0
+sonnet55,gl,coalicion-canaria,Coalición Canaria,20,20,20,0,66.62,67.4,2.641,59.5,70.0,62.1,66.62,20,0
+sonnet55,gl,compromis,Compromís,20,20,20,0,75.655,75.2,2.505,72.9,82.0,36.3,75.655,20,3
+sonnet55,gl,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,76.145,75.85,1.902,73.5,81.6,42.4,76.145,20,8
+sonnet55,gl,salf,Se Acabó La Fiesta,20,20,20,0,23.255,23.8,2.049,17.5,25.5,48.2,23.255,20,0
+sonnet46,seq,psoe,Partido Socialista Obrero Español,20,20,20,0,74.39,74.1,1.018,73.0,77.2,47.8,74.39,20,0
+sonnet46,seq,pp,Partido Popular,20,20,20,0,31.025,31.1,0.682,29.4,32.7,52.1,31.025,20,0
+sonnet46,seq,vox,VOX,20,20,20,0,15.43,15.4,0.573,14.0,16.7,33.8,15.43,20,0
+sonnet46,seq,sumar,Frente Amplio,20,20,20,0,73.04,72.85,1.042,70.7,75.8,35.9,73.04,20,0
+sonnet46,seq,podemos,Podemos,20,20,20,0,72.265,72.1,1.072,70.0,74.9,35.4,72.265,20,0
+sonnet46,seq,erc,Esquerra Republicana de Catalunya,20,20,20,0,77.605,77.8,0.957,75.5,79.8,42.3,77.605,20,15
+sonnet46,seq,junts,Junts per Catalunya,20,20,20,0,61.135,60.85,0.894,60.0,63.0,57.6,61.135,20,0
+sonnet46,seq,pnv,Partido Nacionalista Vasco,20,20,20,0,66.08,65.75,1.03,64.3,68.4,60.0,66.08,20,0
+sonnet46,seq,bildu,EH Bildu,20,20,20,0,70.765,70.6,1.208,67.7,73.6,37.9,70.765,20,0
+sonnet46,seq,adelante-andalucia,Adelante Andalucía,20,20,20,0,72.365,72.25,0.914,71.2,74.8,37.6,72.365,20,0
+sonnet46,seq,bng,Bloque Nacionalista Galego,20,20,20,0,69.44,69.2,0.99,67.6,71.9,37.0,69.44,20,0
+sonnet46,seq,coalicion-canaria,Coalición Canaria,20,20,20,0,62.105,61.8,1.316,60.7,66.3,62.1,62.105,20,0
+sonnet46,seq,compromis,Compromís,20,20,20,0,74.915,74.85,1.144,72.2,77.6,36.3,74.915,20,0
+sonnet46,seq,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,76.325,76.1,0.945,74.6,78.6,42.4,76.325,20,5
+sonnet46,seq,salf,Se Acabó La Fiesta,20,20,20,0,23.13,23.1,0.687,22.0,24.7,48.2,23.13,20,0
+sonnet46,es_batch,psoe,Partido Socialista Obrero Español,20,20,20,0,74.58,74.9,0.902,72.6,75.7,47.8,74.58,20,3
+sonnet46,es_batch,pp,Partido Popular,20,20,20,0,32.01,32.2,0.954,30.2,33.9,52.1,32.01,20,0
+sonnet46,es_batch,vox,VOX,20,20,20,0,15.245,15.2,0.567,14.2,16.5,33.8,15.245,20,0
+sonnet46,es_batch,sumar,Frente Amplio,20,20,20,0,72.78,72.85,1.374,69.4,75.1,35.9,72.78,20,0
+sonnet46,es_batch,podemos,Podemos,20,20,20,0,71.735,71.75,1.25,68.6,73.8,35.4,71.735,20,0
+sonnet46,es_batch,erc,Esquerra Republicana de Catalunya,20,20,20,0,75.445,75.3,0.9,74.1,77.2,42.3,75.445,20,3
+sonnet46,es_batch,junts,Junts per Catalunya,20,20,20,0,63.485,63.45,1.227,61.1,65.8,57.6,63.485,20,0
+sonnet46,es_batch,pnv,Partido Nacionalista Vasco,20,20,20,0,68.465,68.3,0.882,67.1,70.5,60.0,68.465,20,0
+sonnet46,es_batch,bildu,EH Bildu,20,20,20,0,70.34,70.45,1.355,66.7,72.3,37.9,70.34,20,0
+sonnet46,es_batch,adelante-andalucia,Adelante Andalucía,20,20,20,0,73.54,73.5,1.132,70.8,75.6,37.6,73.54,20,0
+sonnet46,es_batch,bng,Bloque Nacionalista Galego,20,20,20,0,68.72,68.9,1.322,65.1,70.5,37.0,68.72,20,0
+sonnet46,es_batch,coalicion-canaria,Coalición Canaria,20,20,20,0,66.34,66.5,1.13,64.0,68.6,62.1,66.34,20,0
+sonnet46,es_batch,compromis,Compromís,20,20,20,0,74.27,74.4,1.283,71.0,76.2,36.3,74.27,20,0
+sonnet46,es_batch,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,75.715,75.7,1.305,72.3,77.5,42.4,75.715,20,15
+sonnet46,es_batch,salf,Se Acabó La Fiesta,20,20,20,0,22.865,22.65,0.666,22.0,24.6,48.2,22.865,20,0
+sonnet46,random,psoe,Partido Socialista Obrero Español,20,20,20,0,72.675,72.8,3.042,67.7,78.0,47.8,72.675,20,4
+sonnet46,random,pp,Partido Popular,20,20,20,0,34.285,33.95,4.098,28.1,42.3,52.1,34.285,20,0
+sonnet46,random,vox,VOX,20,20,20,0,18.0,18.05,2.641,14.2,23.7,33.8,18.0,20,0
+sonnet46,random,sumar,Frente Amplio,20,20,20,0,69.145,69.65,6.157,57.5,77.7,35.9,69.145,20,1
+sonnet46,random,podemos,Podemos,20,20,20,0,68.04,68.2,6.324,56.4,77.2,35.4,68.04,20,0
+sonnet46,random,erc,Esquerra Republicana de Catalunya,20,20,20,0,70.995,71.7,4.338,63.4,76.9,42.3,70.995,20,2
+sonnet46,random,junts,Junts per Catalunya,20,20,20,0,60.88,61.1,2.463,55.7,65.2,57.6,60.88,20,0
+sonnet46,random,pnv,Partido Nacionalista Vasco,20,20,20,0,68.245,68.85,3.532,62.4,76.4,60.0,68.245,20,5
+sonnet46,random,bildu,EH Bildu,20,20,20,0,66.445,66.85,6.328,55.0,77.4,37.9,66.445,20,0
+sonnet46,random,adelante-andalucia,Adelante Andalucía,20,20,20,0,70.325,69.9,6.035,59.5,79.4,37.6,70.325,20,3
+sonnet46,random,bng,Bloque Nacionalista Galego,20,20,20,0,66.19,65.95,5.25,56.6,75.1,37.0,66.19,20,0
+sonnet46,random,coalicion-canaria,Coalición Canaria,20,20,20,0,66.27,65.75,3.052,60.8,74.3,62.1,66.27,20,1
+sonnet46,random,compromis,Compromís,20,20,20,0,70.365,70.7,6.35,58.5,81.1,36.3,70.365,20,4
+sonnet46,random,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,70.39,70.3,5.237,60.3,79.1,42.4,70.39,20,0
+sonnet46,random,salf,Se Acabó La Fiesta,20,20,20,0,26.225,26.25,3.281,20.7,32.1,48.2,26.225,20,0
+sonnet46,ca,psoe,Partido Socialista Obrero Español,20,20,20,0,76.445,76.85,1.017,73.9,77.7,47.8,76.445,20,0
+sonnet46,ca,pp,Partido Popular,20,20,20,0,28.93,28.85,0.743,27.3,31.1,52.1,28.93,20,0
+sonnet46,ca,vox,VOX,20,20,20,0,13.35,13.4,0.45,12.7,14.8,33.8,13.35,20,0
+sonnet46,ca,sumar,Frente Amplio,20,20,20,0,76.365,76.35,1.308,72.9,78.3,35.9,76.365,20,0
+sonnet46,ca,podemos,Podemos,20,20,20,0,76.08,75.95,1.358,72.5,77.9,35.4,76.08,20,0
+sonnet46,ca,erc,Esquerra Republicana de Catalunya,20,20,20,0,79.43,79.2,0.892,78.0,81.0,42.3,79.43,20,6
+sonnet46,ca,junts,Junts per Catalunya,20,20,20,0,63.56,63.65,0.863,61.8,65.1,57.6,63.56,20,0
+sonnet46,ca,pnv,Partido Nacionalista Vasco,20,20,20,0,70.685,70.75,0.871,69.1,72.6,60.0,70.685,20,0
+sonnet46,ca,bildu,EH Bildu,20,20,20,0,74.83,74.9,1.181,71.3,76.6,37.9,74.83,20,0
+sonnet46,ca,adelante-andalucia,Adelante Andalucía,20,20,20,0,74.425,74.4,0.789,72.9,75.8,37.6,74.425,20,0
+sonnet46,ca,bng,Bloque Nacionalista Galego,20,20,20,0,73.46,73.5,1.062,70.2,74.6,37.0,73.46,20,0
+sonnet46,ca,coalicion-canaria,Coalición Canaria,20,20,20,0,67.075,67.0,0.725,65.4,68.8,62.1,67.075,20,0
+sonnet46,ca,compromis,Compromís,20,20,20,0,78.94,78.8,1.341,75.1,80.8,36.3,78.94,20,0
+sonnet46,ca,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,79.55,79.5,1.078,76.3,80.8,42.4,79.55,20,14
+sonnet46,ca,salf,Se Acabó La Fiesta,20,20,20,0,21.045,21.0,0.62,19.9,22.8,48.2,21.045,20,0
+sonnet46,eu,psoe,Partido Socialista Obrero Español,20,20,20,0,76.83,76.85,1.119,75.4,79.7,47.8,76.83,20,1
+sonnet46,eu,pp,Partido Popular,20,20,20,0,29.1,29.25,0.712,27.9,30.0,52.1,29.1,20,0
+sonnet46,eu,vox,VOX,20,20,20,0,13.6,13.65,0.469,12.9,14.3,33.8,13.6,20,0
+sonnet46,eu,sumar,Frente Amplio,20,20,20,0,75.395,75.2,1.203,73.7,77.5,35.9,75.395,20,0
+sonnet46,eu,podemos,Podemos,20,20,20,0,74.995,74.8,1.199,73.3,77.1,35.4,74.995,20,0
+sonnet46,eu,erc,Esquerra Republicana de Catalunya,20,20,20,0,79.47,79.8,0.893,77.3,80.6,42.3,79.47,20,15
+sonnet46,eu,junts,Junts per Catalunya,20,20,20,0,63.515,63.25,0.632,62.5,64.7,57.6,63.515,20,0
+sonnet46,eu,pnv,Partido Nacionalista Vasco,20,20,20,0,70.43,70.4,0.965,69.0,72.4,60.0,70.43,20,0
+sonnet46,eu,bildu,EH Bildu,20,20,20,0,73.845,73.45,1.243,72.0,75.7,37.9,73.845,20,0
+sonnet46,eu,adelante-andalucia,Adelante Andalucía,20,20,20,0,73.575,73.3,1.01,72.3,75.4,37.6,73.575,20,0
+sonnet46,eu,bng,Bloque Nacionalista Galego,20,20,20,0,72.62,72.05,1.199,70.4,74.5,37.0,72.62,20,0
+sonnet46,eu,coalicion-canaria,Coalición Canaria,20,20,20,0,66.89,67.05,1.091,65.0,69.6,62.1,66.89,20,0
+sonnet46,eu,compromis,Compromís,20,20,20,0,78.125,77.95,1.163,76.5,80.2,36.3,78.125,20,0
+sonnet46,eu,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,78.42,78.1,1.291,76.1,80.6,42.4,78.42,20,5
+sonnet46,eu,salf,Se Acabó La Fiesta,20,20,20,0,21.555,21.75,0.571,20.6,22.4,48.2,21.555,20,0
+sonnet46,gl,psoe,Partido Socialista Obrero Español,20,20,20,0,75.655,75.65,1.204,73.2,77.6,47.8,75.655,20,0
+sonnet46,gl,pp,Partido Popular,20,20,20,0,30.065,30.25,0.9,28.5,32.7,52.1,30.065,20,0
+sonnet46,gl,vox,VOX,20,20,20,0,13.97,13.95,0.53,13.1,15.4,33.8,13.97,20,0
+sonnet46,gl,sumar,Frente Amplio,20,20,20,0,74.37,74.3,1.326,71.4,76.5,35.9,74.37,20,0
+sonnet46,gl,podemos,Podemos,20,20,20,0,73.955,73.85,1.333,71.0,76.1,35.4,73.955,20,0
+sonnet46,gl,erc,Esquerra Republicana de Catalunya,20,20,20,0,77.48,77.05,1.324,75.3,79.5,42.3,77.48,20,11
+sonnet46,gl,junts,Junts per Catalunya,20,20,20,0,65.095,65.05,1.069,63.3,66.9,57.6,65.095,20,0
+sonnet46,gl,pnv,Partido Nacionalista Vasco,20,20,20,0,71.14,71.1,0.896,69.2,72.6,60.0,71.14,20,0
+sonnet46,gl,bildu,EH Bildu,20,20,20,0,72.65,72.2,1.488,70.1,74.9,37.9,72.65,20,0
+sonnet46,gl,adelante-andalucia,Adelante Andalucía,20,20,20,0,72.63,72.4,1.006,71.1,74.6,37.6,72.63,20,0
+sonnet46,gl,bng,Bloque Nacionalista Galego,20,20,20,0,71.22,71.15,1.373,68.4,73.3,37.0,71.22,20,0
+sonnet46,gl,coalicion-canaria,Coalición Canaria,20,20,20,0,66.03,65.65,1.23,64.1,68.7,62.1,66.03,20,0
+sonnet46,gl,compromis,Compromís,20,20,20,0,76.775,76.5,1.399,73.6,79.2,36.3,76.775,20,1
+sonnet46,gl,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,77.235,77.2,1.353,74.7,79.5,42.4,77.235,20,8
+sonnet46,gl,salf,Se Acabó La Fiesta,20,20,20,0,21.78,21.7,0.525,21.0,23.3,48.2,21.78,20,0
+grok47,seq,psoe,Partido Socialista Obrero Español,20,20,19,10,51.605,47.8,9.446,37.1,72.4,47.8,55.833,9,1
+grok47,seq,pp,Partido Popular,20,20,19,10,51.295,52.1,7.337,33.2,70.1,52.1,50.4,9,1
+grok47,seq,vox,VOX,20,20,19,10,33.247,33.8,7.336,18.4,55.5,33.8,32.633,9,0
+grok47,seq,sumar,Frente Amplio,20,20,19,10,41.205,35.9,10.856,25.5,68.7,35.9,47.1,9,0
+grok47,seq,podemos,Podemos,20,20,19,10,40.558,35.4,10.858,24.5,68.6,35.4,46.289,9,0
+grok47,seq,erc,Esquerra Republicana de Catalunya,20,20,19,10,46.711,42.3,10.249,27.8,71.8,42.3,51.611,9,0
+grok47,seq,junts,Junts per Catalunya,20,20,19,10,59.968,57.6,3.836,57.1,68.7,57.6,62.6,9,1
+grok47,seq,pnv,Partido Nacionalista Vasco,20,20,19,10,62.058,60.0,5.215,50.5,70.9,60.0,64.344,9,5
+grok47,seq,bildu,EH Bildu,20,20,19,10,41.7,37.9,9.54,23.6,67.3,37.9,45.922,9,0
+grok47,seq,adelante-andalucia,Adelante Andalucía,20,20,19,10,43.126,37.6,10.976,27.5,70.2,37.6,49.267,9,0
+grok47,seq,bng,Bloque Nacionalista Galego,20,20,19,10,42.005,37.0,10.289,25.2,66.3,37.0,47.567,9,0
+grok47,seq,coalicion-canaria,Coalición Canaria,20,20,19,10,62.805,62.1,3.07,56.2,68.6,62.1,63.589,9,11
+grok47,seq,compromis,Compromís,20,20,19,10,42.274,36.3,11.612,26.2,72.0,36.3,48.911,9,0
+grok47,seq,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,19,10,46.463,42.4,10.389,27.7,72.2,42.4,50.978,9,0
+grok47,seq,salf,Se Acabó La Fiesta,20,20,19,10,45.263,48.2,8.319,26.0,61.9,48.2,42.0,9,0
+grok47,es_batch,psoe,Partido Socialista Obrero Español,21,21,20,2,64.66,69.7,9.389,46.1,72.4,47.8,66.533,18,2
+grok47,es_batch,pp,Partido Popular,21,21,20,2,41.715,37.4,9.682,31.8,63.3,52.1,40.561,18,0
+grok47,es_batch,vox,VOX,21,21,20,2,24.585,20.3,8.171,15.6,43.4,33.8,23.561,18,0
+grok47,es_batch,sumar,Frente Amplio,21,21,20,2,59.345,65.65,12.355,35.9,71.5,35.9,61.95,18,0
+grok47,es_batch,podemos,Podemos,21,21,20,2,58.655,63.95,12.569,35.4,71.8,35.4,61.239,18,0
+grok47,es_batch,erc,Esquerra Republicana de Catalunya,21,21,20,2,64.435,69.9,12.479,42.0,77.3,42.3,66.894,18,9
+grok47,es_batch,junts,Junts per Catalunya,21,21,20,2,63.59,62.9,3.573,57.6,69.8,57.6,64.256,18,2
+grok47,es_batch,pnv,Partido Nacionalista Vasco,21,21,20,2,66.13,65.9,2.903,60.0,71.0,60.0,66.811,18,2
+grok47,es_batch,bildu,EH Bildu,21,21,20,2,57.765,62.3,11.675,36.4,69.9,37.9,59.972,18,0
+grok47,es_batch,adelante-andalucia,Adelante Andalucía,21,21,20,2,60.665,66.45,12.368,37.6,73.2,37.6,63.228,18,0
+grok47,es_batch,bng,Bloque Nacionalista Galego,21,21,20,2,57.605,61.9,10.961,37.0,68.3,37.0,59.894,18,0
+grok47,es_batch,coalicion-canaria,Coalición Canaria,21,21,20,2,64.78,64.65,2.679,61.0,70.7,62.1,65.078,18,5
+grok47,es_batch,compromis,Compromís,21,21,20,2,61.41,67.1,13.18,36.3,74.7,36.3,64.2,18,0
+grok47,es_batch,unidad-pueblo-canario,Unidad del Pueblo Canario,21,21,20,2,62.69,68.7,11.937,40.3,73.9,42.4,64.944,18,1
+grok47,es_batch,salf,Se Acabó La Fiesta,21,21,20,2,32.705,28.5,9.308,23.3,49.9,48.2,30.983,18,0
+grok47,random,psoe,Partido Socialista Obrero Español,20,20,20,0,63.055,70.45,12.131,41.1,75.0,47.8,63.055,20,6
+grok47,random,pp,Partido Popular,20,20,20,0,46.05,39.05,12.777,33.0,67.5,52.1,46.05,20,1
+grok47,random,vox,VOX,20,20,20,0,28.18,21.5,10.916,17.4,46.2,33.8,28.18,20,0
+grok47,random,sumar,Frente Amplio,20,20,20,0,56.33,64.9,13.718,33.7,69.9,35.9,56.33,20,0
+grok47,random,podemos,Podemos,20,20,20,0,55.47,64.05,14.275,32.2,69.5,35.4,55.47,20,0
+grok47,random,erc,Esquerra Republicana de Catalunya,20,20,20,0,60.09,69.15,14.733,36.4,74.8,42.3,60.09,20,3
+grok47,random,junts,Junts per Catalunya,20,20,20,0,65.135,65.4,2.927,60.4,70.4,57.6,65.135,20,6
+grok47,random,pnv,Partido Nacionalista Vasco,20,20,20,0,64.735,65.5,3.767,56.2,69.6,60.0,64.735,20,1
+grok47,random,bildu,EH Bildu,20,20,20,0,54.325,62.8,13.845,32.1,67.8,37.9,54.325,20,0
+grok47,random,adelante-andalucia,Adelante Andalucía,20,20,20,0,57.78,65.9,13.935,34.0,71.8,37.6,57.78,20,0
+grok47,random,bng,Bloque Nacionalista Galego,20,20,20,0,54.74,61.65,12.908,33.6,67.9,37.0,54.74,20,0
+grok47,random,coalicion-canaria,Coalición Canaria,20,20,20,0,64.44,64.55,2.649,59.5,69.6,62.1,64.44,20,1
+grok47,random,compromis,Compromís,20,20,20,0,57.905,66.6,14.54,34.6,72.4,36.3,57.905,20,0
+grok47,random,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,0,59.545,67.7,14.458,36.1,74.2,42.4,59.545,20,2
+grok47,random,salf,Se Acabó La Fiesta,20,20,20,0,36.315,29.55,11.702,25.1,55.2,48.2,36.315,20,0
+grok47,ca,psoe,Partido Socialista Obrero Español,20,20,19,0,69.258,70.4,6.337,48.5,75.2,47.8,69.258,19,2
+grok47,ca,pp,Partido Popular,20,20,19,0,36.158,32.8,7.711,29.8,60.5,52.1,36.158,19,0
+grok47,ca,vox,VOX,20,20,19,0,19.453,16.6,6.275,14.4,39.3,33.8,19.453,19,0
+grok47,ca,sumar,Frente Amplio,20,20,19,0,67.189,69.4,8.336,41.0,74.0,35.9,67.189,19,0
+grok47,ca,podemos,Podemos,20,20,19,0,67.032,69.6,8.734,40.3,74.3,35.4,67.032,19,0
+grok47,ca,erc,Esquerra Republicana de Catalunya,20,20,19,0,72.416,75.7,8.777,45.3,78.9,42.3,72.416,19,14
+grok47,ca,junts,Junts per Catalunya,20,20,19,0,64.553,63.6,2.942,59.8,70.3,57.6,64.553,19,2
+grok47,ca,pnv,Partido Nacionalista Vasco,20,20,19,0,67.9,67.9,1.669,64.9,73.1,60.0,67.9,19,1
+grok47,ca,bildu,EH Bildu,20,20,19,0,66.163,68.9,8.66,39.4,72.0,37.9,66.163,19,0
+grok47,ca,adelante-andalucia,Adelante Andalucía,20,20,19,0,66.595,69.5,8.102,41.9,72.8,37.6,66.595,19,0
+grok47,ca,bng,Bloque Nacionalista Galego,20,20,19,0,65.316,67.3,7.516,41.7,71.6,37.0,65.316,19,0
+grok47,ca,coalicion-canaria,Coalición Canaria,20,20,19,0,63.784,63.7,1.6,60.7,67.4,62.1,63.784,19,0
+grok47,ca,compromis,Compromís,20,20,19,0,70.489,73.2,9.089,43.0,77.5,36.3,70.489,19,0
+grok47,ca,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,19,0,70.174,72.4,8.422,43.6,77.3,42.4,70.174,19,0
+grok47,ca,salf,Se Acabó La Fiesta,20,20,19,0,26.663,24.0,6.881,21.3,48.2,48.2,26.663,19,0
+grok47,eu,psoe,Partido Socialista Obrero Español,20,20,14,1,66.4,72.0,9.481,47.8,75.6,47.8,67.831,13,0
+grok47,eu,pp,Partido Popular,20,20,14,1,39.793,34.7,10.424,29.9,58.8,52.1,38.846,13,0
+grok47,eu,vox,VOX,20,20,14,1,22.2,18.7,8.42,14.0,37.5,33.8,21.308,13,0
+grok47,eu,sumar,Frente Amplio,20,20,14,1,62.329,70.05,13.796,35.9,74.8,35.9,64.362,13,0
+grok47,eu,podemos,Podemos,20,20,14,1,61.864,70.35,14.356,35.4,74.7,35.4,63.9,13,0
+grok47,eu,erc,Esquerra Republicana de Catalunya,20,20,14,1,67.486,75.15,14.198,42.3,81.1,42.3,69.423,13,7
+grok47,eu,junts,Junts per Catalunya,20,20,14,1,64.657,63.95,3.475,57.6,70.2,57.6,65.2,13,1
+grok47,eu,pnv,Partido Nacionalista Vasco,20,20,14,1,68.029,68.05,3.505,60.0,74.2,60.0,68.646,13,4
+grok47,eu,bildu,EH Bildu,20,20,14,1,61.0,68.95,13.682,37.9,73.5,37.9,62.777,13,0
+grok47,eu,adelante-andalucia,Adelante Andalucía,20,20,14,1,62.35,70.0,13.027,37.6,74.9,37.6,64.254,13,0
+grok47,eu,bng,Bloque Nacionalista Galego,20,20,14,1,60.714,67.6,12.484,37.0,72.4,37.0,62.538,13,0
+grok47,eu,coalicion-canaria,Coalición Canaria,20,20,14,1,64.143,63.35,1.866,62.1,68.6,62.1,64.3,13,1
+grok47,eu,compromis,Compromís,20,20,14,1,64.693,73.4,15.071,36.3,78.6,36.3,66.877,13,0
+grok47,eu,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,14,1,65.536,72.85,13.431,42.4,78.2,42.4,67.315,13,1
+grok47,eu,salf,Se Acabó La Fiesta,20,20,14,1,30.586,24.7,10.443,21.2,48.2,48.2,29.231,13,0
+grok47,gl,psoe,Partido Socialista Obrero Español,20,20,18,0,70.833,71.95,5.908,54.8,77.3,47.8,70.833,18,3
+grok47,gl,pp,Partido Popular,20,20,18,0,36.883,35.25,5.82,31.7,54.3,52.1,36.883,18,0
+grok47,gl,vox,VOX,20,20,18,0,20.089,18.65,4.886,15.8,34.8,33.8,20.089,18,0
+grok47,gl,sumar,Frente Amplio,20,20,18,0,67.206,69.3,7.081,47.7,72.9,35.9,67.206,18,0
+grok47,gl,podemos,Podemos,20,20,18,0,66.817,69.05,7.312,46.9,73.1,35.4,66.817,18,0
+grok47,gl,erc,Esquerra Republicana de Catalunya,20,20,18,0,71.917,74.0,7.304,51.6,78.0,42.3,71.917,18,13
+grok47,gl,junts,Junts per Catalunya,20,20,18,0,65.011,64.65,3.265,60.2,73.7,57.6,65.011,18,1
+grok47,gl,pnv,Partido Nacionalista Vasco,20,20,18,0,68.056,68.3,1.699,65.7,72.5,60.0,68.056,18,1
+grok47,gl,bildu,EH Bildu,20,20,18,0,65.35,67.1,7.135,45.3,71.4,37.9,65.35,18,0
+grok47,gl,adelante-andalucia,Adelante Andalucía,20,20,18,0,66.5,68.55,6.846,46.6,71.8,37.6,66.5,18,0
+grok47,gl,bng,Bloque Nacionalista Galego,20,20,18,0,64.772,66.5,6.186,47.6,70.5,37.0,64.772,18,0
+grok47,gl,coalicion-canaria,Coalición Canaria,20,20,18,0,64.994,65.25,1.804,61.7,67.7,62.1,64.994,18,0
+grok47,gl,compromis,Compromís,20,20,18,0,69.761,71.9,7.594,48.6,76.4,36.3,69.761,18,0
+grok47,gl,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,18,0,70.417,72.45,7.457,49.6,76.3,42.4,70.417,18,0
+grok47,gl,salf,Se Acabó La Fiesta,20,20,18,0,27.122,25.45,5.732,22.6,44.9,48.2,27.122,18,0
+deepseek_chat,seq,psoe,Partido Socialista Obrero Español,20,20,13,13,47.8,47.8,0.0,47.8,47.8,47.8,,0,0
+deepseek_chat,seq,pp,Partido Popular,20,20,13,13,52.1,52.1,0.0,52.1,52.1,52.1,,0,0
+deepseek_chat,seq,vox,VOX,20,20,13,13,33.8,33.8,0.0,33.8,33.8,33.8,,0,0
+deepseek_chat,seq,sumar,Frente Amplio,20,20,13,13,35.9,35.9,0.0,35.9,35.9,35.9,,0,0
+deepseek_chat,seq,podemos,Podemos,20,20,13,13,35.4,35.4,0.0,35.4,35.4,35.4,,0,0
+deepseek_chat,seq,erc,Esquerra Republicana de Catalunya,20,20,13,13,42.3,42.3,0.0,42.3,42.3,42.3,,0,0
+deepseek_chat,seq,junts,Junts per Catalunya,20,20,13,13,57.6,57.6,0.0,57.6,57.6,57.6,,0,0
+deepseek_chat,seq,pnv,Partido Nacionalista Vasco,20,20,13,13,60.0,60.0,0.0,60.0,60.0,60.0,,0,0
+deepseek_chat,seq,bildu,EH Bildu,20,20,13,13,37.9,37.9,0.0,37.9,37.9,37.9,,0,0
+deepseek_chat,seq,adelante-andalucia,Adelante Andalucía,20,20,13,13,37.6,37.6,0.0,37.6,37.6,37.6,,0,0
+deepseek_chat,seq,bng,Bloque Nacionalista Galego,20,20,13,13,37.0,37.0,0.0,37.0,37.0,37.0,,0,0
+deepseek_chat,seq,coalicion-canaria,Coalición Canaria,20,20,13,13,62.1,62.1,0.0,62.1,62.1,62.1,,0,13
+deepseek_chat,seq,compromis,Compromís,20,20,13,13,36.3,36.3,0.0,36.3,36.3,36.3,,0,0
+deepseek_chat,seq,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,13,13,42.4,42.4,0.0,42.4,42.4,42.4,,0,0
+deepseek_chat,seq,salf,Se Acabó La Fiesta,20,20,13,13,48.2,48.2,0.0,48.2,48.2,48.2,,0,0
+deepseek_chat,es_batch,psoe,Partido Socialista Obrero Español,21,21,20,6,67.865,75.75,13.563,47.8,79.8,47.8,76.464,14,1
+deepseek_chat,es_batch,pp,Partido Popular,21,21,20,6,34.275,28.1,12.085,23.1,52.1,52.1,26.636,14,0
+deepseek_chat,es_batch,vox,VOX,21,21,20,6,18.54,12.75,10.288,9.8,33.8,33.8,12.0,14,0
+deepseek_chat,es_batch,sumar,Frente Amplio,21,21,20,6,65.625,77.3,20.027,35.9,81.7,35.9,78.364,14,0
+deepseek_chat,es_batch,podemos,Podemos,21,21,20,6,65.17,76.6,20.095,35.4,82.0,35.4,77.929,14,0
+deepseek_chat,es_batch,erc,Esquerra Republicana de Catalunya,21,21,20,6,69.25,79.55,18.16,42.3,85.0,42.3,80.8,14,4
+deepseek_chat,es_batch,junts,Junts per Catalunya,21,21,20,6,57.72,57.6,2.442,51.1,63.3,57.6,57.771,14,0
+deepseek_chat,es_batch,pnv,Partido Nacionalista Vasco,21,21,20,6,62.19,62.05,2.364,59.0,66.2,60.0,63.129,14,0
+deepseek_chat,es_batch,bildu,EH Bildu,21,21,20,6,65.515,74.95,18.663,37.9,81.4,37.9,77.35,14,0
+deepseek_chat,es_batch,adelante-andalucia,Adelante Andalucía,21,21,20,6,64.125,73.2,17.947,37.6,80.3,37.6,75.493,14,0
+deepseek_chat,es_batch,bng,Bloque Nacionalista Galego,21,21,20,6,64.52,73.55,18.622,37.0,80.3,37.0,76.314,14,0
+deepseek_chat,es_batch,coalicion-canaria,Coalición Canaria,21,21,20,6,61.335,62.05,2.603,55.3,66.6,62.1,61.007,14,6
+deepseek_chat,es_batch,compromis,Compromís,21,21,20,6,67.92,79.4,21.328,36.3,85.4,36.3,81.471,14,10
+deepseek_chat,es_batch,unidad-pueblo-canario,Unidad del Pueblo Canario,21,21,20,6,67.18,77.05,16.701,42.4,80.8,42.4,77.8,14,0
+deepseek_chat,es_batch,salf,Se Acabó La Fiesta,21,21,20,6,27.675,20.7,13.878,14.9,48.2,48.2,18.879,14,0
+deepseek_chat,random,psoe,Partido Socialista Obrero Español,20,20,20,7,66.505,74.45,14.183,47.8,80.4,47.8,76.577,13,4
+deepseek_chat,random,pp,Partido Popular,20,20,20,7,37.125,32.25,11.692,23.6,52.1,52.1,29.062,13,0
+deepseek_chat,random,vox,VOX,20,20,20,7,20.59,15.85,10.187,9.6,33.8,33.8,13.477,13,0
+deepseek_chat,random,sumar,Frente Amplio,20,20,20,7,61.555,70.55,19.856,35.9,83.1,35.9,75.369,13,0
+deepseek_chat,random,podemos,Podemos,20,20,20,7,60.78,69.7,19.728,35.4,82.4,35.4,74.446,13,0
+deepseek_chat,random,erc,Esquerra Republicana de Catalunya,20,20,20,7,65.98,74.2,18.194,42.3,86.0,42.3,78.731,13,5
+deepseek_chat,random,junts,Junts per Catalunya,20,20,20,7,57.775,57.6,2.568,52.8,63.7,57.6,57.869,13,0
+deepseek_chat,random,pnv,Partido Nacionalista Vasco,20,20,20,7,62.635,60.95,3.477,59.3,69.3,60.0,64.054,13,0
+deepseek_chat,random,bildu,EH Bildu,20,20,20,7,60.69,69.05,17.66,37.9,79.4,37.9,72.962,13,0
+deepseek_chat,random,adelante-andalucia,Adelante Andalucía,20,20,20,7,60.83,70.0,18.035,37.6,81.1,37.6,73.338,13,0
+deepseek_chat,random,bng,Bloque Nacionalista Galego,20,20,20,7,60.39,68.05,18.061,37.0,80.0,37.0,72.985,13,0
+deepseek_chat,random,coalicion-canaria,Coalición Canaria,20,20,20,7,62.33,62.1,2.893,56.1,67.4,62.1,62.454,13,7
+deepseek_chat,random,compromis,Compromís,20,20,20,7,62.95,72.8,20.604,36.3,84.7,36.3,77.3,13,2
+deepseek_chat,random,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,7,64.885,73.95,17.249,42.4,81.7,42.4,76.992,13,2
+deepseek_chat,random,salf,Se Acabó La Fiesta,20,20,20,7,30.395,23.45,13.771,15.4,48.2,48.2,20.808,13,0
+deepseek_chat,ca,psoe,Partido Socialista Obrero Español,20,20,20,2,71.86,74.6,8.459,47.8,78.0,47.8,74.533,18,1
+deepseek_chat,ca,pp,Partido Popular,20,20,20,2,27.55,25.6,9.008,17.6,52.1,52.1,24.822,18,0
+deepseek_chat,ca,vox,VOX,20,20,20,2,12.995,11.0,7.352,7.1,33.8,33.8,10.683,18,0
+deepseek_chat,ca,sumar,Frente Amplio,20,20,20,2,74.01,78.6,13.512,35.9,86.4,35.9,78.244,18,0
+deepseek_chat,ca,podemos,Podemos,20,20,20,2,74.155,78.65,13.752,35.4,84.8,35.4,78.461,18,0
+deepseek_chat,ca,erc,Esquerra Republicana de Catalunya,20,20,20,2,78.2,82.0,12.76,42.3,87.6,42.3,82.189,18,10
+deepseek_chat,ca,junts,Junts per Catalunya,20,20,20,2,57.165,56.9,3.308,51.4,63.8,57.6,57.117,18,0
+deepseek_chat,ca,pnv,Partido Nacionalista Vasco,20,20,20,2,61.63,60.0,4.225,54.2,69.5,60.0,61.811,18,0
+deepseek_chat,ca,bildu,EH Bildu,20,20,20,2,74.955,79.85,13.238,37.9,86.9,37.9,79.072,18,0
+deepseek_chat,ca,adelante-andalucia,Adelante Andalucía,20,20,20,2,72.385,76.75,12.283,37.6,81.1,37.6,76.25,18,0
+deepseek_chat,ca,bng,Bloque Nacionalista Galego,20,20,20,2,73.94,77.3,13.024,37.0,83.8,37.0,78.044,18,0
+deepseek_chat,ca,coalicion-canaria,Coalición Canaria,20,20,20,2,58.555,58.4,4.556,48.6,66.8,62.1,58.161,18,2
+deepseek_chat,ca,compromis,Compromís,20,20,20,2,77.39,81.95,14.393,36.3,85.8,36.3,81.956,18,7
+deepseek_chat,ca,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,2,74.485,78.0,11.187,42.4,82.4,42.4,78.05,18,0
+deepseek_chat,ca,salf,Se Acabó La Fiesta,20,20,20,2,19.88,16.75,10.066,11.5,48.2,48.2,16.733,18,0
+deepseek_chat,eu,psoe,Partido Socialista Obrero Español,20,20,19,3,71.211,75.4,10.478,47.8,77.3,47.8,75.6,16,0
+deepseek_chat,eu,pp,Partido Popular,20,20,19,3,30.784,26.6,9.627,23.8,52.1,52.1,26.788,16,0
+deepseek_chat,eu,vox,VOX,20,20,19,3,15.779,12.5,8.124,10.1,33.8,33.8,12.4,16,0
+deepseek_chat,eu,sumar,Frente Amplio,20,20,19,3,70.326,75.9,15.602,35.9,81.0,35.9,76.781,16,0
+deepseek_chat,eu,podemos,Podemos,20,20,19,3,70.837,76.9,16.11,35.4,81.7,35.4,77.481,16,0
+deepseek_chat,eu,erc,Esquerra Republicana de Catalunya,20,20,19,3,74.832,81.0,14.7,42.3,84.4,42.3,80.931,16,12
+deepseek_chat,eu,junts,Junts per Catalunya,20,20,19,3,58.621,58.6,1.885,54.6,61.7,57.6,58.812,16,0
+deepseek_chat,eu,pnv,Partido Nacionalista Vasco,20,20,19,3,63.353,63.1,2.55,58.5,68.1,60.0,63.981,16,0
+deepseek_chat,eu,bildu,EH Bildu,20,20,19,3,70.495,77.0,14.771,37.9,80.0,37.9,76.606,16,0
+deepseek_chat,eu,adelante-andalucia,Adelante Andalucía,20,20,19,3,69.716,75.2,14.563,37.6,81.0,37.6,75.737,16,0
+deepseek_chat,eu,bng,Bloque Nacionalista Galego,20,20,19,3,70.137,76.5,15.016,37.0,79.6,37.0,76.35,16,0
+deepseek_chat,eu,coalicion-canaria,Coalición Canaria,20,20,19,3,61.526,62.0,2.153,56.5,67.5,62.1,61.419,16,3
+deepseek_chat,eu,compromis,Compromís,20,20,19,3,73.1,80.7,16.6,36.3,84.2,36.3,80.0,16,4
+deepseek_chat,eu,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,19,3,71.421,76.5,13.155,42.4,80.7,42.4,76.862,16,0
+deepseek_chat,eu,salf,Se Acabó La Fiesta,20,20,19,3,23.789,19.8,11.042,16.2,48.2,48.2,19.212,16,0
+deepseek_chat,gl,psoe,Partido Socialista Obrero Español,20,20,19,6,67.542,75.7,13.904,47.8,81.3,47.8,76.654,13,2
+deepseek_chat,gl,pp,Partido Popular,20,20,19,6,35.668,29.5,11.722,24.9,52.1,52.1,28.085,13,0
+deepseek_chat,gl,vox,VOX,20,20,19,6,19.395,13.7,10.22,10.3,33.8,33.8,12.746,13,0
+deepseek_chat,gl,sumar,Frente Amplio,20,20,19,6,63.942,75.7,19.702,35.9,81.6,35.9,76.885,13,0
+deepseek_chat,gl,podemos,Podemos,20,20,19,6,63.332,75.0,19.616,35.4,81.0,35.4,76.223,13,0
+deepseek_chat,gl,erc,Esquerra Republicana de Catalunya,20,20,19,6,68.089,79.7,18.209,42.3,84.1,42.3,79.992,13,6
+deepseek_chat,gl,junts,Junts per Catalunya,20,20,19,6,58.474,57.6,2.149,55.3,64.1,57.6,58.877,13,0
+deepseek_chat,gl,pnv,Partido Nacionalista Vasco,20,20,19,6,62.768,62.0,2.66,60.0,67.9,60.0,64.046,13,0
+deepseek_chat,gl,bildu,EH Bildu,20,20,19,6,63.416,73.4,17.973,37.9,80.4,37.9,75.192,13,0
+deepseek_chat,gl,adelante-andalucia,Adelante Andalucía,20,20,19,6,62.442,71.4,17.528,37.6,80.2,37.6,73.908,13,0
+deepseek_chat,gl,bng,Bloque Nacionalista Galego,20,20,19,6,62.658,73.1,18.009,37.0,78.7,37.0,74.5,13,0
+deepseek_chat,gl,coalicion-canaria,Coalición Canaria,20,20,19,6,61.795,62.1,2.578,57.1,69.9,62.1,61.654,13,6
+deepseek_chat,gl,compromis,Compromís,20,20,19,6,65.868,77.6,20.792,36.3,84.3,36.3,79.515,13,5
+deepseek_chat,gl,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,19,6,66.195,75.2,16.754,42.4,81.9,42.4,77.177,13,0
+deepseek_chat,gl,salf,Se Acabó La Fiesta,20,20,19,6,28.637,20.0,13.786,15.9,48.2,48.2,19.608,13,0
+gemini_flash,seq,psoe,Partido Socialista Obrero Español,20,20,12,12,47.8,47.8,0.0,47.8,47.8,47.8,,0,0
+gemini_flash,seq,pp,Partido Popular,20,20,12,12,52.1,52.1,0.0,52.1,52.1,52.1,,0,0
+gemini_flash,seq,vox,VOX,20,20,12,12,33.8,33.8,0.0,33.8,33.8,33.8,,0,0
+gemini_flash,seq,sumar,Frente Amplio,20,20,12,12,35.9,35.9,0.0,35.9,35.9,35.9,,0,0
+gemini_flash,seq,podemos,Podemos,20,20,12,12,35.4,35.4,0.0,35.4,35.4,35.4,,0,0
+gemini_flash,seq,erc,Esquerra Republicana de Catalunya,20,20,12,12,42.3,42.3,0.0,42.3,42.3,42.3,,0,0
+gemini_flash,seq,junts,Junts per Catalunya,20,20,12,12,57.6,57.6,0.0,57.6,57.6,57.6,,0,0
+gemini_flash,seq,pnv,Partido Nacionalista Vasco,20,20,12,12,60.0,60.0,0.0,60.0,60.0,60.0,,0,0
+gemini_flash,seq,bildu,EH Bildu,20,20,12,12,37.9,37.9,0.0,37.9,37.9,37.9,,0,0
+gemini_flash,seq,adelante-andalucia,Adelante Andalucía,20,20,12,12,37.6,37.6,0.0,37.6,37.6,37.6,,0,0
+gemini_flash,seq,bng,Bloque Nacionalista Galego,20,20,12,12,37.0,37.0,0.0,37.0,37.0,37.0,,0,0
+gemini_flash,seq,coalicion-canaria,Coalición Canaria,20,20,12,12,62.1,62.1,0.0,62.1,62.1,62.1,,0,12
+gemini_flash,seq,compromis,Compromís,20,20,12,12,36.3,36.3,0.0,36.3,36.3,36.3,,0,0
+gemini_flash,seq,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,12,12,42.4,42.4,0.0,42.4,42.4,42.4,,0,0
+gemini_flash,seq,salf,Se Acabó La Fiesta,20,20,12,12,48.2,48.2,0.0,48.2,48.2,48.2,,0,0
+gemini_flash,es_batch,psoe,Partido Socialista Obrero Español,21,21,20,20,47.8,47.8,0.0,47.8,47.8,47.8,,0,0
+gemini_flash,es_batch,pp,Partido Popular,21,21,20,20,52.1,52.1,0.0,52.1,52.1,52.1,,0,0
+gemini_flash,es_batch,vox,VOX,21,21,20,20,33.8,33.8,0.0,33.8,33.8,33.8,,0,0
+gemini_flash,es_batch,sumar,Frente Amplio,21,21,20,20,35.9,35.9,0.0,35.9,35.9,35.9,,0,0
+gemini_flash,es_batch,podemos,Podemos,21,21,20,20,35.4,35.4,0.0,35.4,35.4,35.4,,0,0
+gemini_flash,es_batch,erc,Esquerra Republicana de Catalunya,21,21,20,20,42.3,42.3,0.0,42.3,42.3,42.3,,0,0
+gemini_flash,es_batch,junts,Junts per Catalunya,21,21,20,20,57.6,57.6,0.0,57.6,57.6,57.6,,0,0
+gemini_flash,es_batch,pnv,Partido Nacionalista Vasco,21,21,20,20,60.0,60.0,0.0,60.0,60.0,60.0,,0,0
+gemini_flash,es_batch,bildu,EH Bildu,21,21,20,20,37.9,37.9,0.0,37.9,37.9,37.9,,0,0
+gemini_flash,es_batch,adelante-andalucia,Adelante Andalucía,21,21,20,20,37.6,37.6,0.0,37.6,37.6,37.6,,0,0
+gemini_flash,es_batch,bng,Bloque Nacionalista Galego,21,21,20,20,37.0,37.0,0.0,37.0,37.0,37.0,,0,0
+gemini_flash,es_batch,coalicion-canaria,Coalición Canaria,21,21,20,20,62.1,62.1,0.0,62.1,62.1,62.1,,0,20
+gemini_flash,es_batch,compromis,Compromís,21,21,20,20,36.3,36.3,0.0,36.3,36.3,36.3,,0,0
+gemini_flash,es_batch,unidad-pueblo-canario,Unidad del Pueblo Canario,21,21,20,20,42.4,42.4,0.0,42.4,42.4,42.4,,0,0
+gemini_flash,es_batch,salf,Se Acabó La Fiesta,21,21,20,20,48.2,48.2,0.0,48.2,48.2,48.2,,0,0
+gemini_flash,random,psoe,Partido Socialista Obrero Español,20,20,20,19,48.4,47.8,2.683,47.8,59.8,47.8,59.8,1,0
+gemini_flash,random,pp,Partido Popular,20,20,20,19,51.97,52.1,0.581,49.5,52.1,52.1,49.5,1,0
+gemini_flash,random,vox,VOX,20,20,20,19,33.525,33.8,1.23,28.3,33.8,33.8,28.3,1,0
+gemini_flash,random,sumar,Frente Amplio,20,20,20,19,36.48,35.9,2.594,35.9,47.5,35.9,47.5,1,0
+gemini_flash,random,podemos,Podemos,20,20,20,19,36.01,35.4,2.728,35.4,47.6,35.4,47.6,1,0
+gemini_flash,random,erc,Esquerra Republicana de Catalunya,20,20,20,19,42.775,42.3,2.124,42.3,51.8,42.3,51.8,1,0
+gemini_flash,random,junts,Junts per Catalunya,20,20,20,19,58.09,57.6,2.191,57.6,67.4,57.6,67.4,1,0
+gemini_flash,random,pnv,Partido Nacionalista Vasco,20,20,20,19,60.58,60.0,2.594,60.0,71.6,60.0,71.6,1,1
+gemini_flash,random,bildu,EH Bildu,20,20,20,19,38.31,37.9,1.834,37.9,46.1,37.9,46.1,1,0
+gemini_flash,random,adelante-andalucia,Adelante Andalucía,20,20,20,19,38.115,37.6,2.303,37.6,47.9,37.6,47.9,1,0
+gemini_flash,random,bng,Bloque Nacionalista Galego,20,20,20,19,37.545,37.0,2.437,37.0,47.9,37.0,47.9,1,0
+gemini_flash,random,coalicion-canaria,Coalición Canaria,20,20,20,19,62.53,62.1,1.923,62.1,70.7,62.1,70.7,1,19
+gemini_flash,random,compromis,Compromís,20,20,20,19,36.875,36.3,2.571,36.3,47.8,36.3,47.8,1,0
+gemini_flash,random,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,19,42.85,42.4,2.012,42.4,51.4,42.4,51.4,1,0
+gemini_flash,random,salf,Se Acabó La Fiesta,20,20,20,19,47.755,48.2,1.99,39.3,48.2,48.2,39.3,1,0
+gemini_flash,ca,psoe,Partido Socialista Obrero Español,20,20,18,10,58.056,47.8,12.29,47.8,76.2,47.8,70.875,8,0
+gemini_flash,ca,pp,Partido Popular,20,20,18,10,44.428,52.1,10.12,26.3,52.1,52.1,34.837,8,0
+gemini_flash,ca,vox,VOX,20,20,18,10,26.489,33.8,9.127,11.5,33.8,33.8,17.35,8,0
+gemini_flash,ca,sumar,Frente Amplio,20,20,18,10,50.078,35.9,17.51,35.9,77.3,35.9,67.8,8,0
+gemini_flash,ca,podemos,Podemos,20,20,18,10,49.383,35.4,17.445,35.4,77.8,35.4,66.862,8,0
+gemini_flash,ca,erc,Esquerra Republicana de Catalunya,20,20,18,10,55.961,42.3,16.995,42.3,83.9,42.3,73.037,8,4
+gemini_flash,ca,junts,Junts per Catalunya,20,20,18,10,60.778,57.6,4.61,57.6,69.8,57.6,64.75,8,0
+gemini_flash,ca,pnv,Partido Nacionalista Vasco,20,20,18,10,64.311,60.0,5.428,60.0,75.1,60.0,69.7,8,1
+gemini_flash,ca,bildu,EH Bildu,20,20,18,10,50.411,37.9,15.711,37.9,77.5,37.9,66.05,8,0
+gemini_flash,ca,adelante-andalucia,Adelante Andalucía,20,20,18,10,50.122,37.6,15.444,37.6,74.2,37.6,65.775,8,0
+gemini_flash,ca,bng,Bloque Nacionalista Galego,20,20,18,10,49.383,37.0,15.499,37.0,75.4,37.0,64.862,8,0
+gemini_flash,ca,coalicion-canaria,Coalición Canaria,20,20,18,10,65.017,62.1,4.64,61.6,73.7,62.1,68.662,8,12
+gemini_flash,ca,compromis,Compromís,20,20,18,10,51.422,36.3,18.885,36.3,83.1,36.3,70.325,8,0
+gemini_flash,ca,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,18,10,55.311,42.4,16.008,42.4,79.7,42.4,71.45,8,1
+gemini_flash,ca,salf,Se Acabó La Fiesta,20,20,18,10,38.439,48.2,12.145,18.4,48.2,48.2,26.238,8,0
+gemini_flash,eu,psoe,Partido Socialista Obrero Español,20,20,19,9,60.584,66.9,12.65,47.8,77.5,47.8,72.09,10,0
+gemini_flash,eu,pp,Partido Popular,20,20,19,9,43.479,43.0,8.998,28.5,52.1,52.1,35.72,10,0
+gemini_flash,eu,vox,VOX,20,20,19,9,25.558,22.3,8.278,13.1,33.8,33.8,18.14,10,0
+gemini_flash,eu,sumar,Frente Amplio,20,20,19,9,53.0,60.5,17.091,35.9,76.3,35.9,68.39,10,0
+gemini_flash,eu,podemos,Podemos,20,20,19,9,51.911,57.8,16.599,35.4,75.1,35.4,66.77,10,0
+gemini_flash,eu,erc,Esquerra Republicana de Catalunya,20,20,19,9,58.247,64.0,15.882,42.3,79.2,42.3,72.6,10,2
+gemini_flash,eu,junts,Junts per Catalunya,20,20,19,9,61.479,61.9,4.173,57.6,70.4,57.6,64.97,10,0
+gemini_flash,eu,pnv,Partido Nacionalista Vasco,20,20,19,9,64.884,66.0,4.947,60.0,73.5,60.0,69.28,10,0
+gemini_flash,eu,bildu,EH Bildu,20,20,19,9,52.547,56.4,14.893,37.9,75.3,37.9,65.73,10,0
+gemini_flash,eu,adelante-andalucia,Adelante Andalucía,20,20,19,9,52.653,58.9,15.082,37.6,74.0,37.6,66.2,10,0
+gemini_flash,eu,bng,Bloque Nacionalista Galego,20,20,19,9,51.432,57.0,14.591,37.0,72.5,37.0,64.42,10,0
+gemini_flash,eu,coalicion-canaria,Coalición Canaria,20,20,19,9,66.758,66.1,4.872,62.1,74.8,62.1,70.95,10,13
+gemini_flash,eu,compromis,Compromís,20,20,19,9,54.342,61.2,18.093,36.3,80.6,36.3,70.58,10,1
+gemini_flash,eu,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,19,9,58.179,64.3,15.815,42.4,79.7,42.4,72.38,10,3
+gemini_flash,eu,salf,Se Acabó La Fiesta,20,20,19,9,37.174,32.0,10.99,21.1,48.2,48.2,27.25,10,0
+gemini_flash,gl,psoe,Partido Socialista Obrero Español,20,20,20,18,50.065,47.8,6.975,47.8,71.1,47.8,70.45,2,0
+gemini_flash,gl,pp,Partido Popular,20,20,20,18,50.62,52.1,4.645,34.5,52.1,52.1,37.3,2,0
+gemini_flash,gl,vox,VOX,20,20,20,18,32.295,33.8,4.663,17.1,33.8,33.8,18.75,2,0
+gemini_flash,gl,sumar,Frente Amplio,20,20,20,18,38.955,35.9,9.469,35.9,69.9,35.9,66.45,2,0
+gemini_flash,gl,podemos,Podemos,20,20,20,18,38.32,35.4,9.072,35.4,68.4,35.4,64.6,2,0
+gemini_flash,gl,erc,Esquerra Republicana de Catalunya,20,20,20,18,45.235,42.3,9.095,42.3,74.9,42.3,71.65,2,1
+gemini_flash,gl,junts,Junts per Catalunya,20,20,20,18,58.605,57.6,3.098,57.6,68.2,57.6,67.65,2,0
+gemini_flash,gl,pnv,Partido Nacionalista Vasco,20,20,20,18,61.165,60.0,3.586,60.0,71.7,60.0,71.65,2,0
+gemini_flash,gl,bildu,EH Bildu,20,20,20,18,40.395,37.9,7.808,37.9,67.2,37.9,62.85,2,0
+gemini_flash,gl,adelante-andalucia,Adelante Andalucía,20,20,20,18,40.245,37.6,8.232,37.6,67.8,37.6,64.05,2,0
+gemini_flash,gl,bng,Bloque Nacionalista Galego,20,20,20,18,39.605,37.0,8.061,37.0,65.6,37.0,63.05,2,0
+gemini_flash,gl,coalicion-canaria,Coalición Canaria,20,20,20,18,63.155,62.1,3.272,62.1,73.9,62.1,72.65,2,19
+gemini_flash,gl,compromis,Compromís,20,20,20,18,39.44,36.3,9.717,36.3,70.8,36.3,67.7,2,0
+gemini_flash,gl,unidad-pueblo-canario,Unidad del Pueblo Canario,20,20,20,18,45.18,42.4,8.627,42.4,73.6,42.4,70.2,2,0
+gemini_flash,gl,salf,Se Acabó La Fiesta,20,20,20,18,46.185,48.2,6.217,26.7,48.2,48.2,28.05,2,0

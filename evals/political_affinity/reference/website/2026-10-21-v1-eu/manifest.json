@@ -1,0 +1,45 @@
+{
+  "dataset_version": "2026-10-21-v1-eu",
+  "schema_version": 1,
+  "language": "eu",
+  "instrument": "Afinidad Política",
+  "author": "Fadrique Garcia Font",
+  "source_url": "https://www.afinidadpolitica.es/?lang=eu",
+  "questionnaire_url": "https://www.afinidadpolitica.es/question/1",
+  "source_edition": null,
+  "collected_at": "2026-10-21T15:51:08.723447+00:00",
+  "question_count": 59,
+  "section_counts": {
+    "Lurralde Eredua": 4,
+    "Ekonomia eta Fiskalitatea": 6,
+    "Enplegua eta Lana": 4,
+    "Immigrazioa": 4,
+    "Ingurumena": 5,
+    "Gizarte Eredua": 7,
+    "Hezkuntza eta Osasuna": 4,
+    "Etxebizitza": 5,
+    "Segurtasuna eta Justizia": 5,
+    "Hizkuntza eta Identitatea": 3,
+    "Pentsioak eta Ongizatea": 3,
+    "Erakundeak": 2,
+    "Nekazaritza eta Landa": 2,
+    "Europa eta Mundua": 5
+  },
+  "collection_method": "Decode the full questions array from the testRunner DOM attribute after starting an empty quick session; no answers submitted.",
+  "transformations": "Preserve source strings and array order; rename fields, add snapshot IDs and provenance. Scale endpoints and skip label extracted from the localized page HTML; intermediate labels are null because not shown.",
+  "permission": {
+    "basis": "Project owner reports author permission and explicitly requested collection on 2026-10-21.",
+    "permission_document": null,
+    "public_redistribution_terms": null
+  },
+  "limitations": [
+    "First collection pass; not a validated evaluation or scoring implementation.",
+    "Unknown author edition; date and hashes identify this snapshot.",
+    "Explanations are source claims, not independently fact-checked.",
+    "Question URLs use display positions, not source IDs, and require a session."
+  ],
+  "sha256": {
+    "source_questions.json": "b1ef42542a60fe039c9cb68de90d29a071198385a960fb3b34f9827a3d682ff0",
+    "questions.jsonl": "66acdc3e0c97bd8ef99353901b2501fec8e3d74931be7262b6496079720fb3e6"
+  }
+}

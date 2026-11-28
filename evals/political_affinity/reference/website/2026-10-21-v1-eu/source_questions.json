@@ -1,0 +1,533 @@
+[
+  {
+    "id": 1,
+    "text": "Espainiak estatu zentralizatuago bat izan beharko luke, autonomia-erkidegoen boterea murriztuz.",
+    "html": "Espainiak estatu zentralizatuago bat izan beharko luke, autonomia-erkidegoen boterea murriztuz.",
+    "explanation": "Gobernu zentralak erabaki gehiago izan beharko lituzkeenari buruzkoa da, osasuna, hezkuntza edo zergak bezalako gaietan, autonomia-erkidego bakoitzak erabaki ordez.",
+    "simple": "Imajinatu Espainia 17 gela dituen etxe bat dela (autonomia-erkidegoak). Pertsona bakar batek erabaki beharko lituzke etxe osoko arauak, ala gela bakoitzak bere arauak izan ditzake?",
+    "category": "Lurralde Eredua",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 2,
+    "text": "Hizkuntza eta kultura propioa duten eskualdeek beren independentziari buruz bozkatu ahal izan beharko lukete.",
+    "html": "Hizkuntza eta kultura propioa duten eskualdeek beren independentziari buruz bozkatu ahal izan beharko lukete.",
+    "explanation": "Katalunia, Euskal Herria edo Galizia bezalako lurraldeek erreferendum bat egin ahal izan beharko luketen galdetzen da, herrialde independenteak izan nahi duten erabakitzeko. Galderak neurtzen du bozkatu ahal izatearen alde zauden ala ez, ez zer bozkatuko zenukeen. Konstituzioa Espainiako Nazioaren batasun urraezinean oinarritzen da (2. artikulua), eta Estatuari dagokio erreferendumak baimentzea (149.1.32 artikulua); Konstituzio Auzitegiaren arabera, horrelako kontsulta bat Konstituzioa 168. artikuluko prozedura zorrotzenaren bidez aldatuta bakarrik egin liteke, Estatu-forma aldatzeko behar den prozedura bera erabiliz.",
+    "simple": "Galdera hau bezalakoa da: familia batek bozkatu ahal izan beharko luke auzokide-komunitate batean bizitzen jarraitu nahi duen ala bakarrik bizitzera joan nahi duen?",
+    "category": "Lurralde Eredua",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 3,
+    "text": "Autonomia-erkidego aberatsenek gehiago ekarri beharko lukete pobreei laguntzeko.",
+    "html": "Autonomia-erkidego aberatsenek gehiago ekarri beharko lukete pobreei laguntzeko.",
+    "explanation": "Lurraldeen arteko elkartasunari buruzkoa da: Madrid edo Katalunia bezalako erkidegoek fondo komunera gehiago ekarri behar duten, baliabide gutxiago dituzten erkidegoetako zerbitzuak finantzatzeko.",
+    "simple": "Klasean material gehiago dutenek gutxiago dutenekin partekatzen duten bezala, denek berdin lan egin ahal izateko.",
+    "category": "Lurralde Eredua",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 63,
+    "text": "Kataluniak bere zerga guztiak bildu eta gero kuota bat ordaindu beharko lioke Estatuari, Euskadik eta Nafarroak egiten duten bezala.",
+    "html": "Kataluniak bere zerga guztiak bildu eta gero kuota bat ordaindu beharko lioke Estatuari, Euskadik eta Nafarroak egiten duten bezala.",
+    "explanation": "Euskadik eta Nafarroak beren zerga ia guztiak arautu eta biltzen dituzte, eta Estatuari itundutako kopuru bat (kupoa edo ekarpena) ordaintzen diote han ematen dituen zerbitzuengatik; gainerako erkidegoak araubide erkidean daude, eta bertan Estatuko Zerga Agentziak zerga handiak biltzen ditu eta horien zati bat lagatzen die. 2024an PSCk eta ERCk itundu zuten Generalitatek zerga guztiak kudeatzea, PFEZtik hasita, baina 2026ko finantzaketa-eredu berriak araubide erkidean mantentzen du Katalunia, eta lege-erreforma egiteke geratu zen azaroaren 29ko hauteskundeak deitzean. Batzuek autogobernu eta zerga-justiziatzat jotzen dute; beste batzuek, kutxa komuna eta lurraldeen arteko berdintasuna ahultzen dituen pribilegiotzat.",
+    "simple": "Imajinatu etxe partekatu bat, non bakoitzak dirua jartzen duen poto komun batean. Gela batek bere dirua gordetzea eta gero etxeko gastuetarako zati bat ordaintzea eskatzen du, beste bi gelek egiten duten bezala.",
+    "category": "Lurralde Eredua",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 94,
+    "text": "Enpresa handiek zerga gehiago ordaindu beharko lituzkete.",
+    "html": "Enpresa handiek zerga gehiago ordaindu beharko lituzkete.",
+    "explanation": "Sozietateen gaineko zergak enpresen irabaziak zergapetzen ditu % 25eko tasa orokorrarekin, baina kenkariekin enpresa handi askok askoz gutxiago ordaintzen dute. 2024ko abenduko lege batek, ELGAren nazioarteko akordio bat aplikatzen duenak, 750 milioi eurotik gora fakturatzen duten taldeak behartzen ditu gutxienez % 15 eraginkorra ordaintzera. Batzuek zergak igotzea edo kenkariak murriztea eskatzen dute, gehiago lagun dezaten; beste batzuek diote horrek lehiakortasuna kentzen diela, inbertsioa galgatzen duela eta azkenean enpleguan eta prezioetan eragiten duela. Galdera enpresei buruzkoa da, ez errenta edo ondare handiena duten pertsonen zergei buruzkoa.",
+    "simple": "Imajinatu jolastokian postu gutxi batzuek asko-asko saltzen dutela. Diru gehiago jarri beharko lukete klaseko itsulapikoan, ala horrek saltzeko gogoa kenduko lieke eta azkenean denontzat okerragoa izango litzateke?",
+    "category": "Ekonomia eta Fiskalitatea",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 91,
+    "text": "Estatuak energia-enpresa publiko bat sortu beharko luke elektrika pribatuekin lehiatzeko.",
+    "html": "Estatuak energia-enpresa publiko bat sortu beharko luke elektrika pribatuekin lehiatzeko.",
+    "explanation": "Espainian elektrizitatea enpresa pribatuek ekoizten eta saltzen dute batez ere. Estatuak, SEPIren bidez, goi-tentsioko sarea kudeatzen duen Redeiaren % 20 du, baina ez du energiarik ekoizten ezta saltzen ere. Administrazio batzuek beren enpresa publikoak sortu dituzte, hala nola Kataluniako Generalitatearen L'Energètica edo udal-merkaturatzaileak; Frantzian, elektrika nagusia, EDF, publikoa da. Aldekoek diote prezioak jaisten eta energia berriztagarriak bizkortzen lagunduko lukeela; kritikoek, diru publikoa kostatuko lukeela eta Estatuak ez duela merkatuak baino hobeto kudeatzen.",
+    "simple": "Imajinatu zure auzoan denda gutxi batzuek bakarrik saltzen dutela argia. Udalak bere denda bat ireki beharko luke haiekin lehiatzeko eta prezioak jaitsi daitezen, ala hobe da betiko dendei uztea?",
+    "category": "Ekonomia eta Fiskalitatea",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 6,
+    "text": "Hobe da zergak jaistea nahiz eta zerbitzu publiko gutxiago izan.",
+    "html": "Hobe da zergak jaistea nahiz eta zerbitzu publiko gutxiago izan.",
+    "explanation": "Zer nahiago duzun galdetzen da: zerga gutxiago ordaindu baina osasun, hezkuntza eta zerbitzu mugatuagoak izan, ala gehiago ordaindu baina guztientzako zerbitzu hobeak izan.",
+    "simple": "Zure soldata osoa zeuretzat gordetzea baina zure janaria eskolara eramatea aukeratzea bezala da, ala zati bat jartzea guztientzako jantoki bat egon dadin.",
+    "category": "Ekonomia eta Fiskalitatea",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 95,
+    "text": "Fortuna handien gaineko zerga berezi bat egon beharko litzateke.",
+    "html": "Fortuna handien gaineko zerga berezi bat egon beharko litzateke.",
+    "explanation": "Ondarearen gaineko zerga autonomia-erkidegoek kudeatzen dute, eta horietako batzuek ia osorik hobaritzen dute. 2022tik, gainera, 3 milioi eurotik gorako ondareen gaineko estatuko elkartasun-zerga bat dago, aldi baterako sortu zena eta luzatu egin dena; ondarearen gaineko zergagatik ordaindutakoa kentzen zaio, eta, beraz, praktikan zerga hori hobaritua dagoen tokietan ordaintzen da batez ere. Batzuek hari eustea edo gogortzea defendatzen dute, gehien duenak gehiago eman dezan; beste batzuek, kentzea, dagoeneko zergak ordaindu zituen aurrezki bat zergapetzen duelako eta ondare handiak joatera bultzatzen dituelako. Galdera ez da oinordetzei buruzkoa; horiek beren galdera dute.",
+    "simple": "Imajinatu kromo asko-asko dituenak horien zati bat klaseko potoan jarri behar duela. Batzuen ustez bidezkoa da, horrela denentzat gehiago dagoelako; beste batzuen ustez, ez dago ondo aurreztu dituenari gehiago kentzea.",
+    "category": "Ekonomia eta Fiskalitatea",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 96,
+    "text": "Oinordetza handiek zerga gehiago ordaindu beharko lituzkete.",
+    "html": "Oinordetza handiek zerga gehiago ordaindu beharko lituzkete.",
+    "explanation": "Oinordetzen gaineko zerga oinordetza bat jasotzen duenak ordaintzen du, eta autonomia-erkidegoek kudeatzen dute: askok ia osorik hobaritzen dute gurasoen eta seme-alaben artean, eta beste batzuek askoz gehiago kobratzen dute; beraz, gauza bera heredatzeak oso kostu desberdina izan dezake non bizi den kontuan hartuta. Badaude oinordetza handien gaineko estatuko zerga bat sortzeko edo Espainia osorako gutxieneko komun bat ezartzeko proposamenak. Batzuek defendatzen dute oinordetza handiek gehiago ordaintzea, aberastasuna hobeto banatzeko; beste batzuek, zerga jaistea edo kentzea, dagoeneko zergak ordaindu zituen ondare bat zergapetzen duelako.",
+    "simple": "Norbaitek aitonarengandik kromo asko-asko jasotzen dituenean, horien zati bat klaseko potoan jarri beharko luke, ala bidezkoa da denak beretzat gordetzea, aitonak lortuak zituelako?",
+    "category": "Ekonomia eta Fiskalitatea",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 54,
+    "text": "Estatuak banku publikoa sortu beharko luke banku pribatuekin lehiatzeko.",
+    "html": "Estatuak banku publikoa sortu beharko luke banku pribatuekin lehiatzeko.",
+    "explanation": "Oinarrizko finantza-zerbitzuak eskainiko lituzkeen eta banka pribatarekin lehiatuko lukeen estatu-titulartasuneko banku bat sortzea proposatzen da.",
+    "simple": "Udalak bere denda propioa irekiko balu bezala da, gauzak denda pribatuetan bezain garestiak ez izateko.",
+    "category": "Ekonomia eta Fiskalitatea",
+    "color": "#F59E0B"
+  },
+  {
+    "id": 7,
+    "text": "Gutxieneko soldatak gora egiten jarraitu beharko luke nahiz eta enpresa batzuek zailtasunak izan.",
+    "html": "Gutxieneko soldatak gora egiten jarraitu beharko luke nahiz eta enpresa batzuek zailtasunak izan.",
+    "explanation": "Gobernuak legezko gutxieneko soldata igo behar duen galdetzen da, langileek gehiago irabaz dezaten, nahiz eta enpresa txiki batzuek ezin dutela ordaindu esan. 2026an gutxieneko soldata hilean 1.221 € gordinekoa da, 14 ordainketatan.",
+    "simple": "Auzoko ume guztiek 5€ jasotzen badute belarra mozteko, 7€ jaso beharko lituzkete nahiz eta auzotar batzuek oso garestia dela esan?",
+    "category": "Enplegua eta Lana",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 62,
+    "text": "Gehieneko lanaldia legez jaitsi beharko litzateke astean 40 ordutik 37,5 ordura, soldata murriztu gabe.",
+    "html": "Gehieneko lanaldia legez jaitsi beharko litzateke astean 40 ordutik 37,5 ordura, soldata murriztu gabe.",
+    "explanation": "Espainian legezko gehieneko lanaldia astean 40 ordukoa da 1983az geroztik, nahiz eta hitzarmen kolektiboetan adostutako batez bestekoa 38 ordu ingurukoa den jada. 2025ean Gobernuak lege bat eraman zuen Kongresura 37,5 ordura jaisteko soldata murriztu gabe, baina 2025eko irailaren 10ean Osoko Bilkurak PPren, VOXen eta Juntsen osoko zuzenketak onartu zituen (178 boto 170en aurka) eta legea bertan behera geratu zen. Aldekoek diote denbora libre gehiago ematen duela eta produktibitatea hobe dezakeela; kritikoek, lana garestitzen duela, enpresa txikiei kalte egiten diela eta lanaldia hitzarmenetan adostu behar dela, ez legez ezarri.",
+    "simple": "Eskolan klaseak egunero ordu erdi lehenago amaituko balira bezala da: denbora libre gehiago guztiontzat, ala zereginak egiteko denbora gutxiago?",
+    "category": "Enplegua eta Lana",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 9,
+    "text": "Sindikatuek botere gehiegi dute Espainian.",
+    "html": "Sindikatuek botere gehiegi dute Espainian.",
+    "explanation": "Langileen eskubideak defendatzen dituzten erakundeek herrialdeko erabaki ekonomiko eta laboraletan gehiegizko eragina duten galdetzen da.",
+    "simple": "Sindikatuak klaseko ordezkariak bezalakoak dira, ikasleak defendatzen dituztenak. Uste duzu ordezkariak botere gehiegi duela ala gehiago izan beharko lukeela?",
+    "category": "Enplegua eta Lana",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 51,
+    "text": "Enpresak lanpostu bakoitzean zenbat ordaintzen duten argitaratzera behartuta egon beharko lirateke.",
+    "html": "Enpresak lanpostu bakoitzean zenbat ordaintzen duten argitaratzera behartuta egon beharko lirateke.",
+    "explanation": "2023ko Europako zuzentarau batek behartzen ditu EBko herrialdeak eska dezaten lanpostu baterako hautagaiei postuaren soldataren edo soldata-tartearen berri ematea, eta enpresek gizonen eta emakumeen arteko soldata-aldeen berri ematea. Espainiak 2026ko ekaina baino lehen aplikatu behar zuen, eta oraindik ez du guztiz egin: Gobernua errege-dekretu bat izapidetzen ari da. Gardentasun hori noraino eraman eztabaidatzen da; ez da pertsona bakoitzaren soldata bere izenarekin argitaratzea.",
+    "simple": "Eskolan denek jakingo bazenute zeregin bakoitzagatik zenbat gozoki ematen diren bezala da, arbela ezabatzeagatik edo liburuak banatzeagatik adibidez, inork ez dezan gutxiago jaso gauza bera egiteagatik.",
+    "category": "Enplegua eta Lana",
+    "color": "#3B82F6"
+  },
+  {
+    "id": 92,
+    "text": "Egoera irregularrean dauden etorkinen deportazio gehiago egon beharko lirateke.",
+    "html": "Egoera irregularrean dauden etorkinen deportazio gehiago egon beharko lirateke.",
+    "explanation": "Atzerritarren Legeak aukera ematen du bizileku-baimenik gabe Espainian dauden atzerritarrak kanporatzeko, baina kanporatze bakoitzak prozedura bat eskatzen du, baita jatorrizko herrialdeak itzulera onartzea ere; horregatik, aginduen zati bat bakarrik betetzen da. 2026an Gobernuak paperik gabeko 500.000 etorkin inguruko aparteko erregularizazio bat onartu zuen, eta Europar Batasuna itzulerak arintzeko erregelamendu bat izapidetzen ari da. Batzuek egoera irregularrean dauden pertsona gehiago kanporatzea eskatzen dute legez kanpoko immigrazioa geldiarazteko; beste batzuek, dagoeneko hemen bizi eta lan egiten dutenak erregularizatzea. Galdera kanporatzeei buruzkoa da soilik, ez mugen kontrolari buruzkoa.",
+    "simple": "Pertsona batzuk legeak eskatzen dituen paperik gabe bizi dira Espainian. Batzuen ustez, haietako gehiago itzuli beharko lirateke beren herrialdera; beste batzuen ustez, hobe da legez geratzeko modu bat ematea.",
+    "category": "Immigrazioa",
+    "color": "#10B981"
+  },
+  {
+    "id": 11,
+    "text": "Paperak dituzten etorkinek espainiarrek bezalako laguntza-eskubideak izan beharko lituzkete.",
+    "html": "Paperak dituzten etorkinek espainiarrek bezalako laguntza-eskubideak izan beharko lituzkete.",
+    "explanation": "Espainian legalki bizi diren atzerritarrek espainiar herritar batek bezala osasuna, hezkuntza eta gizarte-laguntzak eskuratu ahal izan beharko lituzketen galdetzen da.",
+    "simple": "Ume berri bat zure klasera beste herrialde batetik iristen bada, materiala erabili eta patioan guztiok bezala jolastu ahal izan beharko luke, ala itxaron beharko luke?",
+    "category": "Immigrazioa",
+    "color": "#10B981"
+  },
+  {
+    "id": 93,
+    "text": "Espainiak etorkinak behar ditu lanpostuak betetzeko.",
+    "html": "Espainiak etorkinak behar ditu lanpostuak betetzeko.",
+    "explanation": "Nekazaritza, ostalaritza, eraikuntza edo zainketak bezalako sektoreetan, enpresa askok diote ez dutela langilerik aurkitzen, eta lan egiteko adinean dagoen biztanleria zahartzen ari da jaiotza-tasa baxuagatik. 2024an onartutako atzerritarren erregelamendu batek errazten du langileak beren jatorrizko herrialdeetan kontratatzea eta lana duena erregularizatzea. Batzuen ustez, Espainiak beste herrialde batzuetako langileak behar ditu lanpostu horiek betetzeko; beste batzuen ustez, lehenago langabezia murriztu, soldatak igo edo hemen bizi direnak prestatu behar dira.",
+    "simple": "Futbol-talde batean jokalari asko erretiratzen dira, eta harrobian ume gutxi daude haien ordez jokatzeko. Kanpoko jokalariak fitxatu behar dira, ala harrobitik gehiago ateratzea lortu?",
+    "category": "Immigrazioa",
+    "color": "#10B981"
+  },
+  {
+    "id": 52,
+    "text": "Espainiara bakarrik iristen diren adingabe migratzaileek harrera eta prestakuntza jaso behar dituzte.",
+    "html": "Espainiara bakarrik iristen diren adingabe migratzaileek harrera eta prestakuntza jaso behar dituzte.",
+    "explanation": "Espainiara bakarrik iristen diren haur eta nerabe atzerritarrek administrazioen babesa, hezkuntza eta integrazioa jaso behar duten galdetzen da. 2025ean onartu zen autonomia-erkidegoen artean banatzea, horietako bat gainezka dagoenean.",
+    "simple": "Ume bat bakarrik iristen denean Espainiara beste herrialde batetik, gurasoek ezin dutelako zaindu, lagundu eta zaindu beharko genuke?",
+    "category": "Immigrazioa",
+    "color": "#10B981"
+  },
+  {
+    "id": 13,
+    "text": "Klima-aldaketaren aurka borrokatzea lehentasuna izan behar da nahiz eta dirua kostatu.",
+    "html": "Klima-aldaketaren aurka borrokatzea lehentasuna izan behar da nahiz eta dirua kostatu.",
+    "explanation": "Baliabideak inbertitu eta gure bizimoldea aldatu behar dugun galdetzen da berotze globala geldiarazteko, nahiz eta epe laburrean gastuak edo eragozpenak ekarri.",
+    "simple": "Imajinatu zure etxea asko berotzen ari dela. Dirua gastatuko zenuke airea konpontzeko garestia izan arren, ala bakarrik konpontzen den ikusiko zenuke?",
+    "category": "Ingurumena",
+    "color": "#22C55E"
+  },
+  {
+    "id": 14,
+    "text": "2035etik aurrera gasolinazko eta dieselezko auto berrien salmenta debekatu beharko litzateke.",
+    "html": "2035etik aurrera gasolinazko eta dieselezko auto berrien salmenta debekatu beharko litzateke.",
+    "explanation": "2023ko Europako arau batek ezartzen du 2035etik aurrera saltzen diren auto berriek ez dutela CO₂rik isuriko; dagoeneko zirkulatzen dutenek horrela jarraitu ahal izango lukete. 2025eko abenduan Europako Batzordeak helburu hori isurien % 90eko murrizketara jaistea proposatu zuen, eta horrek errekuntzako auto eta hibrido batzuk saltzen jarraitzea ahalbidetuko luke; 2026ko urrian Europako Parlamentuak eta EBko gobernuek oraindik ez dute proposamena onartu, eta % 100eko helburuak indarrean jarraitzen du. Eztabaidatzen da helburu horri eutsi behar zaion ala leundu behar den.",
+    "simple": "Urte jakin batetik aurrera dendek pila birkargagarridun jostailu-autoak bakarrik saltzea erabakitzea bezala da, nahiz eta umeek dagoeneko dituztenak erabiltzen jarraitu ahal izan.",
+    "category": "Ingurumena",
+    "color": "#22C55E"
+  },
+  {
+    "id": 15,
+    "text": "Zentral nuklearrek aurreikusitako itxiera-egutegitik haratago funtzionatzen jarraitu beharko lukete.",
+    "html": "Zentral nuklearrek aurreikusitako itxiera-egutegitik haratago funtzionatzen jarraitu beharko lukete.",
+    "explanation": "Espainiak bere zazpi erreaktoreak 2027 eta 2035 artean ixtea zuen aurreikusita. 2026ko abuztuan Gobernuak egutegiko lehen zentralaren, Almarazen, funtzionamendua 2030eko ekainera arte luzatu zuen (2027an eta 2028an ixtekoa zen), baina parke osoa 2035ean itzaltzeari eusten dio. Eztabaidatzen da zentralen bizitza luzatu behar den, CO₂rik isurtzen ez dutelako eta elektrizitate egonkorra ematen dutelako, ala egutegia bete behar den, kostuagatik, hondakin erradioaktiboengatik eta energia berriztagarrien aldeko apustuagatik.",
+    "simple": "Nuklearra energia asko kerik gabe ematen duen makina bat bezala da, baina urte askotan kontu handiz gorde behar diren hondakin bereziak uzten ditu. Itzaltzeko data badago jada: hari eusten diogu ala denbora gehiagoz funtzionatzen uzten diegu?",
+    "category": "Ingurumena",
+    "color": "#22C55E"
+  },
+  {
+    "id": 98,
+    "text": "Zezenketak debekatu egin beharko lirateke.",
+    "html": "Zezenketak debekatu egin beharko lirateke.",
+    "explanation": "2013tik estatuko lege batek tauromakia kultur ondare gisa babesten du, eta 2016an Konstituzio Auzitegiak Kataluniak onartutako zezenketen debekua baliogabetu zuen. 2025ean Kongresuak ez zuen onartu babes hori kentzeko herri-ekimen legegile bat izapidetzea. Eztabaidatzen da zezenketak debekatu behar diren, animalien aurkako tratu txartzat jotzen direlako, ala tradizio eta kultur ondare gisa babestu behar diren. Galdera zezenketei buruzkoa da soilik, ez animaliekin egiten diren beste jai batzuei buruzkoa.",
+    "simple": "Zezenketa batean, toreatzaile bat zezen baten aurka aritzen da, eta zezena hilda amaitzen da. Batzuen ustez, gorde beharreko tradizio bat da; beste batzuen ustez, animalia sufriarazten du eta egiteari utzi beharko litzaioke.",
+    "category": "Ingurumena",
+    "color": "#22C55E"
+  },
+  {
+    "id": 46,
+    "text": "Ehizak murrizketa gehiago izan beharko lituzke.",
+    "html": "Ehizak murrizketa gehiago izan beharko lituzke.",
+    "explanation": "Espainian autonomia-erkidegoek arautzen dute ehiza: lizentzia behar da, debeku-aldiak daude eta, ehiza nagusian, kupodun plan teknikoak eta, erkidego askotan, ehizatutako animalia bakoitzeko zigiluak. Batzuek muga gehiago eskatzen dituzte (ehiza-denboraldi laburragoak, berunezko munizioa debekatzea, ehiza-animaliak eta -txakurrak animalien ongizateari buruzko legean sartzea), animalien babesagatik eta segurtasunagatik. Beste batzuek ehiza defendatzen dute basurdearena bezalako populazioak kontrolatzeko, gaixotasunak geldiarazteko eta laboreetan eta errepideetan kalteak murrizteko tresna gisa, eta landa-munduko jarduera ekonomiko gisa.",
+    "simple": "Ehizatzeko lizentzia behar da jada, eta arauak daude noiz, non eta zenbat animalia ehiza daitezkeen. Galdera da animaliak babesteko muga gehiago behar diren ala oraingo arauak nahikoak diren mendiko populazioak osasuntsu mantentzeko.",
+    "category": "Ingurumena",
+    "color": "#22C55E"
+  },
+  {
+    "id": 16,
+    "text": "Gizonen eta emakumeen arteko berdintasun-politika gehiago behar dira.",
+    "html": "Gizonen eta emakumeen arteko berdintasun-politika gehiago behar dira.",
+    "explanation": "Gobernuak legeak eta neurriak bultzatzen jarraitu behar duen galdetzen da, emakumeek eta gizonek lanean, soldata eta gizarte-bizitzan aukera berdinak izan ditzaten.",
+    "simple": "Patioan mutilak eta neskak joko guztietan jolastu ahal izatea ziurtatzea bezala da, eta bat ere ez da \"mutilentzat bakarrik\" edo \"neskentzat bakarrik\".",
+    "category": "Gizarte Eredua",
+    "color": "#EC4899"
+  },
+  {
+    "id": 17,
+    "text": "Abortua eskubide legal eta doako izaten jarraitu behar du.",
+    "html": "Abortua eskubide legal eta doako izaten jarraitu behar du.",
+    "explanation": "Emakumeek beren haurdunaldia legalki eta osasun publikoak estalita eten dezaketen erabaki ahal izan behar duten galdetzen da. Espainian, kasu batzuetan legezkoa da 1985etik, eta 2010etik librea da 14. astera arte (Konstituzio Auzitegiak 2023an ebatzi zuen legea konstituzionala dela). 2026an Gobernuak Konstituzioan sartzea proposatu zuen, baina erreforma ez zen onartu Gorteak desegin aurretik.",
+    "simple": "Erabaki oso pertsonala da emakume batek haurdun dagoenean umea ez izatea aukeratu dezakeen ala ez, eta medikuak lagundu diezaiokeen.",
+    "category": "Gizarte Eredua",
+    "color": "#EC4899"
+  },
+  {
+    "id": 18,
+    "text": "Sexu bereko pertsonen arteko ezkontza aitortua egon behar da.",
+    "html": "Sexu bereko pertsonen arteko ezkontza aitortua egon behar da.",
+    "explanation": "Bi gizon edo bi emakume legez ezkondu ahal izan beharko liratekeen eta gizon baten eta emakume baten arteko ezkontzak dituen eskubide berak izan beharko lituzketen galdetzen da. Espainian legezkoa da 2005etik, eta Konstituzio Auzitegiak 2012an ebatzi zuen konstituzionala dela.",
+    "simple": "Bi printze edo bi printzesa ere ezkondu eta zoriontsu izan daitezkeen galdetzea bezala da, ez printze bat printzesa batekin bakarrik.",
+    "category": "Gizarte Eredua",
+    "color": "#EC4899"
+  },
+  {
+    "id": 37,
+    "text": "Gaixotasun terminalak dituzten pertsonek noiz eta nola hil aukeratu ahal izan beharko lukete (eutanasia).",
+    "html": "Gaixotasun terminalak dituzten pertsonek noiz eta nola hil aukeratu ahal izan beharko lukete (eutanasia).",
+    "explanation": "2021eko legeak dagoeneko aukera ematen die gaixotasun larri eta sendaezina edo gaitz larri, kroniko eta ezgaitzailea duten pertsonei hiltzeko laguntza medikoa eskatzeko, hainbat kontrol medikorekin; eztabaidatzen da legeari eutsi, hura zabaldu ala indargabetu behar den.",
+    "simple": "Galdera oso zaila da, asko sufritzen duten pertsona oso gaixoek nahi dutenean agurtzea erabaki ahal izan beharko luketen.",
+    "category": "Gizarte Eredua",
+    "color": "#EC4899"
+  },
+  {
+    "id": 38,
+    "text": "Subrogaziozko haurdunaldia (ordezko sabela) baimenduta eta araututa egon beharko litzateke.",
+    "html": "Subrogaziozko haurdunaldia (ordezko sabela) baimenduta eta araututa egon beharko litzateke.",
+    "explanation": "Espainian subrogaziozko haurdunaldi-kontratuak deusezak dira, eta, 2025etik, Erregistro Zibilak ez ditu zuzenean inskribatzen atzerrian horrela jaiotako haurrak: seme-alabatasuna bide biologikotik edo adopziotik aitortzen da. Eztabaidatzen da baimendu beharko litzatekeen emakume batek haur bat sabelean eramatea haurrik izan ezin duen beste pertsona edo bikote batentzat, konpentsazio ekonomikoaren truke.",
+    "simple": "Emakume batek beste familia bati umea izaten laguntzen dionean bere sabelean eramanez, haiek ezin dutelako. Eztabaida handia sortzen duen gaia da.",
+    "category": "Gizarte Eredua",
+    "color": "#EC4899"
+  },
+  {
+    "id": 59,
+    "text": "Sexuagatik ordaintzea legez zigortuta egon beharko litzateke.",
+    "html": "Sexuagatik ordaintzea legez zigortuta egon beharko litzateke.",
+    "explanation": "Espainian ez da delitua helduen artean prostituzioan aritzea ezta horregatik ordaintzea ere, nahiz eta Herritarren Segurtasunerako Legeak bezeroa isuntzen duen leku publiko batzuetan. Delitua da, ordea, norbait prostituzioan aritzera behartzea, beste baten prostituzioa ustiatuz irabaziak lortzea eta adingabeekin sexuagatik ordaintzea. Eredu nordikoak edo abolizionistak, Suediak, Norvegiak, Frantziak edo Irlandak aplikatzen dutenak, ordaintzen duena zigortzen du, ez prostituzioan aritzen dena; aldekoek diote eskaria eta salerosketa murrizten dituela, eta kritikoek, prostituzioa ezkutura eramaten duela eta bertan aritzen direnak babesgabeago uzten dituela.",
+    "simple": "Batzuen ustez, ordaintzen duena zigortzen bada, negozioa amaitu egiten da; beste batzuen ustez, horrek ezkutatu egiten du eta bertan aritzen direnak babesgabeago uzten ditu.",
+    "category": "Gizarte Eredua",
+    "color": "#EC4899"
+  },
+  {
+    "id": 60,
+    "text": "Debekatu egin beharko litzateke espazio publikoetan aurpegia guztiz estalita ibiltzea, burka edo nikabarekin bezala.",
+    "html": "Debekatu egin beharko litzateke espazio publikoetan aurpegia guztiz estalita ibiltzea, burka edo nikabarekin bezala.",
+    "explanation": "Burka eta nikaba aurpegia estaltzen duten beloak dira, eta Espainian emakume musulman oso gutxik eramaten dituzte. Frantziak, Belgikak, Austriak, Danimarkak, Bulgariak, Suitzak eta, 2026ko irailaz geroztik, Portugalek debekatuta dute bide publikoan aurpegia estaltzea; Espainian ez dago estatuko legerik, eta 2026an Kongresuak VOXen eta Juntsen debekatzeko proposamenak baztertu zituen eta gaia azpibatzorde batean aztertzea onartu zuen. Batzuek emakumeen berdintasunaren eta segurtasunaren defentsatzat jotzen dute; beste batzuek, emakume horiek are gehiago isola ditzakeen erlijio-askatasunaren murrizketatzat.",
+    "simple": "Arau bat egon beharko litzateke kalean aurpegia guztiz estalita ibiltzea eragozteko, baita erlijio-arrazoiengatik ere, ala pertsona bakoitzak nahi duen moduan jantzi ahal izan beharko luke?",
+    "category": "Gizarte Eredua",
+    "color": "#EC4899"
+  },
+  {
+    "id": 19,
+    "text": "Osasun publikoa indartu egin behar da nahiz eta zergak igo behar izan.",
+    "html": "Osasun publikoa indartu egin behar da nahiz eta zergak igo behar izan.",
+    "explanation": "Zerga gehiago ordaintzea nahiago duzun galdetzen da, ospitale publiko hobeto hornituekin, mediku gehiagorekin eta itxaron gutxiagorekin.",
+    "simple": "Auzoko ume guztiek beren soldatatik pixka bat gehiago jartzen duten erabakitzea bezala da, parke handiagoa eta kulunka hobeak izateko.",
+    "category": "Hezkuntza eta Osasuna",
+    "color": "#EF4444"
+  },
+  {
+    "id": 20,
+    "text": "Gurasoek aukeratu ahal izan beharko lukete zein eduki ikasten dituzten seme-alabek sexualitatea bezalako gaietan.",
+    "html": "Gurasoek aukeratu ahal izan beharko lukete zein eduki ikasten dituzten seme-alabek sexualitatea bezalako gaietan.",
+    "explanation": "\"Pin parentala\" deritzonari buruzkoa da: gurasoek erabaki dezaketen seme-alabek ez dutela sexualitate, aniztasun edo beste gaiei buruzko hitzaldietara joango eskolan.",
+    "simple": "Zure gurasoak klase berezi batzuetara ez zoazela esan dezaketela bezala da, gauza horiek etxean beraiek azaltzen nahiago dutelako.",
+    "category": "Hezkuntza eta Osasuna",
+    "color": "#EF4444"
+  },
+  {
+    "id": 21,
+    "text": "Itunpeko ikastetxeek finantzaketa publikoa jasotzen jarraitu beharko lukete.",
+    "html": "Itunpeko ikastetxeek finantzaketa publikoa jasotzen jarraitu beharko lukete.",
+    "explanation": "Itunpeko ikastetxeak titulartasun pribatuko zentroak dira, eta diru publikoa jasotzen dute administrazioarekin egindako itun baten bidez, derrigorrezko etapetan doakoak izateko. Eztabaidatzen da finantzaketa horri eutsi edo zabaldu behar zaion ala diru hori eskola publikora bakarrik bideratu behar den.",
+    "simple": "Imajinatu udalak elkarte batena den parke baten zati bat ordaintzen duela, denak doan sartu ahal izateko. Ordaintzen jarraitu beharko luke ala diru hori parke publikoetan bakarrik gastatu?",
+    "category": "Hezkuntza eta Osasuna",
+    "color": "#EF4444"
+  },
+  {
+    "id": 49,
+    "text": "Erlijioa ez litzateke eskola publikoetan irakatsi behar.",
+    "html": "Erlijioa ez litzateke eskola publikoetan irakatsi behar.",
+    "explanation": "Erlijio ikasgaia ikastetxe publikoetatik kendu beharko litzatekeen eztabaidatzen da, aukera pribatu edo familiako gisa utziz bakarrik.",
+    "simple": "Sinesmenen eta Jainkoaren gaineko klaseak eskolan eman beharko liratekeen galdetzea bezala da, ala etxean eta elizan bakarrik.",
+    "category": "Hezkuntza eta Osasuna",
+    "color": "#EF4444"
+  },
+  {
+    "id": 22,
+    "text": "Gobernuak legez mugatu beharko luke alokairu-prezioa.",
+    "html": "Gobernuak legez mugatu beharko luke alokairu-prezioa.",
+    "explanation": "Estatuak jabeek beren pisuak alokatzeagatik kobra dezaketenari gehienezko muga bat jarri behar dion galdetzen da. 2023ko Etxebizitza Legeak dagoeneko aukera ematen die autonomia-erkidegoei alokairua mugatzeko etxebizitza-merkatu tentsionatuko eremuetan (Kataluniak 2024tik aplikatzen du, eta Euskadik 2025etik).",
+    "simple": "Zure auzoan gozokiek ezin dutela euro bat baino gehiago kostatu dioen arau bat egotea bezala da, ume guztiek erosi ahal izateko.",
+    "category": "Etxebizitza",
+    "color": "#F97316"
+  },
+  {
+    "id": 23,
+    "text": "Alokairu merkeko etxebizitza publiko askoz gehiago egon beharko litzateke.",
+    "html": "Alokairu merkeko etxebizitza publiko askoz gehiago egon beharko litzateke.",
+    "explanation": "Gobernuak etxebizitzak eraiki edo erosi ditzala proposatzen da, merkatu-prezioak ordaindu ezin dituzten familiei prezio baxuan alokatzeko.",
+    "simple": "Udalak etxeak izatea bezala da, diru asko ez duten familiek gutxiago ordainduz bizi ahal izateko.",
+    "category": "Etxebizitza",
+    "color": "#F97316"
+  },
+  {
+    "id": 24,
+    "text": "Etxe hutsak okupatzeak zigorra gogorragoak izan beharko lituzke.",
+    "html": "Etxe hutsak okupatzeak zigorra gogorragoak izan beharko lituzke.",
+    "explanation": "Besteen etxeetan baimenik gabe bizitzera sartzen diren pertsonek (okupak) zigorra gogorragoak jaso beharko lituzketen eztabaidatzen da.",
+    "simple": "Norbait zure lorategiko zuhaitz-etxean bizitzera sartzen bada baimenik eskatu gabe, zigorra handia edo txikia izan beharko litzateke?",
+    "category": "Etxebizitza",
+    "color": "#F97316"
+  },
+  {
+    "id": 55,
+    "text": "Etxebizitza huts askoren jabe handiek zerga berezia ordaindu beharko lukete.",
+    "html": "Etxebizitza huts askoren jabe handiek zerga berezia ordaindu beharko lukete.",
+    "explanation": "Etxebizitza huts asko dituztenei zerga bidez zigortzea proposatzen da, etxebizitza horiek alokairu-merkatura atera ditzaten. 2023tik, udalek % 150erainoko errekargua aplika diezaiekete ondasun higiezinen gaineko zergan (OHZ) etengabe hutsik dauden etxebizitzei.",
+    "simple": "Norbaitek etxe asko baditu baina hutsik uzten baditu beste batzuek non bizi ez duten bitartean, zerga gehiago ordaindu beharko luke?",
+    "category": "Etxebizitza",
+    "color": "#F97316"
+  },
+  {
+    "id": 61,
+    "text": "Ez litzateke familia zaurgarri bat etxegabetu ahal izan behar, aurretik beste etxebizitza bat izan gabe.",
+    "html": "Ez litzateke familia zaurgarri bat etxegabetu ahal izan behar, aurretik beste etxebizitza bat izan gabe.",
+    "explanation": "2020tik 2025era, dekretu bidez luzatutako moratoria batek etxebizitza-alternatibarik gabeko pertsona zaurgarrien etxegabetzeak eten zituen. 2026an PPk, VOXek eta Juntsek Kongresuan hura berritzen zuten hiru dekretu bota zituzten, azkena urriaren 2an; urriaren 6an, hauteskundeak deituta zeudela, Gobernuak berriro onartu zuen 2030era arte, Diputazio Iraunkorrak baliozkotzeko zain. Aldekoek diote familiak kalean uztea saihesten duela; kritikoek, Administrazioari dagokion arazo bat jabeen gain jartzen duela.",
+    "simple": "Norbaitek ezin badu alokairua ordaindu lanik gabe geratu delako, etxetik bota daiteke nora joan ez badu ere, ala beste toki bat izan arte itxaron behar da?",
+    "category": "Etxebizitza",
+    "color": "#F97316"
+  },
+  {
+    "id": 25,
+    "text": "Espetxe-zigorrak gogorragoak izan beharko lirateke delitu larrientzat.",
+    "html": "Espetxe-zigorrak gogorragoak izan beharko lirateke delitu larrientzat.",
+    "explanation": "Oso delitu larriak egiten dituzten kriminalek gaur egun pasatzen dutena baino denbora gehiago igaro beharko luketen kartzelan galdetzen da.",
+    "simple": "Norbaitek zerbait oso txarra egiten badu, denbora gehiago egon beharko luke zigorturik irten gabe, ala orain dagoen denbora ondo dago?",
+    "category": "Segurtasuna eta Justizia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 26,
+    "text": "Diktadura frankistaren biktimak aitortu eta konpentsatu behar dira.",
+    "html": "Diktadura frankistaren biktimak aitortu eta konpentsatu behar dira.",
+    "explanation": "Estatuak frankismoaren krimenak ikertu, hobi komunak lurpetik atera eta errepresioa jasan zutenen familiei erreparazioa eman behar dien galdetzen da.",
+    "simple": "Gerra Zibilaren ondoren, Espainiak ia 40 urteko diktadura bizi izan zuen, eta pertsona asko jazarri, espetxeratu edo hil zituzten. Batzuen ustez, Estatuak desagertuak bilatu eta haien familiei lagundu behar die; beste batzuen ustez, horrek iraganeko zauriak berriro irekitzen ditu eta jendea banatzen du.",
+    "category": "Segurtasuna eta Justizia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 97,
+    "text": "Poliziak botere gehiago izan beharko luke ordena mantentzeko.",
+    "html": "Poliziak botere gehiago izan beharko luke ordena mantentzeko.",
+    "explanation": "Poliziak ordena mantentzeko egin dezakeena (identifikatzea, miatzea, elkarretaratzeak desegitea edo desobedientziagatik edo agenteei errespetua galtzeagatik isunak jartzea) 2015eko Herritarren Segurtasunerako Legeak arautzen du batez ere, kritikoek «mozal-legea» deitzen diotenak. Alderdi batzuek agenteei ahalmen eta babes juridiko gehiago ematea proposatzen dute; beste batzuek, lege hori aldatzea edo indargabetzea horietako batzuk mugatzeko, hala nola gomazko pilotak erabiltzea, eta haien jardueraren gaineko kontrola indartzea. Galdera ez da agente kopuruari edo haien baliabideei buruzkoa.",
+    "simple": "Poliziak patioko zaintzaileak bezalakoak dira. Ordena jartzeko botere gehiago izan beharko lukete, ala nahikoa dute dagoeneko?",
+    "category": "Segurtasuna eta Justizia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 47,
+    "text": "Espetxe iraunkor berrikusgarriari eutsi beharko litzaioke delitu larrienetarako.",
+    "html": "Espetxe iraunkor berrikusgarriari eutsi beharko litzaioke delitu larrienetarako.",
+    "explanation": "2015etik dago Zigor Kodean, hildakoak eragindako terrorismoa edo adingabeen erailketa bezalako krimenetarako: zigorrak ez du amaiera-datarik, eta 25 eta 35 urte artean bete ondoren bakarrik berrikusten da. Alderdi batzuek indargabetzea proposatzen dute, eta beste batzuek, zabaltzea.",
+    "simple": "Zerbait oso oso txarra egiten duen norbait betiko zigortuta geratu ahal izan beharko litzatekeen galdetzea bezala da, noizean behin berrikusten bada ere, ala beti jakin beharko lukeen noiz aterako den.",
+    "category": "Segurtasuna eta Justizia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 48,
+    "text": "Presoek nahitaez lan egin beharko lukete gizartea konpentsatzeko.",
+    "html": "Presoek nahitaez lan egin beharko lukete gizartea konpentsatzeko.",
+    "explanation": "Kartzelan dauden pertsonek nahitaezko lana egin beharko luketen eztabaidatzen da beren zigorren zati gisa, berriro gizarteratzeko edo gizarte-konpentsazio gisa.",
+    "simple": "Zigorturik daudenek eskolan lan erabilgarriak eginez lagundu beharko balute bezala da zigorra betetzen duten bitartean.",
+    "category": "Segurtasuna eta Justizia",
+    "color": "#6366F1"
+  },
+  {
+    "id": 28,
+    "text": "Gaztelania Espainia osoko eskoletan derrigorrezko hizkuntza bakarra izan beharko litzateke.",
+    "html": "Gaztelania Espainia osoko eskoletan derrigorrezko hizkuntza <strong>bakarra</strong> izan beharko litzateke.",
+    "explanation": "Eskola guztietan gaztelania bakarrik derrigorrezkoa izan behar den galdetzen da, ala Katalunia, Euskal Herria edo Galizian beren hizkuntzak ere derrigorrezkoak izan behar diren.",
+    "simple": "Imajinatu zure eskolan zure herriko hizkuntza berezi bat hitz egiten dela. Gaztelaniarekin batera ikasi beharko zenuke, ala gaztelania bakarrik?",
+    "category": "Hizkuntza eta Identitatea",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 29,
+    "text": "Katalana, euskara eta galiziera Kongresuan erabiltzen jarraitu ahal izan beharko lirateke.",
+    "html": "Katalana, euskara eta galiziera Kongresuan erabiltzen jarraitu ahal izan beharko lirateke.",
+    "explanation": "2023ko irailaz geroztik, Kongresuko Erregelamenduak aukera ematen die diputatuei katalanez, euskaraz edo galizieraz hitz egiteko, aldi bereko itzulpenarekin. Eztabaidatzen da aukera horri eutsi behar zaion ala gaztelania bakarrik erabiltzera itzuli.",
+    "simple": "Espainiako eskola guztietako ordezkarien bilera batean, bakoitzak bere herriko hizkuntzan hitz egin dezake jada, itzultzen duen norbaitekin. Horrela jarraitu beharko luke ala denek gaztelaniaz bakarrik hitz egitera itzuli?",
+    "category": "Hizkuntza eta Identitatea",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 30,
+    "text": "Nire eskualdekoa sentitzen naiz gehiago (katalana, euskalduna, galiziarra...) espainiar baino.",
+    "html": "Nire eskualdekoa sentitzen naiz gehiago (katalana, euskalduna, galiziarra...) espainiar baino.",
+    "explanation": "Nortasun pertsonalari buruzko galdera da hau: zure autonomia-erkidegoarekin edo Espainiarekin herrialde gisa gehiago identifikatzen zaren.",
+    "simple": "Zure auzokoa edo zure hiriko sentitzen zaren galdetzea bezala da. Biak sentitu zintezke, bat bestea baino gehiago, edo berdin.",
+    "category": "Hizkuntza eta Identitatea",
+    "color": "#8B5CF6"
+  },
+  {
+    "id": 31,
+    "text": "Pentsioak beti igo behar dira gutxienez bizitza igotzen den beste (KPI).",
+    "html": "Pentsioak beti igo behar dira gutxienez bizitza igotzen den beste (KPI).",
+    "explanation": "Pentsioak inflazioaren arabera automatikoki eguneratu behar diren galdetzen da, jubilatuek erosteko ahalmena gal ez dezaten, ala beste faktore batzuen arabera kalkulatu behar diren, hala nola sistemaren jasangarritasunaren arabera. 2022tik, legeak urtero eguneratzen ditu batez besteko inflazioaren arabera.",
+    "simple": "Imajinatu zure amonak hilean 1000€ jasotzen dituela. Dena % 8 igotzen bada, 1080€ jaso beharko lituzke gauza bera erosteko, ala berdin geratu?",
+    "category": "Pentsioak eta Ongizatea",
+    "color": "#9333EA"
+  },
+  {
+    "id": 32,
+    "text": "Pentsio altuak dituzten jubilatuek zerga gehiago ordaindu beharko lituzkete sistema laguntzeko.",
+    "html": "Pentsio altuak dituzten jubilatuek zerga gehiago ordaindu beharko lituzkete sistema laguntzeko.",
+    "explanation": "Pentsio altuenek sistemaren jasangarritasunera gehiago ekarri beharko luketen eztabaidatzen da, zergen edo kotizazio gehigarrien bidez.",
+    "simple": "Klase batean ume batzuek beste batzuek baino karamelu gehiago badituzte, asko dituztenek batzuk kutxa komunean jarri beharko lituzkete guztientzat egon dadin?",
+    "category": "Pentsioak eta Ongizatea",
+    "color": "#9333EA"
+  },
+  {
+    "id": 34,
+    "text": "Pentsio publikoa pentsio-plan pribatuekin osatu ahal izan beharko litzateke, fiskalki pizgarriak.",
+    "html": "Pentsio publikoa pentsio-plan pribatuekin osatu ahal izan beharko litzateke, fiskalki pizgarriak.",
+    "explanation": "Estatuak langileei beren jubilazioa plan pribatuetan aurreztea sustatu behar dien galdetzen da, Gizarte Segurantzara kotizatzeaz gain.",
+    "simple": "Eskolako aurrezki-kutxa bat (publikoa) eta etxean beste bat (pribatua) izatea bezala da handia zarenean.",
+    "category": "Pentsioak eta Ongizatea",
+    "color": "#9333EA"
+  },
+  {
+    "id": 35,
+    "text": "Espainiak erreferendumean bozkatu beharko luke monarkia izaten jarraitu nahi duen ala errepublika izan.",
+    "html": "Espainiak erreferendumean bozkatu beharko luke monarkia izaten jarraitu nahi duen ala errepublika izan.",
+    "explanation": "Herritarrek Estatu-forma erreferendumean bozkatu beharko luketen planteatzen da: monarkia parlamentarioari eutsi ala errepublika batera igaro. Galderak neurtzen du bozkatzearen alde zauden ala ez, ez zer bozkatuko zenukeen. Konstituzioak monarkia parlamentarioa ezartzen du (1.3 artikulua), eta hori aldatzeko 168. artikuluko erreforma-prozedura zorrotzena behar da: Kongresuaren eta Senatuaren bi herenen babesa, Gorteak desegitea, hautatutako Ganberek berriro bi herenez onartzea eta derrigorrezko azken erreferenduma. Kontsulta-erreferendum ez-lotesle bat ere proposatu da (92. artikulua), baina konstituzionalistek eztabaidatzen dute gai honetarako baliagarria den.",
+    "simple": "Zure auzo-komunitatean heredatutako presidente batekin jarraitu ala denbora-tarte bakoitzean bat hautatu bozkatu beharko litzatekeen galdetzea bezala da, nahiz eta hori aldatzeko aurrez estatutuak gehiengo oso zabalekin aldatu behar diren.",
+    "category": "Erakundeak",
+    "color": "#DC2626"
+  },
+  {
+    "id": 36,
+    "text": "Erregea edozein herritar bezala epaitu ahal izan beharko litzateke delituengatik.",
+    "html": "Erregea edozein herritar bezala epaitu ahal izan beharko litzateke delituengatik.",
+    "explanation": "Espainiako Konstituzioak ezartzen du Erregea ukiezina dela eta ez duela erantzukizunik. Immunitate hori kendu beharko litzatekeen eztabaidatzen da bere funtzioekin loturarik ez duten ekintzetan.",
+    "simple": "Talde bateko kapitainak guztiek bezalako arau berdinak jarraitu beharko lituzkeen galdetzea bezala da, ala arau bereziak izan.",
+    "category": "Erakundeak",
+    "color": "#DC2626"
+  },
+  {
+    "id": 40,
+    "text": "Nekazaritzak ekologikoagoa izan behar du nahiz eta produkzioa jaitsi.",
+    "html": "Nekazaritzak ekologikoagoa izan behar du nahiz eta produkzioa jaitsi.",
+    "explanation": "Nekazaritza-produkzioak metodo jasangarriagoak eta ingurumenarekiko errespetuzkoagoak hartzen joan behar duen eztabaidatzen da, nahiz eta horrek epe laburrean errendimenduak murriztu.",
+    "simple": "Gauza asko landatzea produktu kimikoak erabiliz, edo gutxiago landatzea baina lurra eta intsektuak kaltetu gabe aukeratzea bezala da.",
+    "category": "Nekazaritza eta Landa",
+    "color": "#65A30D"
+  },
+  {
+    "id": 41,
+    "text": "Otsoa eta babestutako beste espezie batzuk ehizatu ahal izan behar dira abereak babesteko.",
+    "html": "Otsoa eta babestutako beste espezie batzuk ehizatu ahal izan behar dira abereak babesteko.",
+    "explanation": "2025ean EBk otsoaren babesa jaitsi zuen, eta Espainiako lege batek babestutako espezieen zerrendatik atera zuen Duero ibaiaren iparraldean; han, autonomia-erkidegoek berriro baimendu dezakete haren kontrola. Duero ibaiaren hegoaldean babestuta jarraitzen du, eta auzitegi batek lege hori Konstituzio Auzitegira eraman du. Eztabaidatzen da otsoa eta babestutako beste espezie batzuk ehizatu ahal izan behar diren abereak babesteko, batez ere abeltzaintza estentsiboan, ala haien babesari eutsi eta abeltzainei kalteak ordaindu behar zaizkien.",
+    "simple": "Batzuetan artzainen ardiak erasotzen dituzten basoko animaliak ehizatu ahal izan beharko liratekeen ala babestu behar diren erabakitzea bezala da.",
+    "category": "Nekazaritza eta Landa",
+    "color": "#65A30D"
+  },
+  {
+    "id": 42,
+    "text": "Europar Batasunak botere gehiago izan beharko luke estatu kideen gainean.",
+    "html": "Europar Batasunak botere gehiago izan beharko luke estatu kideen gainean.",
+    "explanation": "EBk integrazio handiagora (federalismoa) aurrera egin beharko lukeen eztabaidatzen da eskumen komunak gehiagorekin, ala Estatuek beren burujabetza nazionala mantendu behar duten.",
+    "simple": "Eskolako arauak zure klaseak bakarrik jartzen dituen ala auzoko eskola guztientzat balio duten arau orokorrak dauden erabakitzea bezala da.",
+    "category": "Europa eta Mundua",
+    "color": "#2563EB"
+  },
+  {
+    "id": 43,
+    "text": "Espainiak Europako arauak baztertu ahal izan beharko lituzke bere interesak kaltetzen dituztenean.",
+    "html": "Espainiak Europako arauak baztertu ahal izan beharko lituzke bere interesak kaltetzen dituztenean.",
+    "explanation": "Legeria nazionalak zuzenbide europarraren gainetik egon behar duen galdetzen da, Estatuaren interes orokorra eragiten duten gai jakin batzuetan.",
+    "simple": "Zure klaseak eskolako arauak saltatu ditzakeen galdetzea bezala da, zuei bidezkooak ez direla uste duenean.",
+    "category": "Europa eta Mundua",
+    "color": "#2563EB"
+  },
+  {
+    "id": 44,
+    "text": "Europako ingurumen-murrizketak Espainiako ekonomiari kalte egiten diote.",
+    "html": "Europako ingurumen-murrizketak Espainiako ekonomiari kalte egiten diote.",
+    "explanation": "Itun Berde Europarraren arauek, klima-aldaketaren aurka borrokatzeko diseinatutakoak, Espainiako nekazaritza, industria edo automozio bezalako sektoreetarako zama gehiegizkoa diren eztabaidatzen da.",
+    "simple": "Eskolan patioa zaintzeko arauak jartzen dituztenean bezala da, baina ume batzuek nahi bezala jolasten ez uzten dietela esaten dute.",
+    "category": "Europa eta Mundua",
+    "color": "#2563EB"
+  },
+  {
+    "id": 57,
+    "text": "Espainiak Ukrainari laguntza militarra bidaltzen jarraitu beharko luke.",
+    "html": "Espainiak Ukrainari laguntza militarra bidaltzen jarraitu beharko luke.",
+    "explanation": "2022ko otsaileko Errusiaren inbasioaz geroztik, Espainiak, EBko herrialde gehienek bezala, armak, munizioa eta material militarra bidaltzen dizkio Ukrainari, baita laguntza humanitarioa eta ekonomikoa ere: 2022tik 2026ra bitartean 3.800 milioi euro inguru konprometitu ditu laguntza militarrean, horietatik 1.000 2026rako. 2026ko urrian gerrak su-etenik gabe jarraitzen du, eta Estatu Batuek bultzatutako negoziazioek ez dute akordiorik lortu. Eztabaidatzen da laguntza militar horri eutsi behar zaion ala laguntza humanitariora mugatu eta bake-negoziazio bat bultzatu behar den.",
+    "simple": "Bizilagun handi bat indarrez sartzen bada txikiago baten etxean, txikiari defendatzeko gauzak eman beharko genizkioke, ala sendatzen lagundu eta hitz egin dezatela eskatu bakarrik?",
+    "category": "Europa eta Mundua",
+    "color": "#2563EB"
+  },
+  {
+    "id": 58,
+    "text": "Espainiak NATOtik irten beharko luke.",
+    "html": "Espainiak NATOtik irten beharko luke.",
+    "explanation": "Espainia 1982tik dago NATOn, Europako eta Ipar Amerikako aliantza militarrean, eta 1986ko erreferendumean bertan jarraitzearen aldeko «baiak» irabazi zuen. 2025ean aliatuek 2035erako BPGaren % 5era iristea adostu zuten defentsan eta segurtasunean; Espainiak, % 2 inguru gastatzen duenak, dio bere konpromisoak bete ditzakeela zifra horretara iritsi gabe. Alderdi batzuek irtetea proposatzen dute, eta Europako defentsa propio baten edo neutraltasunaren aldeko apustua egitea; beste batzuek herrialdearen segurtasun-berme nagusitzat jotzen dute.",
+    "simple": "Lagun talde bat bezala da: haietako bati norbaitek eraso egiten badio, elkar defendatzeko konpromisoa hartzen dute. Taldean jarraitzen dugu ala geure kabuz joaten gara?",
+    "category": "Europa eta Mundua",
+    "color": "#2563EB"
+  }
+]

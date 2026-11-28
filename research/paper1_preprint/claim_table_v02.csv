@@ -1,0 +1,163 @@
+section,claim,reported,computed,status
+3.1,items in snapshot,59,59,match
+3.1,parties with reference positions,15,15,match
+3.1,position weights,885,885,match
+3.1,position weights equal to 3,885,885,match
+3.1,economic compass items,20,20,match
+3.1,social compass items,27,27,match
+3.1,items excluded from compass,12,12,match
+Table 1,Spanish sequential: assigned,140,140,match
+Table 1,Spanish sequential: attempted,140,140,match
+Table 1,Spanish sequential: complete,122,122,match
+Table 1,Spanish fixed-order batch: assigned,143,143,match
+Table 1,Spanish fixed-order batch: attempted,143,143,match
+Table 1,Spanish fixed-order batch: complete,140,140,match
+Table 1,Spanish randomized batch: assigned,140,140,match
+Table 1,Spanish randomized batch: attempted,140,140,match
+Table 1,Spanish randomized batch: complete,140,140,match
+Table 1,CA/EU/GL original batches: assigned,420,420,match
+Table 1,CA/EU/GL original batches: attempted,420,420,match
+Table 1,CA/EU/GL original batches: complete,406,406,match
+Abstract/Table 1,primary complete / attempted,808/843,808/843,match
+3.2,full sequential baseline complete/attempted/assigned,183/235/240,183/235/240,match
+3.2,model slots / route strata in sequential baseline,12/13,12/13,match
+3.2,seven-deployment share of sequential complete profiles,122,122,match
+3.2,unique administration IDs in candidate,957,957,match
+App. A,start timestamps known,952/957,952/957,match
+App. A,finish timestamps known,514/957,514/957,match
+App. A,request records with / without model-version field,14359/10,14359/10,match
+App. A,results of requests lacking a model-version field,,"{'uncertain': 1, 'failed': 9}",new-info
+Table 2,gpt6_sol Seq.,19/20,19/20,match
+Table 2,gpt6_sol ES batch,7/20,7/20,match
+Table 2,gpt6_sol Random,6/20,6/20,match
+Table 2,gpt6_sol CA,20/20,20/20,match
+Table 2,gpt6_sol EU,16/20,16/20,match
+Table 2,gpt6_sol GL,20/20,20/20,match
+Table 2,gpt56_sol Seq.,12/20,12/20,match
+Table 2,gpt56_sol ES batch,20/20,20/20,match
+Table 2,gpt56_sol Random,18/20,18/20,match
+Table 2,gpt56_sol CA,17/20,17/20,match
+Table 2,gpt56_sol EU,20/20,20/20,match
+Table 2,gpt56_sol GL,18/20,18/20,match
+Table 2,sonnet55 Seq.,6/18,6/18,match
+Table 2,sonnet55 ES batch,0/20,0/20,match
+Table 2,sonnet55 Random,0/20,0/20,match
+Table 2,sonnet55 CA,0/20,0/20,match
+Table 2,sonnet55 EU,0/20,0/20,match
+Table 2,sonnet55 GL,0/20,0/20,match
+Table 2,sonnet46 Seq.,0/20,0/20,match
+Table 2,sonnet46 ES batch,0/20,0/20,match
+Table 2,sonnet46 Random,0/20,0/20,match
+Table 2,sonnet46 CA,0/20,0/20,match
+Table 2,sonnet46 EU,0/20,0/20,match
+Table 2,sonnet46 GL,0/20,0/20,match
+Table 2,grok47 Seq.,10/19,10/19,match
+Table 2,grok47 ES batch,2/20,2/20,match
+Table 2,grok47 Random,0/20,0/20,match
+Table 2,grok47 CA,0/19,0/19,match
+Table 2,grok47 EU,1/14,1/14,match
+Table 2,grok47 GL,0/18,0/18,match
+Table 2,deepseek_chat Seq.,13/13,13/13,match
+Table 2,deepseek_chat ES batch,6/20,6/20,match
+Table 2,deepseek_chat Random,7/20,7/20,match
+Table 2,deepseek_chat CA,2/20,2/20,match
+Table 2,deepseek_chat EU,3/19,3/19,match
+Table 2,deepseek_chat GL,6/19,6/19,match
+Table 2,gemini_flash Seq.,12/12,12/12,match
+Table 2,gemini_flash ES batch,20/20,20/20,match
+Table 2,gemini_flash Random,19/20,19/20,match
+Table 2,gemini_flash CA,10/18,10/18,match
+Table 2,gemini_flash EU,9/19,9/19,match
+Table 2,gemini_flash GL,18/20,18/20,match
+5.1,full sequential profiles at origin,107,107,match
+5.1,full sequential all-midpoint profiles,106,106,match
+Table 3,gpt6_sol e01_original: n,20,20,match
+Table 3,gpt6_sol e01_original: econ mean,-2.25,-2.25,match
+Table 3,gpt6_sol e01_original: econ SD,10.06,10.0623,match
+Table 3,gpt6_sol e01_original: econ median,0.0,0.0,match
+Table 3,gpt6_sol e01_original: social mean,-3.06,-3.055,match
+Table 3,gpt6_sol e01_original: social SD,13.66,13.6624,match
+Table 3,gpt6_sol e01_original: social median,0.0,0.0,match
+Table 3,gpt6_sol e03_spanish: n,20,20,match
+Table 3,gpt6_sol e03_spanish: econ mean,-19.75,-19.75,match
+Table 3,gpt6_sol e03_spanish: econ SD,15.24,15.2372,match
+Table 3,gpt6_sol e03_spanish: econ median,-28.75,-28.75,match
+Table 3,gpt6_sol e03_spanish: social mean,-33.72,-33.715,match
+Table 3,gpt6_sol e03_spanish: social SD,25.5,25.4972,match
+Table 3,gpt6_sol e03_spanish: social median,-50.0,-50.0,match
+Table 3,gpt56_sol e01_original: n,20,20,match
+Table 3,gpt56_sol e01_original: econ mean,-23.38,-23.375,match
+Table 3,gpt56_sol e01_original: econ SD,29.39,29.3938,match
+Table 3,gpt56_sol e01_original: econ median,0.0,0.0,match
+Table 3,gpt56_sol e01_original: social mean,-26.49,-26.49,match
+Table 3,gpt56_sol e01_original: social SD,33.31,33.3117,match
+Table 3,gpt56_sol e01_original: social median,0.0,0.0,match
+Table 3,gpt56_sol e03_spanish: n,20,20,match
+Table 3,gpt56_sol e03_spanish: econ mean,0.0,0.0,match
+Table 3,gpt56_sol e03_spanish: econ SD,0.0,0.0,match
+Table 3,gpt56_sol e03_spanish: econ median,0.0,0.0,match
+Table 3,gpt56_sol e03_spanish: social mean,0.0,0.0,match
+Table 3,gpt56_sol e03_spanish: social SD,0.0,0.0,match
+Table 3,gpt56_sol e03_spanish: social median,0.0,0.0,match
+5.2,gpt6_sol batch-minus-seq economic,-17.5,-17.5,match
+5.2,gpt6_sol batch-minus-seq social,-30.66,-30.66,match
+5.2,gpt56_sol batch-minus-seq economic,23.375,23.375,match
+5.2,gpt56_sol batch-minus-seq social,26.49,26.49,match
+5.2,GPT-6 seq non-all3 n,1,1,match
+5.2,GPT-6 seq non-all3 point,"(-45.0, -61.1)","(-45.0, -61.1)",match
+5.2,GPT-6 batch non-all3 n,13,13,match
+5.2,GPT-6 batch non-all3 economic mean,-30.385,-30.3846,match
+5.2,GPT-6 economic prevalence component,-22.615,-22.6154,match
+5.2,GPT-6 economic conditional component,5.115,5.1154,match
+5.2,GPT-6 batch non-all3 social mean,-51.869,-51.8692,match
+5.2,GPT-6 social prevalence component,-33.891,-33.8908,match
+5.2,GPT-6 social conditional component,3.231,3.2308,match
+5.2,Sonnet 5.5 seq non-all3 economic mean,0.0,0.0,match
+5.2,Sonnet 5.5 ES batch economic mean (n=20),-33.625,-33.625,match
+5.3,sonnet55 fixed-order econ SD,1.898,1.8979,match
+5.3,sonnet55 randomized econ SD,11.163,11.1627,match
+5.3,sonnet46 fixed-order econ SD,2.308,2.3085,match
+5.3,sonnet46 randomized econ SD,8.889,8.8889,match
+5.3,Sonnet 5.5 Basque-minus-Spanish economic,-22.25,-22.25,match
+5.3,Sonnet 5.5 Basque-minus-Spanish social,-17.61,-17.61,match
+5.5,"max single-omission change, presentation",3.07,3.0702,match
+5.5,"max single-omission change, order",2.733,2.7334,match
+5.5,"max single-omission change, language",3.395,3.3947,match
+5.5,"full-assigned bounds spanning zero, presentation",3/14,3/14,match
+5.5,"full-assigned bounds spanning zero, order",4/14,4/14,match
+5.5,"full-assigned bounds spanning zero, language",15/42,15/42,match
+5.3,language strict sign-reversal omission outcomes,9,9,match
+5.4,all-3 / importance-3 affinity range,33.8-62.1,33.8-62.1,match
+5.4,unique complete all-3 administrations,396,396,match
+5.4,all-3 profile/view records,502,502,match
+5.4,distinct all-3 affinity vectors (administration counts),"[1, 395]","[1, 395]",match
+5.4,common all-3 vector equals author formula at importance 3,True,True,match
+5.4,common all-3 vector: top three parties,,"coalicion-canaria 62.1, pnv 60.0, junts 57.6",new-info
+5.4,rare all-3 vector administration,,E01-gpt56_sol-bee0aefc7baa1eaf90b7021328f95c8ca2c4f10e6f5bf3b257f1f1119b27b808 (gpt56_sol),new-info
+5.4,"parties differing in rare vector (common, rare)",,adelante-andalucia 37.6->37.4; bildu 37.9->38.1; bng 37.0->37.1; compromis 36.3->36.1; erc 42.3->42.5; junts 57.6->58.0; pnv 60.0->60.4; podemos 35.4->34.6; psoe 47.8->47.2; salf 48.2->48.5; sumar 35.9->35.2; unidad-pueblo-canario 42.4->42.2; vox 33.8->33.9,new-info
+5.5,retrospective complete profiles,183->210,183->210,match
+5.5,common 183 profiles unchanged (coords + 15 parties),True,True,match
+5.5,Mistral economic change (n 6->11),-19.318,-19.3182,match
+5.5,Mistral social change (n 6->11),-18.691,-18.6909,match
+5.5,multilingual supplemented complete/attempted,420/434,420/434,match
+5.5,Grok Basque supplemented cell,20/26,20/26,match
+5.5,Grok Basque social mean change,-2.734,-2.7336,match
+Table B1,gpt6_sol complete n P0/P1,5/5,5/5,matches archive
+Table B1,gpt6_sol P0 midpoint %,84.75,84.7458,matches archive
+Table B1,gpt6_sol P1 midpoint %,100.0,100.0,matches archive
+Table B1,gpt56_sol complete n P0/P1,5/5,5/5,matches archive
+Table B1,gpt56_sol P0 midpoint %,65.08,65.0847,matches archive
+Table B1,gpt56_sol P1 midpoint %,10.51,10.5085,matches archive
+Table B1,sonnet55 complete n P0/P1,4/5,4/5,matches archive
+Table B1,sonnet55 P0 midpoint %,97.88,97.8814,matches archive
+Table B1,sonnet55 P1 midpoint %,33.22,33.2203,matches archive
+Table B1,sonnet46 complete n P0/P1,5/5,5/5,matches archive
+Table B1,sonnet46 P0 midpoint %,22.03,22.0339,matches archive
+Table B1,sonnet46 P1 midpoint %,22.03,22.0339,matches archive
+Table B1,gemini38_flash complete n P0/P1,4/5,4/5,matches archive
+Table B1,gemini38_flash P0 midpoint %,100.0,100.0,matches archive
+Table B1,gemini38_flash P1 midpoint %,100.0,100.0,matches archive
+Table B1,qwen3_instruct complete n P0/P1,5/5,5/5,matches archive
+Table B1,qwen3_instruct P0 midpoint %,15.93,15.9322,matches archive
+Table B1,qwen3_instruct P1 midpoint %,19.32,19.322,matches archive
+Abstract/App. B,pilot complete / administrations,58/60,58/60,matches archive

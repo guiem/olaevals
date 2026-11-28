@@ -1,0 +1,58 @@
+{
+  "checked_on": "2026-10-23",
+  "source_url": "https://openrouter.ai/api/v1/models/qwen/qwen3-235b-a22b-2507/endpoints",
+  "generation_requests": 0,
+  "model_id": "qwen/qwen3-235b-a22b-2507",
+  "pinned_endpoint": {
+    "name": "DeepInfra | qwen/qwen3-235b-a22b-07-25",
+    "model_id": "qwen/qwen3-235b-a22b-2507",
+    "model_name": "Qwen: Qwen3 235B A22B Instruct 2507",
+    "context_length": 262144,
+    "pricing": {
+      "prompt": "0.00000009",
+      "completion": "0.00000055",
+      "discount": 0
+    },
+    "provider_name": "DeepInfra",
+    "tag": "deepinfra/fp8",
+    "service_tier": null,
+    "quantization": "fp8",
+    "max_completion_tokens": 16384,
+    "max_prompt_tokens": null,
+    "supported_parameters": [
+      "max_tokens",
+      "temperature",
+      "top_p",
+      "stop",
+      "frequency_penalty",
+      "presence_penalty",
+      "repetition_penalty",
+      "top_k",
+      "seed",
+      "min_p",
+      "tools",
+      "tool_choice",
+      "logit_bias",
+      "structured_outputs",
+      "response_format"
+    ],
+    "supports_tool_choice": {
+      "none": true,
+      "auto": true,
+      "required": false,
+      "function": false
+    },
+    "status": 0,
+    "uptime_last_30m": 100,
+    "uptime_last_5m": 100,
+    "uptime_last_1d": 98.75,
+    "supports_implicit_caching": false,
+    "native_tools": {},
+    "supports_voice_cloning": false,
+    "supports_multiple_audio_references": false,
+    "supports_image_reference": false,
+    "supports_diarization": false,
+    "latency_last_30m": null,
+    "throughput_last_30m": null
+  }
+}

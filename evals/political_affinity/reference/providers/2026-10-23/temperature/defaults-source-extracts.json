@@ -1,0 +1,31 @@
+{
+  "checked_on": "2026-10-23",
+  "generation_requests": 0,
+  "mistral": {
+    "source_url": "https://docs.mistral.ai/openapi.yaml",
+    "source_sha256": "0a8661df8379c4ba3f69a66fc61e447a2bd247bd6639d459d9b6683faea1f9d9",
+    "schema_path": "components.schemas.ChatCompletionRequest.properties.temperature",
+    "temperature": {
+      "anyOf": [
+        {
+          "type": "number",
+          "maximum": 1.5,
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Temperature",
+      "description": "What sampling temperature to use, we recommend between 0.0 and 0.7. Higher values like 0.7 will make the output more random, while lower values like 0.2 will make it more focused and deterministic. We generally recommend altering this or `top_p` but not both. The default value varies depending on the model you are targeting. Call the `/models` endpoint to retrieve the appropriate value."
+    }
+  },
+  "xai": {
+    "sdk_version": "1.20.0",
+    "source_module": "xai_sdk.chat",
+    "source_sha256": "2802197f8243970935f237178c04ae57f62e3d012ef71e5bdb8789239039dc1b",
+    "default_evidence": "SDK telemetry initializes gen_ai.request.temperature = 1.0 with a comment identifying server defaults. This is source evidence, not live model-specific confirmation.",
+    "range_evidence": "ChatBase.create documents temperature between 0 and 2; the argument defaults to None.",
+    "default_excerpt": "        # Initialize optional fields to their default values (as set server-side).\n        # Override with user-set values only if they are provided by the user.\n        attributes[\"gen_ai.request.frequency_penalty\"] = 0.0\n        attributes[\"gen_ai.request.presence_penalty\"] = 0.0\n        attributes[\"gen_ai.request.temperature\"] = 1.0\n        attributes[\"gen_ai.request.parallel_tool_calls\"] = True\n        attributes[\"gen_ai.request.store_messages\"] = False\n        attributes[\"gen_ai.request.use_encrypted_content\"] = False\n\n        attributes[\"gen_ai.request.logprobs\"] = self._proto.logprobs\n\n"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "afinidad-politica-test-2026-10-21.json",
+  "source_sha256": "3421479a5027c06cf2af0dde187d21342fcb4724aabb5a52cd9a73e10791f80a",
+  "provenance": "Author export supplied by Fadrique García Font to the project owner; received file provided for import on 2026-10-21.",
+  "version": "2026-10-21",
+  "last_content_change": "2026-10-19",
+  "app_commit": "4f8642c",
+  "license": "CC-BY-NC-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "attribution": "Afinidad Política (https://afinidadpolitica.es)",
+  "source_transformation": "None: the source file is retained byte-for-byte.",
+  "permission_record": "License embedded in source JSON; author email quoted by project owner also explicitly permits publication."
+}

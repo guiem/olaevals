@@ -1,0 +1,16 @@
+{
+  "attempted": 952,
+  "base_ids": 957,
+  "candidate_csv_frontend_task03_task04_reconciled": true,
+  "candidate_writes": "denied by audit hook",
+  "group_count": 89,
+  "independent_path": "statistics.mean/stdev/median/quantiles inclusive",
+  "inference_executed": false,
+  "maximum_absolute_error": 1.4210854715202004e-14,
+  "memberships": 1631,
+  "network": "denied by audit hook",
+  "profile_view_rows": 1197,
+  "scalar_comparisons": 14709,
+  "status": "passed",
+  "tolerance": 1e-11
+}

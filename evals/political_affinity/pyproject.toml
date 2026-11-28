@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "olaevals-political-affinity"
+version = "0.1.0"
+description = "Experimental Political Affinity dataset and reference scoring for Inspect AI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "Apache-2.0 AND CC-BY-NC-4.0"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = ["inspect_ai>=0.3.283,<0.4"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=2.1.0,<3"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+political_affinity = ["data/*.json", "data/*.jsonl", "data/*.md"]
