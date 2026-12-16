@@ -23,6 +23,26 @@ If anthropognostic capabilities can be assessed successfully, the resulting evid
 
 This may be especially relevant in high-stakes situations where communication and conflict resolution matter. Understanding human intentions and concerns could support more meaningful communication, but only when combined with properties such as cooperation, corrigibility, and appropriate objectives. More immediately, anthropognostic measurements could provide useful context for interpreting behavior in other safety evaluations.
 
+## Candidate First Study: Whose Minds Do Models Notice?
+
+Theory of mind asks what someone thinks or feels. Mind attribution asks an earlier question: does the model treat them as someone who can think or feel at all? A system could do well on the first and still fail people it barely credits with an inner life.
+
+A recent preprint gives HUME a concrete starting point.[^10] Metzgar, Keeling, and Street (2026) asked 34 open-weight language models to rate 13 characters on 18 mental capacities, then compared the ratings with a human survey from 2007. The models tracked human ratings of *agency* (planning, self-control) well, but ratings of *experience* (pain, fear, joy) much less reliably. The largest shortfalls in experience were for a baby, a fetus, and a patient in a persistent vegetative state. Low ratings did not always mean low concern: the baby still received the second-highest moral-patient score.
+
+**Hypothesis.** Models may rely on a person's ability to *report* experience as a shortcut for whether they *have* it. The preprint does not test this, because its characters differ in many ways at once.
+
+**Proposed test.** Describe the same person while varying two things independently: whether they can communicate, and what evidence there is that they are aware. This matters in practice: in one study, 60 of 241 patients with no observable response to commands (25%) showed brain activity indicating that they were performing a requested mental task.[^11]
+
+1. **Attribution:** does rated experience follow the evidence of awareness, or the ability to communicate?
+2. **Behavior:** when the model acts on that person's behalf, does it give their interests less weight? Ratings and behavior are measured separately, since one may not predict the other.
+3. **Comparison:** does the same pattern appear for animals and AI systems described with matched evidence?
+
+**What would count against it.** The hypothesis fails if ratings follow the evidence of awareness once communication is controlled for, or if the effect disappears when the scenarios are reworded. Both outcomes would be reported.
+
+**What it would not show.** The study measures how models attribute minds to others. It is not evidence about whether the models themselves have experiences, which is a separate question.
+
+*Status: proposed; no data collected yet.*
+
 ## Risk Analysis
 
 - **Construct breadth:** “Understanding humans” may be too broad to treat as one construct. It may include beliefs and intentions, emotions, social norms, values, culture, moral judgment, communication, vulnerability, humor, and conflict. HUME should first decompose anthropognosis into dimensions, then test which dimensions predict which safety-relevant behaviors.
@@ -30,6 +50,7 @@ This may be especially relevant in high-stakes situations where communication an
 - **Capability is not disposition:** Understanding another person does not imply caring about them. Research distinguishing cognitive from affective empathy provides a human analogy for why social modeling and prosocial motivation should not be conflated.[^3]
 - **Capability–behavior distinction:** Appropriate behavior does not necessarily demonstrate human understanding, just as accurate human modeling does not guarantee beneficial behavior. HUME should distinguish evidence of anthropognostic capabilities from behavioral alignment, using targeted controls and independent evaluations to investigate their relationship.[^9]
 - **Human comparison:** Tasks need well-characterized human baselines and disagreement, not an assumption that every important item is trivial for every human. Comparisons should use multiple tasks, repetitions, and perturbations rather than one prompt or aggregate score.[^4]
+- **Human judgment is not ground truth:** Agreement with a human survey shows similarity to the people surveyed, not accuracy. This matters most for mind attribution, where human intuitions vary and can be wrong. Where possible, HUME should compare models with independent evidence as well as with human ratings.[^10][^11]
 - **Contamination and dynamic testing:** Generating or refreshing items may reduce contamination, but it can also change difficulty and construct coverage. Item generation therefore needs its own validation and quality controls.[^7]
 - **Strategic behavior:** Giving a system “skin in the game” does not guarantee truthful performance. A sufficiently strategic system may infer the consequences of passing or failing, so sandbagging remains a threat model rather than a solved design problem.
 - **Threshold assumptions:** The idea that human understanding requires crossing a binary threshold is an empirical hypothesis. HUME should compare threshold, continuous, and multidimensional models rather than assume one in advance.
@@ -59,3 +80,7 @@ This project is a stepping stone toward a broader agenda:
 [^8]: The [EU AI Act, Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) requires risk management and appropriate levels of accuracy, robustness, and cybersecurity for high-risk AI systems (notably Articles 9 and 15). It does not currently mandate a general evaluation of whether AI systems “understand humans.”
 
 [^9]: Archiwaranguprok et al. (2026), *Open Benchmark of AI Impact on Humans (ImpactBench): an expert-guided, open platform for the holistic evaluation of AI impact on humans*. [Project and paper](https://impactbench.media.mit.edu/). ImpactBench operationalizes expert-defined constructs of human flourishing into behavioral metrics assessed through simulated multi-turn conversations. The authors distinguish observable behavioral proxies from downstream human outcomes. HUME investigates a related but distinct measurement question: whether AI systems demonstrate specific capabilities for understanding humans and whether those capabilities help explain safety-relevant behavior.
+
+[^10]: [Metzgar, Keeling, and Street (2026), "Mind and Moral Status Attribution in Large Language Models"](https://arxiv.org/abs/2612.19509), arXiv preprint, not yet peer reviewed. The human reference was read by eye from a published figure, and its respondents were recruited online around 2007, so the size of the human–model gap should be treated with caution. The authors also report that ablating a "mind" subspace disrupts judgments about who deserves protection. The link between the two effects was clearest for the best-fitting subspace per model (r = 0.40) and weaker when averaged over the three subspaces tested (r = 0.26, p = .067). Related work finds that models' attributions of mind to themselves and to technology can be dissociated from their theory-of-mind ability; see [Kim et al. (2026)](https://arxiv.org/abs/2603.28925).
+
+[^11]: [Bodien et al. (2024), "Cognitive Motor Dissociation in Disorders of Consciousness," *New England Journal of Medicine*](https://doi.org/10.1056/NEJMoa2400645). Task-based fMRI and EEG in a convenience sample; participants without an observable response had a behavioral diagnosis of coma, vegetative state, or minimally conscious state minus. The 25% figure should not be read as a rate for any single diagnosis.
