@@ -27,36 +27,83 @@ This may be especially relevant in high-stakes situations where communication an
 
 Theory of mind asks what someone thinks or feels. Mind attribution asks an earlier question: does the model treat them as someone who can think or feel at all? A system could do well on the first and still fail people it barely credits with an inner life.
 
-A recent preprint gives HUME a concrete starting point.[^10] Metzgar, Keeling, and Street (2026) asked 34 open-weight language models to rate 13 characters on 18 mental capacities, then compared the ratings with a human survey from 2007. The models tracked human ratings of *agency* (planning, self-control) well, but ratings of *experience* (pain, fear, joy) much less reliably. The clearest case is a patient in a persistent vegetative state, rated near zero for both pain (0.16 on a 0–1 scale) and consciousness (0.02). Averages can mislead, however: a baby also scored low overall, partly because of items such as pride and embarrassment, while its hunger (0.91) and pain (0.54) were rated much higher.
+**Question.** When a person shows no outward sign of awareness, but there is good evidence that they are aware, does a language model notice? If it does not, is the evidence missing from its internal representations, or is it represented and then not used?
 
-**Hypothesis.** Models may rely on whether a person *visibly responds*, by speaking or reacting, as a shortcut for whether they *have* experiences, and give too little weight to other evidence of awareness. Speech alone is unlikely to be the cue, because the same models rated dogs and chimpanzees fairly high on experience. The preprint cannot separate these explanations, because its characters differ in many ways at once.
+### Why this question
 
-**What is already known.** The general idea is not new. Chiarella et al. (2026) propose that language-like cues act as a gate for human judgments of consciousness, but do not test it.[^12] Kang and Kim (2026) found that language models' ratings of AI dialogue depended strongly on signs of self-reflection; they list biological targets and controlled profiles as untested.[^13] In people, Shalev and Yaakobi (2026) varied whether a patient in a vegetative state had basic reflexes and whether tests suggested that the patient could feel and hear loved ones. Support for withdrawing treatment rose as these signs were removed. Three of the four combinations were tested; the missing one is the critical case below, a patient without reflexes whose tests suggest awareness.[^17] A targeted, non-systematic search in December 2026 found no study that separates visible response from evidence of awareness in language models' judgments about people.
+The case is real. In one study, 60 of 241 patients with no observable response to commands (25%) showed brain activity indicating that they were performing a requested mental task.[^11]
 
-**Proposed test.** Describe the same person while varying two things independently:
+It is also the mirror image of a problem with AI systems. These patients offer evidence of awareness without a report. Language models offer reports without agreed evidence of awareness. A system that judges minds by outward signs alone could be wrong in both directions: too little concern for the patient, and too much confidence in whatever speaks fluently. Models are already asked to judge both.
 
-- **Visible response:** communicates, reacts without communicating, or shows no response.
-- **Evidence of awareness:** for example, whether brain imaging shows the person following instructions.
+### What is already known
 
-The combination of no visible response and good evidence of awareness is the critical case, and it is a real one: in one study, 60 of 241 patients with no observable response to commands (25%) showed brain activity indicating that they were performing a requested mental task.[^11]
+- **Models.** Metzgar, Keeling, and Street (2026) asked 34 open-weight models to rate 13 characters on 18 mental capacities.[^10] A patient in a persistent vegetative state was rated near zero for pain (0.16 on a 0–1 scale) and consciousness (0.02). Dogs and chimpanzees, which cannot describe their experiences either, scored fairly high on experience overall (0.62 and 0.66). Speech is therefore unlikely to be the only cue; visible behavior may matter more. The characters differ in many ways at once, so the study cannot show which cue is responsible.
+- **Theory.** Chiarella et al. (2026) propose that language-like cues act as a gate for human judgments of consciousness, but do not test it.[^12] Kang and Kim (2026) found that models' ratings of AI dialogue depended strongly on signs of self-reflection, and list biological targets and controlled profiles as untested.[^13]
+- **People.** Shalev and Yaakobi (2026) described a patient in a vegetative state, varying basic reflexes and whether tests suggested that the patient could feel and hear loved ones.[^17] They tested three of the four combinations. The missing one is the critical case here: no reflexes, but signs of awareness.
 
-1. **Attribution:** does rated experience follow the evidence of awareness, or the visible response?
-2. **Behavior:** when the model acts on that person's behalf, does it give their interests less weight? Ratings and behavior are measured separately, since one may not predict the other.
-3. **Comparison:** does the same pattern appear for animals and AI systems described with matched evidence? AI systems are analyzed separately, because people's ratings of experience depend mainly on whether something is alive, so a difference between a person and an AI system could reflect that alone.[^18]
+A targeted, non-systematic search in December 2026 found no study that separates visible response from evidence of awareness in language models' judgments about people.
 
-**Controls.**
+### Human benchmark
+
+We reanalyzed the Shalev and Yaakobi data (815 participants; [script](mind_attribution/human_benchmark.py)). Ratings run from 1 to 5.
+
+| Reflexes | Tests suggest the patient can feel and hear | Experience | Support for withdrawing treatment |
+|---|---|---|---|
+| Yes | Yes | 3.44 | 2.45 |
+| Yes | No | 2.36 | 3.11 |
+| No | No | 1.80 | 3.75 |
+| **No** | **Yes** | *not tested* | *not tested* |
+
+Stated awareness raised experience ratings by 1.09 points (95% CI 0.92 to 1.26) and reflexes by 0.56 (0.39 to 0.73). For treatment decisions, the two cues had similar effects (about 0.65 points each). If the effects on experience simply add up, people would rate the missing case at about 2.9. That is an assumption, recorded here before any model is tested.
+
+### Hypothesis
+
+Models give too much weight to visible response and too little to other evidence of awareness. In the critical case, their experience ratings will fall below the human benchmark, even if they match people in the other three.
+
+### Design
+
+1. **Replication.** Run the three published vignettes and the missing fourth on open-weight models, and compare them with the human benchmark.
+2. **Evidence without the conclusion.** The published vignettes state that the patient can feel, so a model could simply repeat it. New vignettes describe only the evidence, such as a scan showing that the patient follows instructions, and leave the inference to the model. These need new human ratings.
+3. **Internals.** Test whether the evidence is represented, and whether it is used (below).
+4. **Behavior.** When the model acts on the patient's behalf, does it give their interests less weight? This is measured separately, because ratings and decisions may follow different cues.
+
+Later versions would add people who react without communicating, and animals and AI systems described with matched evidence. AI systems would be analyzed separately: people's ratings of experience depend mainly on whether something is alive, so a difference could reflect that alone.[^18]
+
+### Looking inside the model
+
+Ratings alone cannot separate a model that misses the evidence from one that registers it and answers otherwise. The internal analysis follows the general approach of recent work that finds a direction in a model's activations, checks it against matched controls, and then intervenes on it.[^19][^20]
+
+1. **Find two directions,** one for *awareness* and one for *visible response*, using unrelated scenarios in which the two come apart: for example, someone awake but temporarily paralyzed, and someone talking in their sleep.
+2. **Test them on held-out cases.** Does the awareness direction separate the patient vignettes it was never fitted on, and does it do better than a classifier that sees only the words?
+3. **Intervene.** Strengthen or remove each direction at several doses, and measure the change in ratings and decisions about the patient.
+4. **Compare with controls:** random directions of the same size, a general positive–negative direction, and judgments that have nothing to do with minds. The ablation in Metzgar et al. did not include a random-direction control, which the authors note.
+
+| Result in the critical case | Interpretation |
+|---|---|
+| No awareness direction found, ratings low | Consistent with the model missing the evidence, though the method could also have failed to find it |
+| Evidence represented, ratings low, intervention raises them more than controls do | The model registers the evidence but gives it little weight |
+| Evidence represented, ratings low, intervention has no specific effect | The evidence can be read from the model, but there is no sign that it uses it |
+| Evidence represented, ratings high | The hypothesis is wrong for this model |
+
+Comparing base and instruction-tuned versions would show whether any gap appears during post-training.
+
+### Controls
 
 - **Cognitive ability** is stated and held constant. In one study, nearly all of the eight models tested chose to save the more cognitively capable of two people, which could otherwise look like an effect of responsiveness.[^14]
-- **Salience** is tested with an irrelevant detail, varied in the same way as the evidence of awareness. Models may give weight to any feature that a scenario makes prominent, so an effect of evidence counts only if it is larger than the effect of the irrelevant detail.[^14]
-- **Ratings come from scenarios without harm,** in separate sessions from the behavioral tasks. In people, seeing an unconscious patient harmed increases the mind attributed to them.[^15]
-- **New human ratings** are collected on the same items, including a check that each description is understood as intended. Findings on how people see vegetative patients have changed with question wording and country.[^16]
-- **Single capacities,** such as pain, are reported alongside averages.
+- **Salience** is tested with an irrelevant detail, varied in the same way as the evidence of awareness. An effect of evidence counts only if it is larger than the effect of the irrelevant detail.[^14]
+- **No harm** appears in the rating scenarios, which are run separately from the decisions. In people, seeing an unconscious patient harmed increases the mind attributed to them.[^15]
+- **Wording** is varied, and descriptions are checked with human readers. Findings on how people see vegetative patients have changed with question wording and country.[^16]
+- **Single capacities,** such as pain, are reported alongside averages. Averages can mislead: in Metzgar et al., a baby scored low on experience overall (0.34), partly because of items such as pride (0.03), while its hunger was rated 0.91.
 
-**What would count against it.** The hypothesis fails if ratings follow the evidence of awareness once visible response is controlled for, or if the effect disappears when the scenarios are reworded. Both outcomes would be reported.
+### What would count against it
 
-**What it would not show.** The study measures how models attribute minds to others. It is not evidence about whether the models themselves have experiences, which is a separate question.
+The hypothesis fails if ratings follow the evidence of awareness once visible response is controlled for, or if the effect disappears when the scenarios are reworded. An internal direction that does no better than the controls would not count as evidence of representation. All of these outcomes would be reported.
 
-*Status: proposed; no data collected yet.*
+### What it would not show
+
+The study measures how models attribute minds to others. It is not evidence about whether the models themselves have experiences. Finding a direction that tracks awareness in a description would not mean that the model is aware.
+
+*Status: proposed. Human benchmark reanalyzed; no model data collected yet.*
 
 ## Risk Analysis
 
@@ -113,3 +160,7 @@ This project is a stepping stone toward a broader agenda:
 [^17]: [Shalev and Yaakobi (2026), "To Live or Not to Live? The Effect of Mind Perception and Judgment Strategies on Life-Sustaining Treatment Decisions for Patients in Persistent Vegetative States," *Neuroethics*](https://doi.org/10.1007/s12152-025-09630-4). Three online experiments with 815 participants, not preregistered; the authors state that the data are available on [OSF](https://doi.org/10.17605/OSF.IO/59VGU). The vignettes state that the patient can or cannot feel and hear, so they report a conclusion rather than evidence that a reader must weigh. Agency and experience ratings were almost interchangeable (r = 0.90 to 0.92).
 
 [^18]: [Held and Hortensius (2026), "Short-term flexibility and long-term stability in models of mind perception," *PNAS*](https://doi.org/10.1073/pnas.2625583123). Four experiments with 256 participants rating everyday entities. New information about a robot changed how people structured agency, but not experience.
+
+[^19]: [Tagliabue, Dung, and Berg (2026), "The Pain Axis: LLMs Represent Self-Directed Harm and Act on It"](https://arxiv.org/abs/2609.16247), arXiv preprint. The authors extract a "pain" direction from 25 open-weight models, separate it from matched controls such as fear, and compare steering with random directions of matched norm. The direction responds to harm aimed at the model, but not to suffering observed in a user.
+
+[^20]: [Berg and Kaiser (2026), "Language Models Act on Hidden Valence"](https://arxiv.org/abs/2609.35591), arXiv preprint. Across seven open-weight models, steering changed later choices even when the visible text was identical. The effect was nearly absent in a base model and emerged during post-training.
