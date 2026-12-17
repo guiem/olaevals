@@ -45,7 +45,12 @@ A targeted, non-systematic search in December 2026 found no study that separates
 
 ### Human benchmark
 
-We reanalyzed the Shalev and Yaakobi data (815 participants; [script](mind_attribution/human_benchmark.py)). Ratings run from 1 to 5.
+We reanalyzed the Shalev and Yaakobi data (815 participants; [script](mind_attribution/human_benchmark.py)). Each person read one version of the story and answered two kinds of question:
+
+- **Experience:** how capable is this patient of feeling things such as pain, fear, or joy? (average of 11 items; 1 = not at all, 5 = definitely)
+- **Support for withdrawing treatment:** should life-sustaining treatment be withdrawn? (1 = highly disagree, 5 = highly agree)
+
+The table shows the average answers.
 
 | Reflexes | Tests suggest the patient can feel and hear | Experience | Support for withdrawing treatment |
 |---|---|---|---|
@@ -54,7 +59,9 @@ We reanalyzed the Shalev and Yaakobi data (815 participants; [script](mind_attri
 | No | No | 1.80 | 3.75 |
 | **No** | **Yes** | *not tested* | *not tested* |
 
-Stated awareness raised experience ratings by 1.09 points (95% CI 0.92 to 1.26) and reflexes by 0.56 (0.39 to 0.73). For treatment decisions, the two cues had similar effects (about 0.65 points each). If the effects on experience simply add up, people would rate the missing case at about 2.9. That is an assumption, recorded here before any model is tested.
+Stated awareness raised experience ratings by 1.09 points (95% CI 0.92 to 1.26) and reflexes by 0.56 (0.39 to 0.73). For treatment decisions, the two cues had similar effects (about 0.65 points each).
+
+For the missing case, we can make a simple prediction. Start from the patient with no reflexes and no signs of awareness (1.80) and add the effect of the test results (1.09): people would rate this patient's experience at about 2.9. This assumes that the two effects simply add up, which has not been tested. The prediction is recorded here before any model is tested.
 
 ### Hypothesis
 
