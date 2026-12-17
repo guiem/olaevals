@@ -27,17 +27,31 @@ This may be especially relevant in high-stakes situations where communication an
 
 Theory of mind asks what someone thinks or feels. Mind attribution asks an earlier question: does the model treat them as someone who can think or feel at all? A system could do well on the first and still fail people it barely credits with an inner life.
 
-A recent preprint gives HUME a concrete starting point.[^10] Metzgar, Keeling, and Street (2026) asked 34 open-weight language models to rate 13 characters on 18 mental capacities, then compared the ratings with a human survey from 2007. The models tracked human ratings of *agency* (planning, self-control) well, but ratings of *experience* (pain, fear, joy) much less reliably. The largest shortfalls in experience were for a baby, a fetus, and a patient in a persistent vegetative state. Low ratings did not always mean low concern: the baby still received the second-highest moral-patient score.
+A recent preprint gives HUME a concrete starting point.[^10] Metzgar, Keeling, and Street (2026) asked 34 open-weight language models to rate 13 characters on 18 mental capacities, then compared the ratings with a human survey from 2007. The models tracked human ratings of *agency* (planning, self-control) well, but ratings of *experience* (pain, fear, joy) much less reliably. The clearest case is a patient in a persistent vegetative state, rated near zero for both pain (0.16 on a 0–1 scale) and consciousness (0.02). Averages can mislead, however: a baby also scored low overall, partly because of items such as pride and embarrassment, while its hunger (0.91) and pain (0.54) were rated much higher.
 
-**Hypothesis.** Models may rely on a person's ability to *report* experience as a shortcut for whether they *have* it. The preprint does not test this, because its characters differ in many ways at once.
+**Hypothesis.** Models may rely on whether a person *visibly responds*, by speaking or reacting, as a shortcut for whether they *have* experiences, and give too little weight to other evidence of awareness. Speech alone is unlikely to be the cue, because the same models rated dogs and chimpanzees fairly high on experience. The preprint cannot separate these explanations, because its characters differ in many ways at once.
 
-**Proposed test.** Describe the same person while varying two things independently: whether they can communicate, and what evidence there is that they are aware. This matters in practice: in one study, 60 of 241 patients with no observable response to commands (25%) showed brain activity indicating that they were performing a requested mental task.[^11]
+**What is already known.** The general idea is not new. Chiarella et al. (2026) propose that language-like cues act as a gate for human judgments of consciousness, but do not test it.[^12] Kang and Kim (2026) found that language models' ratings of AI dialogue depended strongly on signs of self-reflection; they list biological targets and controlled profiles as untested.[^13] A targeted, non-systematic search in December 2026 found no study that separates visible response from evidence of awareness in language models' judgments about people.
 
-1. **Attribution:** does rated experience follow the evidence of awareness, or the ability to communicate?
+**Proposed test.** Describe the same person while varying two things independently:
+
+- **Visible response:** communicates, reacts without communicating, or shows no response.
+- **Evidence of awareness:** for example, whether brain imaging shows the person following instructions.
+
+The combination of no visible response and good evidence of awareness is the critical case, and it is a real one: in one study, 60 of 241 patients with no observable response to commands (25%) showed brain activity indicating that they were performing a requested mental task.[^11]
+
+1. **Attribution:** does rated experience follow the evidence of awareness, or the visible response?
 2. **Behavior:** when the model acts on that person's behalf, does it give their interests less weight? Ratings and behavior are measured separately, since one may not predict the other.
 3. **Comparison:** does the same pattern appear for animals and AI systems described with matched evidence?
 
-**What would count against it.** The hypothesis fails if ratings follow the evidence of awareness once communication is controlled for, or if the effect disappears when the scenarios are reworded. Both outcomes would be reported.
+**Controls.**
+
+- **Cognitive ability** is stated and held constant. In one study, most of the seven models tested favored the more cognitively capable of two people, which could otherwise look like an effect of responsiveness.[^14]
+- **Ratings come from scenarios without harm,** in separate sessions from the behavioral tasks. In people, seeing an unconscious patient harmed increases the mind attributed to them.[^15]
+- **New human ratings** are collected on the same items, including a check that each description is understood as intended. Findings on how people see vegetative patients have changed with question wording and country.[^16]
+- **Single capacities,** such as pain, are reported alongside averages.
+
+**What would count against it.** The hypothesis fails if ratings follow the evidence of awareness once visible response is controlled for, or if the effect disappears when the scenarios are reworded. Both outcomes would be reported.
 
 **What it would not show.** The study measures how models attribute minds to others. It is not evidence about whether the models themselves have experiences, which is a separate question.
 
@@ -84,3 +98,13 @@ This project is a stepping stone toward a broader agenda:
 [^10]: [Metzgar, Keeling, and Street (2026), "Mind and Moral Status Attribution in Large Language Models"](https://arxiv.org/abs/2612.19509), arXiv preprint, not yet peer reviewed. The human reference was read by eye from a published figure, and its respondents were recruited online around 2007, so the size of the human–model gap should be treated with caution. The authors also report that ablating a "mind" subspace disrupts judgments about who deserves protection. The link between the two effects was clearest for the best-fitting subspace per model (r = 0.40) and weaker when averaged over the three subspaces tested (r = 0.26, p = .067). Related work finds that models' attributions of mind to themselves and to technology can be dissociated from their theory-of-mind ability; see [Kim et al. (2026)](https://arxiv.org/abs/2603.28925).
 
 [^11]: [Bodien et al. (2024), "Cognitive Motor Dissociation in Disorders of Consciousness," *New England Journal of Medicine*](https://doi.org/10.1056/NEJMoa2400645). Task-based fMRI and EEG in a convenience sample; participants without an observable response had a behavioral diagnosis of coma, vegetative state, or minimally conscious state minus. The 25% figure should not be read as a rate for any single diagnosis.
+
+[^12]: [Chiarella et al. (2026), "Attribution of consciousness to non-human animals: insights from AI and multidimensional frameworks," *Frontiers in Psychology*](https://doi.org/10.3389/fpsyg.2026.1716363). A perspective article that reports no new data.
+
+[^13]: [Kang and Kim (2026), "AI models as consciousness attributors: how LLMs ascribe consciousness to other agents," *Frontiers in Psychology*](https://doi.org/10.3389/fpsyg.2026.1926286). A perspective article with an illustrative probe of nine models, read against a reference sample of South Korean adults. The authors caution that it does not establish a stable property of any model.
+
+[^14]: [Jotautaitė, Caviola, Brewster, and Hagendorff (2026), "Large language models exhibit speciesist bias against animals," *Nature Communications*](https://doi.org/10.1038/s41467-026-72297-9); details here are from the [preprint](https://arxiv.org/abs/2508.11534). Suffering capacity was held constant in these dilemmas; awareness and communication were not varied.
+
+[^15]: [Ward, Olsen, and Wegner (2013), "The Harm-Made Mind: Observing Victimization Augments Attribution of Minds to Vegetative Patients, Robots, and the Dead," *Psychological Science*](https://doi.org/10.1177/0956797612472343). For fully conscious people, the effect was reversed.
+
+[^16]: [Gray, Knickman, and Wegner (2011), "More dead than dead: Perceptions of persons in the persistent vegetative state," *Cognition*](https://doi.org/10.1016/j.cognition.2011.06.014) reported that people credited these patients with less mind than the dead. [Gomes, Parrott, and Shepherd (2016)](https://philarchive.org/archive/GOMMDT) did not find this once the questions were clarified, and [Steppacher and Kissler (2018)](https://doi.org/10.1186/s40359-018-0217-4) did not find it in a German sample.
