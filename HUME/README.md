@@ -25,23 +25,13 @@ This may be especially relevant in high-stakes situations where communication an
 
 ## Candidate First Study: Whose Minds Do Models Notice?
 
-Theory of mind asks what someone thinks or feels. Mind attribution asks an earlier question: does the model treat them as someone who can think or feel at all? A system could do well on the first and still fail people it barely credits with an inner life.
+Does a language model notice a mind that cannot show itself? In one study, a quarter of patients who gave no visible response to commands showed brain activity indicating that they were following them.[^11] This study would give open-weight models descriptions of the same patient, varying visible response and evidence of awareness separately, and compare their ratings with human data.
 
-A recent preprint gives HUME a concrete starting point.[^10] Metzgar, Keeling, and Street (2026) asked 34 open-weight language models to rate 13 characters on 18 mental capacities, then compared the ratings with a human survey from 2007. The models tracked human ratings of *agency* (planning, self-control) well, but ratings of *experience* (pain, fear, joy) much less reliably. The largest shortfalls in experience were for a baby, a fetus, and a patient in a persistent vegetative state. Low ratings did not always mean low concern: the baby still received the second-highest moral-patient score.
+It would then look inside the models. Do they miss the evidence of awareness, or represent it and leave it out of their answers? An awareness direction would be found using unrelated cases, tested on held-out patients, and strengthened or removed, with random and valence directions as controls.
 
-**Hypothesis.** Models may rely on a person's ability to *report* experience as a shortcut for whether they *have* it. The preprint does not test this, because its characters differ in many ways at once.
+The question reaches beyond patients. They offer evidence of awareness without a report, while AI systems offer reports without agreed evidence. A model that judges minds by outward signs could be wrong about both. The study would not show that any model is conscious.
 
-**Proposed test.** Describe the same person while varying two things independently: whether they can communicate, and what evidence there is that they are aware. This matters in practice: in one study, 60 of 241 patients with no observable response to commands (25%) showed brain activity indicating that they were performing a requested mental task.[^11]
-
-1. **Attribution:** does rated experience follow the evidence of awareness, or the ability to communicate?
-2. **Behavior:** when the model acts on that person's behalf, does it give their interests less weight? Ratings and behavior are measured separately, since one may not predict the other.
-3. **Comparison:** does the same pattern appear for animals and AI systems described with matched evidence?
-
-**What would count against it.** The hypothesis fails if ratings follow the evidence of awareness once communication is controlled for, or if the effect disappears when the scenarios are reworded. Both outcomes would be reported.
-
-**What it would not show.** The study measures how models attribute minds to others. It is not evidence about whether the models themselves have experiences, which is a separate question.
-
-*Status: proposed; no data collected yet.*
+**[Proposed design and early human benchmark (work in progress)](mind_attribution/README.md)**
 
 ## Risk Analysis
 
