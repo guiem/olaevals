@@ -31,7 +31,7 @@ It would then look inside the models. Do they miss the evidence of awareness, or
 
 The question reaches beyond patients. They offer evidence of awareness without a report, while AI systems offer reports without agreed evidence. A model that judges minds by outward signs could be wrong about both. The study would not show that any model is conscious.
 
-**[Full design and human benchmark](mind_attribution/README.md)**
+**[Proposed design and early human benchmark (work in progress)](mind_attribution/README.md)**
 
 ## Risk Analysis
 
