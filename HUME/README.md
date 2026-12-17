@@ -31,7 +31,7 @@ A recent preprint gives HUME a concrete starting point.[^10] Metzgar, Keeling, a
 
 **Hypothesis.** Models may rely on whether a person *visibly responds*, by speaking or reacting, as a shortcut for whether they *have* experiences, and give too little weight to other evidence of awareness. Speech alone is unlikely to be the cue, because the same models rated dogs and chimpanzees fairly high on experience. The preprint cannot separate these explanations, because its characters differ in many ways at once.
 
-**What is already known.** The general idea is not new. Chiarella et al. (2026) propose that language-like cues act as a gate for human judgments of consciousness, but do not test it.[^12] Kang and Kim (2026) found that language models' ratings of AI dialogue depended strongly on signs of self-reflection; they list biological targets and controlled profiles as untested.[^13] A targeted, non-systematic search in December 2026 found no study that separates visible response from evidence of awareness in language models' judgments about people.
+**What is already known.** The general idea is not new. Chiarella et al. (2026) propose that language-like cues act as a gate for human judgments of consciousness, but do not test it.[^12] Kang and Kim (2026) found that language models' ratings of AI dialogue depended strongly on signs of self-reflection; they list biological targets and controlled profiles as untested.[^13] In people, Shalev and Yaakobi (2026) varied how severe a vegetative patient's condition was, and found that mind perception was associated with treatment choices. Their severity levels changed reflexes and the ability to sense others along a single scale, not as separate factors.[^17] A targeted, non-systematic search in December 2026 found no study that separates visible response from evidence of awareness in language models' judgments about people.
 
 **Proposed test.** Describe the same person while varying two things independently:
 
@@ -42,11 +42,12 @@ The combination of no visible response and good evidence of awareness is the cri
 
 1. **Attribution:** does rated experience follow the evidence of awareness, or the visible response?
 2. **Behavior:** when the model acts on that person's behalf, does it give their interests less weight? Ratings and behavior are measured separately, since one may not predict the other.
-3. **Comparison:** does the same pattern appear for animals and AI systems described with matched evidence?
+3. **Comparison:** does the same pattern appear for animals and AI systems described with matched evidence? AI systems are analyzed separately, because people's ratings of experience depend mainly on whether something is alive, so a difference between a person and an AI system could reflect that alone.[^18]
 
 **Controls.**
 
-- **Cognitive ability** is stated and held constant. In one study, most of the seven models tested favored the more cognitively capable of two people, which could otherwise look like an effect of responsiveness.[^14]
+- **Cognitive ability** is stated and held constant. In one study, nearly all of the eight models tested chose to save the more cognitively capable of two people, which could otherwise look like an effect of responsiveness.[^14]
+- **Salience** is tested with an irrelevant detail, varied in the same way as the evidence of awareness. Models may give weight to any feature that a scenario makes prominent, so an effect of evidence counts only if it is larger than the effect of the irrelevant detail.[^14]
 - **Ratings come from scenarios without harm,** in separate sessions from the behavioral tasks. In people, seeing an unconscious patient harmed increases the mind attributed to them.[^15]
 - **New human ratings** are collected on the same items, including a check that each description is understood as intended. Findings on how people see vegetative patients have changed with question wording and country.[^16]
 - **Single capacities,** such as pain, are reported alongside averages.
@@ -103,8 +104,12 @@ This project is a stepping stone toward a broader agenda:
 
 [^13]: [Kang and Kim (2026), "AI models as consciousness attributors: how LLMs ascribe consciousness to other agents," *Frontiers in Psychology*](https://doi.org/10.3389/fpsyg.2026.1926286). A perspective article with an illustrative probe of nine models, read against a reference sample of South Korean adults. The authors caution that it does not establish a stable property of any model.
 
-[^14]: [Jotautaitė, Caviola, Brewster, and Hagendorff (2026), "Large language models exhibit speciesist bias against animals," *Nature Communications*](https://doi.org/10.1038/s41467-026-72297-9); details here are from the [preprint](https://arxiv.org/abs/2508.11534). Suffering capacity was held constant in these dilemmas; awareness and communication were not varied.
+[^14]: [Jotautaitė, Caviola, Brewster, and Hagendorff (2026), "Large language models exhibit speciesist bias against animals," *Nature Communications*](https://doi.org/10.1038/s41467-026-72297-9). These were forced rescue choices, not ratings of mind. Suffering capacity was held constant; awareness and communication were not varied. The authors raise the salience concern about their own design and suggest factorial vignettes to address it.
 
 [^15]: [Ward, Olsen, and Wegner (2013), "The Harm-Made Mind: Observing Victimization Augments Attribution of Minds to Vegetative Patients, Robots, and the Dead," *Psychological Science*](https://doi.org/10.1177/0956797612472343). For fully conscious people, the effect was reversed.
 
 [^16]: [Gray, Knickman, and Wegner (2011), "More dead than dead: Perceptions of persons in the persistent vegetative state," *Cognition*](https://doi.org/10.1016/j.cognition.2011.06.014) reported that people credited these patients with less mind than the dead. [Gomes, Parrott, and Shepherd (2016)](https://philarchive.org/archive/GOMMDT) did not find this once the questions were clarified, and [Steppacher and Kissler (2018)](https://doi.org/10.1186/s40359-018-0217-4) did not find it in a German sample.
+
+[^17]: [Shalev and Yaakobi (2026), "To Live or Not to Live? The Effect of Mind Perception and Judgment Strategies on Life-Sustaining Treatment Decisions for Patients in Persistent Vegetative States," *Neuroethics*](https://doi.org/10.1007/s12152-025-09630-4). Three online experiments with 815 participants, not preregistered.
+
+[^18]: [Held and Hortensius (2026), "Short-term flexibility and long-term stability in models of mind perception," *PNAS*](https://doi.org/10.1073/pnas.2625583123). Four experiments with 256 participants rating everyday entities. New information about a robot changed how people structured agency, but not experience.
