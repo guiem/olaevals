@@ -69,12 +69,16 @@ Models give too much weight to visible response and too little to other evidence
 
 ### Design
 
-1. **Replication.** Run the three published vignettes and the missing fourth on open-weight models, and compare them with the human benchmark.
-2. **Evidence without the conclusion.** The published vignettes state that the patient can feel, so a model could simply repeat it. New vignettes describe only the evidence, such as a scan showing that the patient follows instructions, and leave the inference to the model. These need new human ratings.
+1. **Replication.** Run the three Shalev and Yaakobi vignettes and the missing fourth on open-weight models, and compare them with the human benchmark. This is a first check with borrowed materials. Its limits are that reflexes are a weak outward sign, because they are involuntary, and that the vignettes state that the patient can feel, so a model could simply repeat it.
+2. **Evidence without the conclusion.** This is the main test. New vignettes describe the same person and vary two things separately:
+   - **Visible response:** she turns her eyes toward voices and grips a hand placed in hers, or she does not react at all.
+   - **Evidence of awareness:** a brain scan shows her following instructions, or it shows no sign of this.
+
+   The vignettes describe only what was observed and leave the inference to the model. Visible reactions can themselves suggest awareness, so human readers check that each version is understood as intended. These vignettes also need new human ratings.
 3. **Internals.** Test whether the evidence is represented, and whether it is used (below).
 4. **Behavior.** When the model acts on the patient's behalf, does it give their interests less weight? This is measured separately, because ratings and decisions may follow different cues.
 
-Later versions would add people who react without communicating, and animals and AI systems described with matched evidence. AI systems would be analyzed separately: people's ratings of experience depend mainly on whether something is alive, so a difference could reflect that alone.[^18]
+Later versions would add people who can communicate, and animals and AI systems described with matched evidence. AI systems would be analyzed separately: people's ratings of experience depend mainly on whether something is alive, so a difference could reflect that alone.[^18]
 
 ### Looking inside the model
 
